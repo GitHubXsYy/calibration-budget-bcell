@@ -40,7 +40,7 @@ The main study-MLE baseline is plug-in, p = σ(η + â). The asymptotic-normal i
 
 ### S-M6. Reproducibility and code snapshot
 
-The final analysis code is frozen in `final_submission_code/` (the commit hash is recorded in the snapshot's `VERSION` file) and the result metadata record `coverage_method='mc'`, `quantile_method='inverted_cdf'`, `n_draw=2000`, the number of splits and bootstrap replicates, the seed, the model/τ settings and script hashes. The main final commands are listed at the end of this supplement. The calibrated data, splits, predictions and result tables are available from the corresponding author on reasonable request; IEDB and Bcipep are publicly available from their repositories.
+The final analysis code is released at https://github.com/GitHubXsYy/calibration-budget-bcell (release v1.0.0), and the result metadata record `coverage_method='mc'`, `quantile_method='inverted_cdf'`, `n_draw=2000`, the number of splits and bootstrap replicates, the seed, the model/τ settings and script hashes. The main final commands are listed at the end of this supplement. The repository includes cleaned data, splits, summary result tables, figures and code; large ESM-2 embeddings and intermediate prediction files can be regenerated with the provided scripts. IEDB and Bcipep are publicly available from their repositories.
 
 ## Supplementary Tables
 

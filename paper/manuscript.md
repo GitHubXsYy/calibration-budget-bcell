@@ -253,7 +253,7 @@ B-cell peptide assay models are usually evaluated by pooled ranking, but deploym
 
 **Funding.** This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
-**Data and code availability.** The IEDB data are publicly available from the Immune Epitope Database (https://www.iedb.org). Bcipep is available from Zenodo (https://doi.org/10.5281/zenodo.20117401). The cleaned peptide-level datasets, study-level splits, derived predictions and result tables generated in this study are available from the corresponding author on reasonable request. Analysis code and the fixed code snapshot (commit recorded in the snapshot's `VERSION` file) are available from the corresponding author on reasonable request.
+**Data and code availability.** The cleaned peptide-level datasets, study-level splits, final summary result tables, figure-generation scripts and analysis code generated in this study are available at https://github.com/GitHubXsYy/calibration-budget-bcell (release v1.0.0). The repository includes an MIT license and a CITATION.cff file. IEDB data are publicly available from the Immune Epitope Database (https://www.iedb.org); Bcipep is available from Zenodo (https://doi.org/10.5281/zenodo.20117401). Large ESM-2 embeddings and intermediate prediction files are not redistributed; the repository provides scripts and instructions to regenerate them.
 
 **Acknowledgments.** The author thanks the research group for helpful discussions and feedback.
 
