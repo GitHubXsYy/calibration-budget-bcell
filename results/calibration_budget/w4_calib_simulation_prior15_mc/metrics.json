@@ -1,0 +1,34 @@
+{
+  "reps": 100,
+  "studies": 60,
+  "peptides": 50,
+  "sigma_s": 1.5,
+  "taus": [
+    0.5,
+    1.5,
+    3.0
+  ],
+  "tau_prior_arg": 1.5,
+  "coverage_method": "mc",
+  "n_draw": 2000,
+  "quantile_method": "inverted_cdf",
+  "ms": [
+    0,
+    1,
+    2,
+    5,
+    10
+  ],
+  "methods": [
+    "pop",
+    "hier",
+    "mle",
+    "mle_post",
+    "global_platt"
+  ],
+  "created_utc": "2026-12-21T15:22:07Z",
+  "script": "w4_calib_budget_simulation.py",
+  "script_sha256": "8d3f938efe4b6640e2bed9a964265d03543c84c23e8a6ce0858b33c237c7374a",
+  "git_commit": "f72ef815187237ee8b83cfedf1f119b8df2456cb",
+  "seed": 917
+}

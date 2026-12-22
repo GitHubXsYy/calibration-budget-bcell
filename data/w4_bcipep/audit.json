@@ -1,0 +1,43 @@
+{
+  "source": "Bcipep non-redundant release (Zenodo 10.5281/zenodo.20117401)",
+  "n_parsed": 1028,
+  "label_counts": {
+    "1": 829,
+    "0": 199
+  },
+  "n_clean": 815,
+  "clean_label_counts": {
+    "1": 640,
+    "0": 175
+  },
+  "removed": {
+    "exact": 87,
+    "hamming_le2": 95,
+    "in_ref_peptide": 156,
+    "contains_ref_peptide": 76,
+    "overlap_any": 213,
+    "in_train": 61,
+    "in_iedb_external": 26
+  },
+  "groups_valid": {
+    "n_studies": 374,
+    "n_studies_both_labels": 15,
+    "n_studies_n10_both": 12,
+    "n_studies_n20_both": 7,
+    "n_studies_n10": 18,
+    "n_studies_n20": 7
+  },
+  "groups_clean": {
+    "n_studies": 289,
+    "n_studies_both_labels": 12,
+    "n_studies_n10_both": 9,
+    "n_studies_n20_both": 7,
+    "n_studies_n10": 13,
+    "n_studies_n20": 7
+  },
+  "length_clean": {
+    "min": 8,
+    "max": 30,
+    "median": 14.0
+  }
+}

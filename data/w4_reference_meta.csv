@@ -1,0 +1,1000 @@
+﻿reference_id,reference_date,pubmed_id,journal_name,reference_title,dataset
+277,2004,15585860,J Immunol,Plasticity within the antigen-combining site may manifest as molecular mimicry in the humoral immune response.,external
+374,2005,15708450,Neurobiol Aging,Beta-amyloid deposition and tau phosphorylation in clinically characterized aged cats.,external
+380,2005,15680423,Virology,Epitope mapping and functional analysis of sigma A and sigma NS proteins of avian reovirus.,train
+419,2005,15710907,Int Immunol,MUC1 mucin-mediated regulation of human T cells.,external
+453,2004,15240887,Proc Natl Acad Sci U S A,Insight into the PrPC-->PrPSc conversion from the structures of antibody-bound ovine prion scrapie-susceptibility variants.,train
+454,2005,15655773,J Infect Dis,Development and characterization of a severe acute respiratory syndrome-associated coronavirus-neutralizing human monoclonal antibody that provides effective immunoprophylaxis in mice.,external
+582,2004,15501393,J Autoimmun,Autoantigenicity of DFS70 is restricted to the conformational epitope of C-terminal alpha-helical domain.,external
+591,2005,15560754,Biochem J,Peptide mimotopes of Mycobacterium tuberculosis carbohydrate immunodeterminants.,external
+722,2002,12210604,Cytometry,Mapping of antibody responses to the protective antigen of Bacillus anthracis by flow cytometric analysis.,train
+748,2004,14871296,Scand J Immunol,Immunodominant B-cell epitope in the Mce1A mammalian cell entry protein of Mycobacterium tuberculosis cross-reacting with glutathione S-transferase.,external
+824,2002,12102717,Parasite Immunol,Antigenicity and immunogenicity of phage library-selected peptide mimics of the major surface proteophosphoglycan antigens of Entamoeba histolytica.,external
+1010,1994,7520084,J Mol Biol,Crystal structure of a peptide complex of anti-influenza peptide antibody Fab 26/9. Comparison of two different antibodies bound to the same peptide antigen.,external
+1149,2005,15950744,Mol Immunol,Submolecular recognition profiles in two mouse strains of non-protective and protective antibodies against botulinum neurotoxin A.,external
+1172,2005,15780882,Virology,Human and rodent humoral immune responses to Andes virus structural proteins.,external
+1182,2004,15056384,Immunology,Immune profiling of leprosy and tuberculosis patients to 15-mer peptides of Mycobacterium leprae and M. tuberculosis GroES in a BCG vaccinated area: implications for development of vaccine and diagnostic reagents.,external
+1198,2004,15155617,Infect Immun,Comparative analysis of B- and T-cell epitopes of Mycobacterium leprae and Mycobacterium tuberculosis culture filtrate protein 10.,external
+1212,2004,15186860,Bioorg Med Chem,Synthesis and immunochemical characterization of protein conjugates of carbohydrate and carbohydrate-mimetic peptides as experimental vaccines.,external
+1214,2005,15919896,J Virol,Identification of Genogroup I and Genogroup II broadly reactive epitopes on the norovirus capsid.,external
+1247,2004,15010223,Vet Immunol Immunopathol,Mapping of B-cell epitopes in the N-terminal repeated peptides of Anaplasma marginale major surface protein 1a and characterization of the humoral immune response of cattle immunized with recombinant and whole organism antigens.,external
+1255,2000,10717352,Vaccine,Recombinant expression and neutralizing activity of an MHC class II binding epitope of toxic shock syndrome toxin-1.,external
+1275,2001,11427548,J Clin Microbiol,Combinatorial use of antibodies to secreted mycobacterial proteins in a host immune system-independent test for tuberculosis.,external
+1281,2003,12588661,Scand J Immunol,T- and B-cell epitopes in the secreted Mycobacterium bovis antigen MPB70 in mice.,external
+1282,2000,10669766,J Immunol Methods,Use of linear and multiple antigenic peptides in the immunodiagnosis of acute hepatitis A virus infection.,external
+1287,2003,15629032,Genomics Proteomics Bioinformatics,The epitope study on the SARS-CoV nucleocapsid protein.,external
+1289,2003,15629033,Genomics Proteomics Bioinformatics,A strategy for searching antigenic regions in the SARS-CoV spike protein.,external
+1358,2001,11119563,Infect Immun,Identification of protective epitopes by sequencing of the major outer membrane protein gene of a variant strain of Chlamydia psittaci serotype 1 (Chlamydophila abortus).,train
+315366,2000,10969020,Biophys J,Homology modeling and characterization of IgE binding epitopes of mountain cedar allergen Jun a 3.,train
+1000553,1996,8606092,Infect Immun,Epitope maps of the Escherichia coli heat-labile toxin B subunit for development of a synthetic oral vaccine.,train
+1000629,1990,2212008,J Clin Invest,Autoantibodies to the HLA-B27 sequence cross-react with the hypothetical peptide from the arthritis-associated Shigella plasmid.,train
+1000726,1995,7558301,Infect Immun,Recognition of three epitopic regions on invasion plasmid antigen C by immune sera of rhesus monkeys infected with Shigella flexneri 2a.,train
+1000847,1989,2474891,Virology,Neutralizing epitopes of lymphocytic choriomeningitis virus are conformational and require both glycosylation and disulfide bonds for expression.,train
+1000870,1990,1699348,Virology,"Vaccination and protection from a lethal viral infection: identification, incorporation, and use of a cytotoxic T lymphocyte glycoprotein epitope.",train
+1000913,1995,7611878,Arch Virol,Expression of the nucleoprotein of rabies virus in Escherichia coli and mapping of antigenic sites.,train
+1001042,1995,7595404,J Med Virol,"Human B-cell epitopes of Puumala virus nucleocapsid protein, the major antigen in early serological response.",train
+1001195,1997,9286056,Vaccine,Immunogenicity of filamentous phage displaying peptide mimotopes after oral administration.,train
+1001199,1997,9209499,Eur J Immunol,Identification of epitopes on a mutant form of Pseudomonas exotoxin using serum from humans treated with Pseudomonas exotoxin containing immunotoxins.,train
+1001357,1998,9862676,J Immunol,Epitope-specific antibody and suppression of autoantibody responses against a hybrid self protein.,train
+1001452,2004,15513338,Scand J Gastroenterol,Extensive homology between the major immunodominant mitochondrial antigen in primary biliary cirrhosis and Helicobacter pylori does not lead to immunological cross-reactivity.,train
+1001461,1992,1373890,Proc Natl Acad Sci U S A,Human linear B-cell epitopes encoded by the hepatitis E virus include determinants in the RNA-dependent RNA polymerase.,train
+1001464,1992,1373489,Proc Natl Acad Sci U S A,Interaction of immune sera with synthetic peptides corresponding to the structural protein region of hepatitis C virus.,train
+1001485,1996,8958044,Immunology,Opsonic human antibodies from an endemic population specific for a conserved epitope on the M protein of group A streptococci.,train
+1001506,1992,1383324,J Immunol,Conserved T and B cell epitopes on the M protein of group A streptococci. Induction of bactericidal antibodies.,train
+1001590,1995,7534801,J Immunol Methods,Design and production of a target-specific monoclonal antibody to parvovirus B19 capsid proteins.,train
+1001625,2001,11601892,Virology,Identification and characterization of the neutralization epitope(s) of the hepatitis E virus.,train
+1001641,1998,9614926,Clin Immunol Immunopathol,Immune response to an epitope of the NS4 protein of hepatitis C virus in HCV-related disorders.,train
+1001649,1998,9598933,J Med Virol,Lack of anti-GOR antibody among subjects with GB virus C/hepatitis G virus RNA.,train
+1001699,2003,12559915,J Mol Biol,Conformation of PrP(C) on the cell surface as probed by antibodies.,train
+1001723,1998,9829633,J Med Virol,HCV core immunodominant region analysis using mouse monoclonal antibodies and human sera: characterization of major epitopes useful for antigen detection.,train
+1001741,1999,10553085,J Immunol,"An immunodominant conserved region within the variable domain of VlsE, the variable surface antigen of Borrelia burgdorferi.",train
+1001752,2006,16617326,Leukemia,HCV-NS3 and IgG-Fc crossreactive IgM in patients with type II mixed cryoglobulinemia and B-cell clonal proliferations.,train
+1001755,2005,15821891,J Clin Immunol,Immunogenic properties of a chimeric plant virus expressing a hepatitis C virus (HCV)-derived epitope: new prospects for an HCV vaccine.,train
+1001763,2003,14553932,FEMS Microbiol Lett,Bacterial cell surface display for epitope mapping of hepatitis C virus core antigen.,train
+1001764,2003,14556263,J Med Virol,Broadly cross-reactive mimotope of hypervariable region 1 of hepatitis C virus derived from DNA shuffling and screened by phage display library.,train
+1001765,2003,14728804,Cell Res,Phage display selection on whole cells yields a small peptide specific for HCV receptor human CD81.,train
+1001769,2003,12805461,J Virol,Molecular distinction between pathogenic and infectious properties of the prion protein.,train
+1001774,1994,7522019,FEMS Microbiol Rev,Molecular cloning of HCV and clinical application.,train
+1001776,1993,7687651,J Gen Virol,"Studies on a species-specific epitope in murine, ovine and bovine prion protein.",train
+1001782,1994,7523696,J Virol,Artificial mosaic protein containing antigenic epitopes of hepatitis E virus.,train
+1001785,2003,12930368,Clin Exp Immunol,Mimicry between the hepatitis C virus polyprotein and antigenic targets of nuclear and smooth muscle antibodies in chronic hepatitis C virus infection.,train
+1001787,2002,12065493,Infect Immun,Role of signal sequence in vaccine-induced protection against experimental coccidioidomycosis.,train
+1001790,2003,12939592,Hepatology,Antibody-selected mimics of hepatitis C virus hypervariable region 1 activate both primary and memory Th lymphocytes.,train
+1001792,2003,12766998,J Med Virol,Characterisation of the differences between hepatitis C virus genotype 3 and 1 glycoproteins.,train
+1001795,1993,7680297,Clin Exp Immunol,Antigenic regions within the hepatitis C virus envelope 1 and non-structural proteins: identification of an IgG3-restricted recognition site with the envelope 1 protein.,train
+1001796,1992,1385318,Immunol Lett,Immune response to a single peptide containing an immunodominant region of hepatitis C virus core protein: the isotypes and the recognition site.,train
+1001800,2005,16177329,Infect Immun,An anthrax lethal factor-neutralizing monoclonal antibody protects rats before and after challenge with anthrax toxin.,train
+1001801,2001,11178966,Biochem Biophys Res Commun,Molecular specificities of antibodies against ovine and murine recombinant prion proteins.,train
+1001804,2005,16095964,Hepatol Res,Identification of hepatitis C virus 1b-derived peptides recognized by both cellular and humoral immune systems in HCV1b(+) HLA-A24(+) patients.,train
+1001811,1998,9713936,Vaccine,Display of an inhibin epitope in a surface-exposed loop of the E. coli heat-labile enterotoxin B subunit.,train
+1001812,2004,15364114,FEMS Immunol Med Microbiol,Characterization of the human immune response to the UK anthrax vaccine.,train
+1001816,1993,7686182,J Clin Microbiol,"Mapping of serotype-specific, immunodominant epitopes in the NS-4 region of hepatitis C virus (HCV): use of type-specific peptides to serologically differentiate infections with HCV types 1, 2, and 3.",train
+1001818,2000,11115697,Vaccine,Mapping of B-cell epitopes on human parvovirus B19 non-structural and structural proteins.,train
+1001827,1998,9712750,Infect Immun,The dominant epitope of Borrelia garinii outer surface protein C recognized by sera from patients with neuroborreliosis has a surface-exposed conserved structural motif.,train
+1001830,2005,16103160,J Virol,Monoclonal antibody AP33 defines a broadly neutralizing epitope on the hepatitis C virus E2 envelope glycoprotein.,train
+1001833,1999,10068601,J Infect Dis,Human serum antibodies to a major defined epitope of human herpesvirus 8 small viral capsid antigen.,train
+1001834,2006,16105887,Gut,Relation between viral fitness and immune escape within the hepatitis C virus protease.,train
+1001952,2002,12093180,Virology,Structural features of envelope proteins on hepatitis C virus-like particles as determined by anti-envelope monoclonal antibodies and CD81 binding.,train
+1001955,1986,3519829,J Exp Med,Opsonic antibodies evoked by hybrid peptide copies of types 5 and 24 streptococcal M proteins synthesized in tandem.,train
+1001963,2005,15885031,Biochem J,Modification of blood cell PrP epitope exposure during prion disease.,train
+1001966,2003,12538711,J Immunol,Cytochrome P4502D6(193-212): a new immunodominant epitope and target of virus/self cross-reactivity in liver kidney microsomal autoantibody type 1-positive liver disease.,train
+1001979,1995,7699024,J Clin Microbiol,Phenotypic analysis of outer surface protein C (OspC) of Borrelia burgdorferi sensu lato by monoclonal antibodies: relationship to genospecies and OspA serotype.,train
+1001982,1997,9328590,J Immunol Methods,Antigenic features of prion proteins of sheep and of other mammalian species.,train
+1001987,2001,11581178,Int Immunol,Antibody levels to the class I and II epitopes of the M protein and myosin are related to group A streptococcal exposure in endemic populations.,train
+1001988,2000,10678920,Infect Immun,"Synthetic peptide immunogens elicit polyclonal and monoclonal antibodies specific for linear epitopes in the D motifs of Staphylococcus aureus fibronectin-binding protein, which are composed of amino acids that are essential for fibronectin binding.",train
+1001991,1993,7685923,Scand J Infect Dis Suppl,T lymphocyte responses in CVB3-induced murine myocarditis.,train
+1001994,1998,9568031,Virology,Antibodies directed to envelope proteins of hepatitis C virus outside of hypervariable region 1.,train
+1002005,2003,14638816,Infect Immun,Identification of B- and T-cell epitopes within the fibronectin-binding domain of the SfbI protein of Streptococcus pyogenes.,train
+1002009,1998,9626045,Am J Pathol,"An antibody raised against a conserved sequence of the prion protein recognizes pathological isoforms in human and animal prion diseases, including Creutzfeldt-Jakob disease and bovine spongiform encephalopathy.",train
+1002011,1996,8868446,Microbiology (Reading),Characterization of lethal factor binding and cell receptor binding domains of protective antigen of Bacillus anthracis using monoclonal antibodies.,train
+1002015,1993,7690820,J Immunol,A subset of mouse monoclonal antibodies cross-reactive with cytoskeletal proteins and group A streptococcal M proteins recognizes N-acetyl-beta-D-glucosamine.,train
+1002019,1998,9746064,J Med Virol,Identification of antigenic sites on three hepatitis C virus proteins using phage-displayed peptide libraries.,train
+1002021,2001,11477546,Eur J Immunol,Modulation of proteinase-K resistant prion protein by prion peptide immunization.,train
+1002022,1998,9568991,J Gen Virol,Synthetic peptide vaccines yield monoclonal antibodies to cellular and pathological prion proteins of ruminants.,train
+1002025,1997,9009310,Infect Immun,Identification of D motif epitopes in Staphylococcus aureus fibronectin-binding protein for the production of antibody inhibitors of fibronectin binding.,train
+1002212,2006,16888017,J Immunol,Subunit recombinant vaccine protects against monkeypox.,train
+1002249,1997,9393799,Infect Immun,T-cell immunity to peptide epitopes of liver-stage antigen 1 in an area of Papua New Guinea in which malaria is holoendemic.,train
+1002295,1995,7596635,Parasitology,Cytoadherence-related homologous motifs in Plasmodium falciparum antigen Pf155/RESA and erythrocyte band 3 protein.,train
+1002306,1985,2409532,Nucleic Acids Res,Characterisation of P. falciparum antigenic determinants isolated from a genomic expression library by differential antibody screening.,train
+1002364,2005,15780718,Vaccine,Peptide mimics as surrogate immunogens of mosquito midgut carbohydrate malaria transmission blocking targets.,external
+1002382,2002,12243733,Exp Parasitol,"Influence of adjuvants in inducing immune responses to different epitopes included in a multiepitope, multivalent, multistage Plasmodium falciparum candidate vaccine (FALVAC-1) in outbred mice.",train
+1002413,1987,2434994,Science,Construction of synthetic immunogen: use of new T-helper epitope on malaria circumsporozoite protein.,train
+1002462,2002,12065487,Infect Immun,Plasmodium vivax promiscuous T-helper epitopes defined and evaluated as linear peptide chimera immunogens.,train
+1002543,1996,8821653,Vaccine,Effect of context and adjuvant on the immunogenicity of recombinant proteins and peptide conjugates derived from the polymorphic malarial surface antigen MSA2.,train
+1002546,2001,11487368,Ann Trop Med Parasitol,Modulation of the humoral response to repeat and non-repeat sequences of the circumsporozoite protein of Plasmodium vivax using novel adjuvant and delivery systems.,train
+1002549,1993,8296485,Vaccine,Co-dominant and reciprocal T-helper cell activity of epitopic sequences and formation of junctional B-cell determinants in synthetic T:B chimeric immunogens.,train
+1002551,1993,7679427,J Immunol,Immunogenicity of multiple antigen peptides containing B and non-repeat T cell epitopes of the circumsporozoite protein of Plasmodium falciparum.,train
+1002553,1986,2425037,J Exp Med,Genetic control of the immune response in mice to a Plasmodium falciparum sporozoite vaccine. Widespread nonresponsiveness to single malaria T epitope in highly repetitive vaccine.,train
+1002585,1996,8817831,Vaccine,Re-investigation of the circumsporozoite protein-based induction of sterile immunity against Plasmodium berghei infection.,train
+1002608,1998,9712768,Infect Immun,"Identification of an erythrocyte binding peptide from the erythrocyte binding antigen, EBA-175, which blocks parasite multiplication and induces peptide-blocking antibodies.",train
+1002624,2001,11705939,Infect Immun,High prevalence of human antibodies to recombinant Duffy binding-like alpha domains of the Plasmodium falciparum-infected erythrocyte membrane protein 1 in semi-immune adults compared to that in nonimmune children.,train
+1002633,1998,9708183,Immunology,Evidence for epitope-specific thymus-independent response against a repeat sequence in a protein antigen.,train
+1002638,2001,11254620,Infect Immun,Rhoptry-associated protein 1-binding monoclonal antibody raised against a heterologous peptide sequence inhibits Plasmodium falciparum growth in vitro.,train
+1002646,1998,9715934,Am J Trop Med Hyg,"A study of antibody and T cell recognition of rhoptry-associated protein-1 (RAP-1) and RAP-2 recombinant proteins and peptides of Plasmodium falciparum in migrants and residents of the state of Rondonia, Brazil.",train
+1002653,1989,2497175,J Immunol,Immune response gene regulation of immunity to Plasmodium berghei sporozoites and circumsporozoite protein vaccines. Overcoming genetic restriction with whole organism and subunit vaccines.,train
+1002655,1990,2201549,Eur J Immunol,A multiple antigen peptide from the repetitive sequence of the Plasmodium malariae circumsporozoite protein induces a specific antibody response in mice of various H-2 haplotypes.,train
+1002664,1998,9596765,Infect Immun,Characterization of protective epitopes in a highly conserved Plasmodium falciparum antigenic protein containing repeats of acidic and basic residues.,train
+1002673,1988,2450833,Immunology,Immunogenicity of a non-repetitive sequence of Plasmodium falciparum circumsporozoite protein in man and mice.,train
+1002679,1995,7544250,Clin Exp Immunol,Human monoclonal antibodies for the immunological characterization of a highly conserved protein domain of the hepatitis C virus glycoprotein E1.,train
+1002685,1994,7528968,Acta Trop,Antibodies to ring-infected erythrocyte surface antigen (Pf155/RESA) protect against P. falciparum parasitemia in highly exposed multigravidas women in Malawi.,train
+1002687,1989,2694457,Trans R Soc Trop Med Hyg,Can malaria-associated polyclonal B-lymphocyte activation interfere with the development of anti-sporozoite specific immunity?,train
+1002688,1989,2471738,J Immunol,Peptide mapping of conformational epitopes in a human malarial parasite heat shock protein.,train
+1002691,1997,9352001,Acta Trop,T- and B-cell responses of malaria immune individuals to synthetic peptides corresponding to non-repeat sequences in the N-terminal region of the Plasmodium falciparum antigen Pf155/RESA.,train
+1002692,1992,1401909,J Immunol,Recognition of different domains of the Plasmodium falciparum CS protein by the sera of naturally infected individuals compared with those of sporozoite-immunized volunteers.,train
+1002693,1992,1279906,Vaccine,Construction of synthetic immunogens: use of T- and B-cell epitopes of CS and RESA proteins of Plasmodium falciparum.,train
+1002697,2000,10812234,Vaccine,"Development, expression, and murine testing of a multistage Plasmodium falciparum malaria vaccine candidate.",train
+1002698,2000,10812228,Vaccine,High immunogenicity in chimpanzees of peptides and lipopeptides derived from four new Plasmodium falciparum pre-erythrocytic molecules.,train
+1002699,1991,1774292,J Clin Microbiol,Protective value of elevated levels of gamma interferon in serum against exoerythrocytic stages of Plasmodium falciparum.,train
+1002701,1999,10531206,Infect Immun,CD4(+) T-cell- and gamma interferon-dependent protection against murine malaria by immunization with linear synthetic peptides from a Plasmodium yoelii 17-kilodalton hepatocyte erythrocyte protein.,train
+1002702,1988,2453468,Infect Immun,"Plasmodium chabaudi antigen Pch105, Plasmodium falciparum antigen Pf155, and erythrocyte band 3 share cross-reactive epitopes.",train
+1002703,1988,2449696,Proc Natl Acad Sci U S A,Immunologic modeling of a 75-kDa malarial protein with carrier-free synthetic peptides.,train
+1002710,1990,1690855,Mol Biochem Parasitol,Chemical characterization of the parasitophorous vacuole membrane antigen QF 116 from Plasmodium falciparum.,train
+1002712,1988,2464153,Parasitology,A hybrid gene to express protein epitopes from both sporozoite and merozoite surface antigens of Plasmodium falciparum.,train
+1002713,1988,2464495,Eur J Immunol,Multiple T helper cell epitopes of the circumsporozoite protein of Plasmodium berghei.,train
+1002720,1992,1382101,J Immunol,Immunogenic properties of multiple antigen peptide systems containing defined T and B epitopes.,train
+1002723,1990,1704349,Immunol Lett,Protective anti-sporozoite antibodies induced by a chemically defined synthetic vaccine.,train
+1002725,1990,1688609,J Exp Med,Incorporation of T and B epitopes of the circumsporozoite protein in a chemically defined synthetic vaccine against malaria.,train
+1002726,1989,2809228,J Immunol Methods,Multiple antigen peptide. A novel approach to increase detection sensitivity of synthetic peptides in solid-phase immunoassays.,train
+1002727,1996,8881768,Immunology,Immune responses in congenic mice to multiple antigen peptides based on defined epitopes from the malaria antigen Pf332.,train
+1002729,1994,7937907,Proc Natl Acad Sci U S A,Protection against malaria by immunization with plasmid DNA encoding circumsporozoite protein.,train
+1002733,1998,9632590,Infect Immun,Induction of protective immune responses by immunization with linear multiepitope peptides based on conserved sequences from Plasmodium falciparum antigens.,train
+1002734,1998,9423833,Infect Immun,The glutamate-rich protein (GLURP) of Plasmodium falciparum is a target for antibody-dependent monocyte-mediated inhibition of parasite growth in vitro.,train
+1002736,1985,2409595,Science,Rationale for development of a synthetic vaccine against Plasmodium falciparum malaria.,train
+1002737,1988,3136025,Eur J Immunol,Genetic restriction of the murine humoral response to a recombinant Plasmodium vivax circumsporozoite protein.,train
+1002738,1987,2442254,J Immunol,Antigenic analysis of the repeat domain of the circumsporozoite protein of Plasmodium vivax.,train
+1002747,1994,8085374,Vaccine,Characterization of SPf(66)n: a chimeric molecule used as a malaria vaccine.,train
+1002748,1993,7685304,Gene,Immunological properties of foreign peptides in multiple display on a filamentous bacteriophage.,train
+1002750,1993,7679652,Eur J Immunol,Malaria vaccine: immunization of mice with a synthetic T cell helper epitope alone leads to protective immunity.,train
+1002751,1997,9215571,Protein Eng,Recognition of phage-expressed peptides containing Asx-Pro sequences by monoclonal antibodies produced against Plasmodium falciparum circumsporozoite protein.,train
+1002753,1993,7684729,Infect Immun,Natural antibody responses against the non-repeat-sequence-based B-cell epitopes of the Plasmodium falciparum circumsporozoite protein.,train
+1002754,1993,8341580,Parasitology,Immunogenicity of a hybrid Plasmodium falciparum malaria antigen.,train
+1002759,1999,10501239,Vaccine,Preclinical evaluation of a synthetic Plasmodium falciparum MAP malaria vaccine in Aotus monkeys and mice.,train
+1002760,1991,1717554,J Immunol,Human immune response in Plasmodium falciparum malaria. Synthetic peptides corresponding to known epitopes of the Pf155/RESA antigen induce production of parasite-specific antibodies in vitro.,train
+1002762,1988,3044983,Immunology,"Assessment in mice of a synthetic peptide-based vaccine against the sporozoite stage of the human malaria parasite, P. falciparum.",train
+1002763,1991,1985446,Am J Epidemiol,Assessment of the protective value of antibodies to the Plasmodium falciparum ring-infected erythrocyte surface antigen (RESA): an epidemiologic study in Madagascar.,train
+1002764,1997,9306403,Nat Biotechnol,Immunity to Plasmodium falciparum malaria sporozoites by somatic transgene immunization.,train
+1002766,2005,15890273,J Struct Biol,Elongating modified conserved peptides eliminates their immunogenicity and protective efficacy against P. falciparum malaria.,train
+1002770,1999,10462230,Vaccine,Antigenic properties of the merozoite surface protein 1 gene of Plasmodium vivax.,train
+1002773,1991,1852476,Parasite Immunol,Longitudinal study of seroreactivities to Pf155/RESA and its repetitive sequences in small children from a holoendemic area of Liberia.,train
+1002774,1997,9032414,J Immunol Methods,The serum albumin-binding region of streptococcal protein G: a bacterial fusion partner with carrier-related properties.,train
+1002775,1999,9990073,Proc Natl Acad Sci U S A,Immunogenicity and in vitro protective efficacy of a recombinant multistage Plasmodium falciparum candidate vaccine.,train
+1002781,1993,8099745,Philos Trans R Soc Lond B Biol Sci,Towards a synthetic malaria vaccine: cyclization of a peptide eliminates the production of parasite-unreactive antibody.,train
+1002782,1992,1279961,Acta Trop,Distribution of repetitive and non-repetitive circumsporozoite protein epitopes on Plasmodium falciparum sporozoites and immunochemical characterization of human malaria antisera.,train
+1002787,1997,9041668,Vaccine,Rapid onset of malaria-induced mortality by immunizations with lipo-peptides: an experimental model to study deleterious immune responses and immunopathology in malaria.,train
+1002788,1991,1755042,Trans R Soc Trop Med Hyg,Association between immune recognition of the malaria vaccine candidate antigen Pf155/RESA and resistance to clinical disease: a prospective study in a malaria-endemic region of west Africa.,train
+1002796,1998,9632616,Infect Immun,Immunogenicity of four Plasmodium falciparum preerythrocytic antigens in Aotus lemurinus monkeys.,train
+1002797,1998,9682348,Vaccine,Immunogenicity of Plasmodium falciparum and Plasmodium vivax circumsporozoite protein repeat multiple antigen constructs (MAC).,train
+1002798,1995,7533196,J Immunol Methods,Synthesis of a diepitope multiple antigen peptide containing sequences from two malaria antigens using Fmoc chemistry.,train
+1002800,1997,9141216,Vaccine,Potent immunogenic short linear peptide constructs composed of B cell epitopes and Pan DR T helper epitopes (PADRE) for antibody responses in vivo.,train
+1002805,1995,8578829,Vaccine,Fine specificity of immune responses to epitopic sequences in synthetic peptides containing B and T epitopes from the conserved Plasmodium falciparum blood-stage antigens.,train
+1002814,1991,1720420,Immunol Lett,Multiple antigen peptides for specific detection of antibodies to a malaria antigen in human sera.,train
+1002824,1998,9488393,Infect Immun,Antigenicity of recombinant proteins derived from rhoptry-associated protein 1 of Plasmodium falciparum.,train
+1002827,1999,11601272,Chin Med J (Engl),Effects of the configuration of a multi-epitope chimeric malaria DNA vaccine on its antigenicity to mice.,train
+1002828,1999,10462250,Vaccine,Construction and immunogenicity of DNA vaccine plasmids encoding four Plasmodium vivax candidate vaccine antigens.,train
+1002831,1990,2115172,Proc Natl Acad Sci U S A,Production by activated human T cells of interleukin 4 but not interferon-gamma is associated with elevated levels of serum antibodies to activating malaria antigens.,train
+1002832,1997,9160515,Vaccine,"Multiple antigen constructs (MACs): induction of sterile immunity against sporozoite stage of rodent malaria parasites, Plasmodium berghei and Plasmodium yoelii.",train
+1002833,1991,1704150,Science,Inability of malaria vaccine to induce antibodies to a protective epitope within its sequence.,train
+1002836,1994,8207235,J Immunol,Analysis of binding of monoclonal antibody to a malarial peptide by surface plasmon resonance biosensor and integrated rate equations.,train
+1002839,1988,2459211,J Immunol,Lack of cross-reactivity between variant T cell determinants from malaria circumsporozoite protein.,train
+1002843,1995,7876549,J Immunol,Induction of protective polyclonal antibodies by immunization with a Plasmodium yoelii circumsporozoite protein multiple antigen peptide vaccine.,train
+1002850,1998,9569470,Vaccine,Plasmodium falciparum polyoximes: highly immunogenic synthetic vaccines constructed by chemoselective ligation of repeat B-cell epitopes and a universal T-cell epitope of CS protein.,train
+1002853,1997,9229019,Ann Trop Med Parasitol,Synthetic polypeptides corresponding to the non-repeat regions from the circumsporozoite protein of Plasmodium falciparum: recognition by human T-cells and immunogenicity in owl monkeys.,train
+1002859,1996,8981914,J Clin Invest,Induction of neonatal tolerance by plasmid DNA vaccination of mice.,train
+1002861,1990,1709834,Bull World Health Organ,Active and passive immunization against Plasmodium yoelii sporozoites.,train
+1002863,1993,8418048,Infect Immun,Specific T-cell recognition of the merozoite proteins rhoptry-associated protein 1 and erythrocyte-binding antigen 1 of Plasmodium falciparum.,train
+1002865,1997,9234746,Infect Immun,"Plasmodium falciparum AARP1, a giant protein containing repeated motifs rich in asparagine and aspartate residues, is associated with the infected erythrocyte membrane.",train
+1002870,1995,7540583,Gene,Pseudomonas aeruginosa outer membrane protein OprF as an expression vector for foreign epitopes: the effects of positioning and length on the antigenicity of the epitope.,train
+1002875,1991,1922106,Mol Immunol,"Characterization of murine monoclonal antibodies against a repetitive synthetic peptide from the circumsporozoite protein of the human malaria parasite, Plasmodium falciparum.",train
+1002876,1989,2467248,Parasite Immunol,Cross-reactive antigenic determinants present on different Plasmodium falciparum blood-stage antigens.,train
+1002880,1998,9607007,Vaccine,Immunogenicity of chimeric multiple antigen peptides based on Plasmodium falciparum antigens: impact of epitope orientation.,train
+1002881,1990,1693336,Eur J Immunol,New B cell epitopes in the Plasmodium falciparum malaria circumsporozoite protein.,train
+1002891,2004,14985134,Biochem Biophys Res Commun,Modifying RESA protein peptide 6671 to fit into HLA-DRbeta1* pockets induces protection against malaria.,train
+1002892,1996,8825207,Parasitol Res,Identification of a Plasmodium berghei antigen sharing common features with P. falciparum and P. chabaudi parasitophorous-vacuole membrane antigens.,train
+1003567,2007,17055550,Virology,The neutralizing antibody response against West Nile virus in naturally infected horses.,train
+1003598,1995,8553561,Virology,Synthesis of bluetongue virus chimeric VP3 molecules and their interactions with VP7 protein to assemble into virus core-like particles.,train
+1003723,1989,2668560,J Virol,M protein (M1) of influenza virus: antigenic analysis and intracellular localization with monoclonal antibodies.,train
+1003725,1988,3374493,Mol Immunol,Induction of polyclonal and monoclonal antibody responses to cholera toxin by the synthetic peptide approach.,train
+1003828,1997,9395056,FEMS Immunol Med Microbiol,Epitope mapping Candida albicans proteinase (SAP 2).,train
+1003858,2005,16178868,Clin Exp Immunol,The beta1 adrenergic effects of antibodies against the C-terminal end of the ribosomal P2beta protein of Trypanosoma cruzi associate with a specific pattern of epitope recognition.,train
+1003874,1990,1696282,J Clin Microbiol,Major Trypanosoma cruzi antigenic determinant in Chagas' heart disease shares homology with the systemic lupus erythematosus ribosomal P protein epitope.,train
+1003884,1992,1378212,Mol Biochem Parasitol,Mapping of a B-cell epitope present in the neuraminidase of Trypanosoma cruzi.,train
+1003885,1993,8366861,Mol Immunol,Mapping of antigenic determinants of the T. cruzi hsp70 in chagasic and healthy individuals.,train
+1003887,1993,7689612,J Immunol,Trypanosoma cruzi: immunity-induced in mice and rats by trypomastigote excretory-secretory antigens and identification of a peptide sequence containing a T cell epitope with protective activity.,train
+1003893,1995,7536937,Proc Natl Acad Sci U S A,Autoimmunity in Chagas disease cardiopathy: biological relevance of a cardiac myosin-specific epitope crossreactive to an immunodominant Trypanosoma cruzi antigen.,train
+1003899,1997,9294205,Proc Natl Acad Sci U S A,Antibodies to ribosomal P proteins of Trypanosoma cruzi in Chagas disease possess functional autoreactivity with heart tissue and differ from anti-P autoantibodies in lupus.,train
+1003900,1997,9215590,FEMS Immunol Med Microbiol,Immunization with recombinant Trypanosoma cruzi ribosomal P2beta protein induces changes in the electrocardiogram of immunized mice.,train
+1003907,1999,10464037,Exp Parasitol,Trypanosoma cruzi: conformational preferences of antigenic peptides bearing the immunodominant epitope of the B13 antigen.,train
+1003911,1999,10191227,J Infect Dis,A multi-epitope synthetic peptide and recombinant protein for the detection of antibodies to Trypanosoma cruzi in radioimmunoprecipitation-confirmed and consensus-positive sera.,train
+1003914,2000,10843987,J Biol Chem,Trypanosoma cruzi surface mucins with exposed variant epitopes.,train
+1003918,2000,10652264,J Cell Sci,Comparison of the glycosyl-phosphatidylinositol cleavage/attachment site between mammalian cells and parasitic protozoa.,train
+1003919,2000,10639407,Infect Immun,Characterization of the cell adhesion site of Trypanosoma cruzi metacyclic stage surface glycoprotein gp82.,train
+1003927,2001,11306602,J Clin Invest,Dominant T- and B-cell epitopes in an autoantigen linked to Chagas' disease.,train
+1003928,2001,11179365,Infect Immun,Epitope mapping of trans-sialidase from Trypanosoma cruzi reveals the presence of several cross-reactive determinants.,train
+1003929,2002,11854354,J Exp Med,A Trypanosoma cruzi small surface molecule provides the first immunological evidence that Chagas' disease is due to a single parasite lineage.,train
+1003947,1991,1716203,Eur J Biochem,Conformational and epitope mapping of herpes-simplex-virus type-1 thymidine kinase using synthetic peptide segments.,train
+1003949,1988,2446012,J Virol,Sequence homology and immunologic cross-reactivity of human cytomegalovirus with HLA-DR beta chain: a means for graft rejection and immunosuppression.,train
+1003950,1990,2161904,J Gen Virol,Inhibition of equine herpesvirus type 1 subtype 1-induced ribonucleotide reductase by the nonapeptide YAGAVVNDL.,train
+1003951,1990,1698994,J Virol,Herpes simplex virus type 1-specific immunity induced by peptides corresponding to an antigenic site of glycoprotein B.,train
+1003966,1988,2457115,J Virol,Use of synthetic peptides to map the antigenic determinants of glycoprotein D of herpes simplex virus.,train
+1003967,1988,2452897,J Virol,Expression of herpes simplex virus type 1 glycoprotein D deletion mutants in mammalian cells.,train
+1003977,1989,2472638,Proc Natl Acad Sci U S A,Susceptibility to rheumatoid arthritis maps to a T-cell epitope shared by the HLA-Dw4 DR beta-1 chain and the Epstein-Barr virus glycoprotein gp110.,train
+1003983,1989,2471797,J Gen Virol,A subset of type-specific epitopes map in the amino terminus of herpes simplex virus type 1 glycoprotein B.,train
+1003986,1989,2467992,J Virol,Identification of a neutralizing epitope on glycoprotein gp58 of human cytomegalovirus.,train
+1003995,1990,1691884,Virology,Mapping of 10 epitopes on bovine herpesvirus type 1 glycoproteins gI and gIII.,train
+1003998,1990,1691269,J Gen Virol,Epitope analysis of glycoprotein I of pseudorabies virus.,train
+1004004,1990,1688524,Clin Immunol Immunopathol,Immunological cross-reactivity between mimicking epitopes on a virus protein and a human autoantigen depends on a single amino acid residue.,train
+1004010,1990,2166078,J Clin Microbiol,Procaryotic expression of phosphorylated tegument protein pp65 of human cytomegalovirus and application of recombinant peptides for immunoblot analyses.,train
+1004012,1990,2164044,J Clin Invest,Analysis of the role of antibody-dependent cellular cytotoxic antibody activity in murine neonatal herpes simplex virus infection with antibodies to synthetic peptides of glycoprotein D and monoclonal antibodies to glycoprotein B.,train
+1004026,1991,1723077,J Clin Microbiol,Human cytomegalovirus structural proteins: immune reaction against pp150 synthetic peptides.,train
+1004039,1991,1719023,J Clin Microbiol,Epstein-Barr virus nuclear antigen 1 linear epitopes that are reactive with immunoglobulin A (IgA) or IgG in sera from nasopharyngeal carcinoma patients or from healthy donors.,train
+1004052,1991,1707948,J Gen Virol,"Studies on glycoprotein 13 (gp13) of equid herpesvirus 1 using affinity-purified gp13, glycoprotein-specific monoclonal antibodies and synthetic peptides in a hamster model.",train
+1004061,1992,1383565,J Virol,Equine herpesvirus 1 glycoprotein D: mapping of the transcript and a neutralization epitope.,train
+1004064,1992,1383409,J Gen Virol,Glycoprotein gp116 of human cytomegalovirus contains epitopes for strain-common and strain-specific antibodies.,train
+1004079,1992,1371164,J Virol,The dominant linear neutralizing antibody-binding site of glycoprotein gp86 of human cytomegalovirus is strain specific.,train
+1004087,1992,1279104,J Gen Virol,Human sera from varicella-zoster virus (VZV) infections cross-react with human T cell leukaemia virus type 1 (HTLV-1): common epitopes in VZV gene 22 protein and HTLV-1 p19 gag protein.,train
+1004088,1992,1279102,J Gen Virol,Assembly of conformation-dependent neutralizing domains on glycoprotein B of human cytomegalovirus.,train
+1004090,1991,1710650,J Gen Virol,Mapping of serologically relevant regions of human cytomegalovirus phosphoprotein pp150 using synthetic peptides.,train
+1004092,1989,2467994,J Virol,Fine mapping of antigenic site II of herpes simplex virus glycoprotein D.,train
+1004118,1995,7491780,Virology,Molecular basis of antigenic variation between the glycoproteins C of respiratory bovine herpesvirus 1 (BHV-1) and neurovirulent BHV-5.,train
+1004122,1984,6208376,J Virol,Fine structure analysis of type-specific and type-common antigenic sites of herpes simplex virus glycoprotein D.,train
+1004123,1984,6205400,Proc Natl Acad Sci U S A,Antibodies against a synthetic peptide identify the Epstein-Barr virus-determined nuclear antigen.,train
+1004126,1984,6197535,J Virol,Localization and synthesis of an antigenic determinant of herpes simplex virus glycoprotein D that stimulates the production of neutralizing antibody.,train
+1004128,1984,6096700,Mol Immunol,The immune response to Epstein-Barr nuclear antigen: conformational and structural features of antibody binding to synthetic peptides.,train
+1004160,1997,9453139,Vet Microbiol,Fine mapping of bovine herpesvirus 1 (BHV-1) glycoprotein C neutralizing epitopes by type-specific monoclonal antibodies and synthetic peptides.,train
+1004247,1995,7594563,J Immunol,Molecular mapping of a pathogenically relevant BP180 epitope associated with experimentally induced murine bullous pemphigoid.,train
+1004275,2001,11698449,J Immunol,Epitope mapping using the X-ray crystallographic structure of complement receptor type 2 (CR2)/CD21: identification of a highly inhibitory monoclonal antibody that directly recognizes the CR2-C3d interface.,external
+1004722,2002,11922941,Mol Immunol,Antibody-mediated neutralization of cytomegalovirus: modulation of efficacy induced through the IgG constant region.,train
+1004790,1993,7691986,J Gen Virol,Epitope mapping of envelope glycoprotein E1 of hog cholera virus strain Brescia.,train
+1005035,2007,17335223,J Agric Food Chem,Specificity analysis of anti-gliadin mouse monoclonal antibodies used for detection of gliadin in food for gluten-free diet.,train
+1005096,1986,2420608,Eur J Immunol,Antibody recognition of ragweed allergen Ra3: localization of the full profile of the continuous antigenic sites by synthetic overlapping peptides representing the entire protein chain.,train
+1005116,2000,10602052,Eur J Immunol,Major T cell epitope-containing peptides can elicit strong antibody responses.,train
+1005225,1997,9325070,Clin Immunol Immunopathol,Localization of T and B cell stimulating domains of the immunodominant 33-kDa protein of Onchocerca volvulus (Ov33).,external
+1005319,1993,7688955,Biochem J,"Characterization of a new oriental-mustard (Brassica juncea) allergen, Bra j IE: detection of an allergenic epitope.",train
+1005323,1993,7687098,Allergy,Epitope mapping of the cat (Felis domesticus) major allergen Fel d I by overlapping synthetic peptides and monoclonal antibodies against native and denatured Fel d I.,train
+1005328,1993,7679186,Mol Immunol,Epitopes on Cry j I and Cry j II for the human IgE antibodies cross-reactive between Cupressus sempervirens and Cryptomeria japonica pollen.,train
+1005353,2007,16423400,Mol Immunol,"Major mountain cedar allergen, Jun a 1, contains conformational as well as linear IgE epitopes.",train
+1005374,2005,16079500,Biol Pharm Bull,Determination of human linear IgE epitopes of Japanese cedar allergen Cry j 1.,train
+1005382,2006,15975657,Mol Immunol,Structural basis for epitope sharing between group 1 allergens of cedar pollen.,train
+1005417,2003,14563374,Mol Immunol,Major linear IgE epitopes of mountain cedar pollen allergen Jun a 1 map to the pectate lyase catalytic site.,train
+1005425,2003,12960334,J Immunol,"Dominating IgE-binding epitope of Bet v 1, the major allergen of birch pollen, characterized by X-ray crystallography and site-directed mutagenesis.",train
+1005453,2002,12569978,Clin Exp Allergy,"Phage-displayed Bet mim 1, a mimotope of the major birch pollen allergen Bet v 1, induces B cell responses to the natural antigen using bystander T cell help.",train
+1005464,2002,12270124,Biochem Biophys Res Commun,Identification of the amino acid residues in trichosanthin crucial for IgE response.,train
+1005470,2002,12373276,J Allergy Clin Immunol,Analysis of the major epitope of the alpha2 chain of bovine type I collagen in children with bovine gelatin allergy.,train
+1005483,2002,12115646,Eur J Immunol,DNA vaccine using invariant chain gene for delivery of CD4+ T cell epitope peptide derived from Japanese cedar pollen allergen inhibits allergen-specific IgE response.,train
+1005531,2001,11422162,Clin Exp Allergy,"Novel B and T cell epitopes of chicken ovomucoid (Gal d 1) induce T cell secretion of IL-6, IL-13, and IFN-gamma.",train
+1005557,1995,7534151,Int Arch Allergy Immunol,Rabbit IgG directed to a synthetic C-terminal peptide of the major grass pollen allergen Lol p I inhibits human basophil histamine release induced by natural Lol p I.,train
+1005614,1994,7508264,Biochim Biophys Acta,Identification of an IgE-binding determinant of the major allergen Myr p I from the venom of the Australian jumper ant Myrmecia pilosula.,train
+1005688,2000,11112859,Int Arch Allergy Immunol,Identification of a sequential B-cell epitope on major allergen (Cry j 1) of Japanese cedar (Cryptomeria japonica) pollen in mice.,train
+1005729,1991,1707915,J Immunol,Murine IgE and IgG responses to melittin and its analogs.,train
+1005736,1990,1699119,Mol Immunol,Antigenic and allergenic determinants of ovalbumin--III. MHC Ia-binding peptide (OA 323-339) interacts with human and rabbit specific antibodies.,train
+1005737,1990,1696355,Mol Immunol,Antibodies raised against peptide fragments of bovine alpha s1-casein cross-react with the intact protein only when the peptides contain both B and T cell determinants.,train
+1005755,1992,1379505,Int Arch Allergy Immunol,Antigenic analyses of Sugi basic protein by monoclonal antibodies: II. Detection of immunoreactive fragments in enzyme-cleaved Cry j I.,train
+1005942,2008,17896076,Arch Virol,Atypical status of bovine spongiform encephalopathy in Poland: a molecular typing study.,train
+1006019,1992,1378362,Clin Exp Immunol,Monoclonal antibody epitopes of mycobacterial 65-kD heat-shock protein defined by epitope scanning.,train
+1006053,2007,17403055,Clin Exp Immunol,Identification of a diagnostic antibody-binding region on the immunogenic protein EpC1 from Echinococcus granulosus and its application in population screening for cystic echinococcosis.,external
+1006062,2006,16817772,Viral Immunol,Neutralizing antibody responses of pigs infected with natural GP5 N-glycan mutants of porcine reproductive and respiratory syndrome virus.,external
+1006066,2005,15916786,Trans R Soc Trop Med Hyg,Oncospheral peptide-based ELISAs as potential seroepidemiological tools for Taenia solium cysticercosis/neurocysticercosis in Venezuela.,train
+1006074,2003,12682274,J Immunol,Development of peptide mimotopes of lipooligosaccharide from nontypeable Haemophilus influenzae as vaccine candidates.,train
+1006106,1997,9367414,Clin Exp Immunol,The relationship between colonization and haemagglutination inhibiting and B cell epitopes of Porphyromonas gingivalis.,train
+1006126,1993,7688821,J Virol,Mapping of B-neutralizing and T-helper cell epitopes on the bovine leukemia virus external glycoprotein gp51.,train
+1006157,1987,3552985,Infect Immun,Investigation of synthetic Escherichia coli heat-stable enterotoxin as an immunogen for swine and cattle.,train
+1006178,2005,15845483,Infect Immun,Immunological and protective effects of diepitopic subunit dental caries vaccines.,train
+1006215,1995,7543872,Immunology,Induction of feline immunodeficiency virus-specific cell-mediated and humoral immune responses following immunization with a multiple antigenic peptide from the envelope V3 domain.,train
+1006217,1994,7969186,Mol Immunol,Evaluation of the effect of Sm28GST-derived peptides in murine hepatosplenic schistosomiasis: interest of the lipopeptidic form of the C-terminal peptide.,train
+1006238,1996,8798979,AIDS Res Hum Retroviruses,Immunogenicity of variable regions of the surface envelope glycoprotein of HTLV type I and identification of new major epitopes in the 239-261 region.,external
+1006239,1994,8198868,AIDS Res Hum Retroviruses,Identification of novel neutralization-inducing regions of the human T cell lymphotropic virus type I envelope glycoproteins with human HTLV-I-seropositive sera.,train
+1006250,1994,7966208,J Med Microbiol,The potential protective immune responses to synthetic peptides containing conserved epitopes of Porphyromonas gingivalis fimbrial protein.,train
+1006288,2003,12885881,J Virol,Identification of foot-and-mouth disease virus-specific linear B-cell epitopes to differentiate between infected and vaccinated cattle.,external
+1006357,2005,15777938,J Immunol Methods,Analysis of the binding of monoclonal and polyclonal antibodies to the glycoproteins of antigenic variants of human respiratory syncytial virus by surface plasmon resonance.,train
+1006360,2003,14645912,J Gen Virol,Induction of an antigen-specific immune response and partial protection of cattle against challenge infection with foot-and-mouth disease virus (FMDV) after lipopeptide vaccination with FMDV-specific B-cell epitopes.,train
+1006381,2001,11226567,J Virol Methods,Type-independent detection of foot-and-mouth disease virus by monoclonal antibodies that bind to amino-terminal residues of capsid protein VP2.,external
+1006394,1999,10206701,Microbiology,Pseudomonas aeruginosa outer-membrane protein F epitopes are highly immunogenic in mice when expressed on a plant virus.,train
+1006425,1992,1370556,J Virol,Detailed mapping of the antigenicity of the surface unit glycoprotein of equine infectious anemia virus by using synthetic peptide strategies.,train
+1006497,1997,9276729,J Clin Invest,Localization of a domain in the FimH adhesin of Escherichia coli type 1 fimbriae capable of receptor recognition and use of a domain-specific antibody to confer protection against experimental urinary tract infection.,train
+1006500,1997,9141214,Vaccine,Subgroup specific protection of mice from respiratory syncytial virus infection with peptides encompassing the amino acid region 174-187 from the G glycoprotein: the role of cysteinyl residues in protection.,train
+1006511,1994,7496941,Clin Diagn Lab Immunol,Detection of antibodies to trans-activator protein (p40taxI) of human T-cell lymphotropic virus type I by a synthetic peptide-based assay.,external
+1006518,1991,1890164,J Clin Immunol,Different B-cell responses to human T-cell lymphotropic virus type I (HTLV-I) envelope synthetic peptides in HTLV-I-infected individuals.,train
+1006548,2002,12403923,Intervirology,Production of monospecific antibody to immunodominant epitopes of the caprine arthritis encephalitis virus transmembrane glycoprotein and analysis of their activity in vitro.,train
+1006565,2006,16384621,Virus Res,Antigenic structure analysis of glycosylated protein 3 of porcine reproductive and respiratory syndrome virus.,train
+1006582,2002,12054698,Exp Parasitol,Taenia solium: identification of specific antibody binding regions of metacestode 10-kDa protein.,train
+1006592,2001,11238854,J Virol,Epitope mapping porcine reproductive and respiratory syndrome virus by phage display: the nsp2 fragment of the replicase polyprotein contains a cluster of B-cell epitopes.,external
+1006609,1999,10502271,J Med Virol,Humoral and cell-mediated immune responses in humans to the NSP4 enterotoxin of rotavirus.,train
+1006619,1998,9499058,J Virol,A peptide mimic of a protective epitope of respiratory syncytial virus selected from a combinatorial library induces virus-neutralizing antibodies and reduces viral load in vivo.,external
+1006628,1996,8613367,Infect Immun,Defining antibody targets in Streptococcus oralis infection.,train
+1006639,1991,1718085,Virology,Synthetic peptides of the E2 glycoprotein of Venezuelan equine encephalomyelitis virus. II. Antibody to the amino terminus protects animals by limiting viral replication.,train
+1006677,2003,12890622,Virology,Antigenic sites of coxsackie A9 virus inducing neutralizing monoclonal antibodies protective in mice.,external
+1006686,2002,12239288,J Virol,Newcastle disease virus (NDV) marker vaccine: an immunodominant epitope on the nucleoprotein gene of NDV can be deleted or replaced by a foreign epitope.,external
+1006688,2002,12097401,J Immunol,Segregation of B and T cell epitopes of Treponema pallidum repeat protein K to variable and conserved regions during experimental syphilis infection.,train
+1006699,2000,11085234,Parasitology,Assessment of protective immune responses against hydatid disease in sheep by immunization with synthetic peptide antigens.,train
+1006700,2000,10936091,Virology,The HTLV-I orfI protein is recognized by serum antibodies from naturally infected humans and experimentally infected rabbits.,external
+1006704,2000,10709780,Immunol Lett,Cysticercosis: towards the design of a diagnostic kit based on synthetic peptides.,train
+1006708,1999,10374957,J Gen Virol,"Synergistic effect of immunization with a peptide cocktail inducing antibody, helper and cytotoxic T-cell responses on protection against respiratory syncytial virus.",external
+1006726,1994,8207401,J Gen Virol,Linear antigenic and immunogenic regions of the respiratory syncytial virus P protein.,external
+1006760,2002,12450690,Vaccine,Candidate peptide vaccine induced protection against classical swine fever virus.,train
+1006798,1993,8395074,Res Virol,Antibody responses to the env epitopes of human T-lymphotropic virus type I in rhesus macaques' naturally infected with simian T-lymphotropic virus type I.,train
+1006800,1992,1629342,J Clin Microbiol,Characterization of rubella virus-specific antibody responses by using a new synthetic peptide-based enzyme-linked immunosorbent assay.,train
+1006804,1991,1712105,Proc Natl Acad Sci U S A,Identification of type-specific linear epitopes in the glycoproteins gp46 and gp21 of human T-cell leukemia viruses type I and type II using synthetic peptides.,train
+1006817,1986,2428880,J Immunol,Envelope proteins of human T cell leukemia virus type I: characterization by antisera to synthetic peptides and identification of a natural epitope.,train
+1006840,1997,9047023,Biol Reprod,Immunogenicity and contraceptive potential of a human zona pellucida 3 peptide vaccine.,train
+1006960,2000,10843726,J Immunol,Ro60 peptides induce antibodies to similar epitopes shared among lupus-related autoantigens.,train
+1006967,1997,9184911,Int Immunol,Restricted CDR3 length of the heavy chain is characteristic of six randomly isolated disease-associated VH J558+ IgM autoantibodies in lupus prone motheaten mice.,train
+1007030,1990,1701300,J Autoimmun,Role of the first external domain of I-A beta chain in immune responses and diabetes in non-obese diabetic (NOD) mice.,train
+1007056,1995,7851025,Clin Exp Immunol,Unaltered thyroid function in mice responding to a highly immunogenic thyrotropin receptor: implications for the establishment of a mouse model for Graves' disease.,train
+1007097,1991,1723632,Autoimmunity,Structure-function studies of S-antigen: use of proteases to reveal a dominant uveitogenic site.,train
+1007098,1991,1723001,Autoimmunity,An autoantibody cross-reactive to hepatitis C virus core and a host nuclear antigen.,train
+1007128,1994,7519305,Mol Immunol,Profile of the regions of acetylcholine receptor alpha chain recognized by T-lymphocytes and by antibodies in EAMG-susceptible and non-susceptible mouse strains after different periods of immunization with the receptor.,external
+1007138,1991,1704032,J Immunol,"Induction of CD4+, human T lymphotropic virus type-1-specific cytotoxic T lymphocytes from patients with HAM/TSP. Recognition of an immunogenic region of the gp46 envelope glycoprotein of human T lymphotropic virus type-1.",train
+1007141,1994,7997850,Scand J Immunol,IgG subclass-associated differences in anti-schistosomal antibody specificity.,train
+1007152,1995,7551027,Microbiology,A linear B-cell epitope on the class 3 outer-membrane protein of Neisseria meningitidis recognized after vaccination with the Norwegian group B outer-membrane vesicle vaccine.,train
+1007153,1996,8828216,Microbiology,Immune responses to linear epitopes on the PorB protein of Neisseria meningitidis in patients with systemic meningococcal disease.,train
+1007156,1985,3977884,Biochem Biophys Res Commun,Antibody to a synthetic peptide detects a conserved region of retrovirus transmembrane proteins.,train
+1007157,1986,2419433,J Immunol,C-terminal region of human T cell lymphotropic virus type I (HTLVI) p19 core protein is immunogenic in humans and contains an HTLVI-specific epitope.,train
+1007158,1985,2994296,Virology,Detection of the myristylated gag-raf transforming protein with raf-specific antipeptide sera.,train
+1007159,1985,2997370,J Gen Virol,Immunological priming with synthetic peptides of foot-and-mouth disease virus.,train
+1007160,1982,7045684,Nature,Protection against foot-and-mouth disease by immunization with a chemically synthesized peptide predicted from the viral nucleotide sequence.,train
+1007161,1986,3026113,Virus Res,Localization and characterization of Sendai virus nonstructural C and C' proteins by antibodies against synthetic peptides.,train
+1007163,1986,2419429,J Immunol,Protective and nonprotective epitopes of chemically synthesized peptides of the NH2-terminal region of type 6 streptococcal M protein.,train
+1007164,1989,2466371,Virology,Synthetic peptides approach to identification of epitopes on bovine leukemia virus envelope glycoprotein gp51.,train
+1007167,1984,6425829,Proc Natl Acad Sci U S A,"Epitope-specific protective immunogenicity of chemically synthesized 13-, 18-, and 23-residue peptide fragments of streptococcal M protein.",train
+1007168,1988,2457624,J Immunol,Analysis of T and B cell epitopes of the Schistosoma mansoni P28 antigen in the rat model by using synthetic peptides.,train
+1007169,1983,6195292,J Exp Med,Type-specific immunogenicity of a chemically synthesized peptide fragment of type 5 streptococcal M protein.,train
+1007173,1997,9382755,Behring Inst Mitt,Pilin-based anti-Pseudomonas vaccines: latest developments and perspectives.,train
+1007191,1992,1326649,J Virol,"Mapping of homologous, amino-terminal neutralizing regions of human T-cell lymphotropic virus type I and II gp46 envelope glycoproteins.",train
+1007192,1991,1993465,Exp Parasitol,Trypanosoma cruzi: cellular and antibody response against the parasite in mice immunized with a 19-amino acid synthetic peptide.,train
+1007195,1997,9364680,Vaccine,Colinear synthesis of an antigen-specific B-cell epitope with a 'promiscuous' tetanus toxin T-cell epitope: a synthetic peptide immunocontraceptive.,train
+1007224,2007,17686790,Rheumatology (Oxford),Antibodies against the VRT101 laminin epitope correlate with human SLE disease activity and can be removed by extracorporeal immunoadsorption.,train
+1007245,2005,16210660,J Immunol,Treatment with a laminin-derived peptide suppresses lupus nephritis.,train
+1007356,1992,1280512,Br J Rheumatol,The immune response to and expression of cross-reactive retroviral gag sequences in autoimmune disease.,external
+1007357,1992,1379677,Mol Immunol,Recognition of multiple epitopes in the coiled-coil domain of lamin B by human autoantibodies.,train
+1007630,2006,16923793,Infect Immun,Antigenic variation of TprK V regions abrogates specific antibody binding in syphilis.,train
+1007799,1985,2983321,Proc Natl Acad Sci U S A,Synthetic peptides from four separate regions of the poliovirus type 1 capsid protein VP1 induce neutralizing antibodies.,external
+1007995,2005,15725471,Leuk Res,Characterization of HTLV envelope seroreactivity in large granular lymphocyte leukemia.,external
+1008011,2005,15970301,Toxicon,Localization of epitopes in the toxins of Tityus serrulatus scorpions and neutralizing potential of therapeutic antivenoms.,train
+1008022,2003,14568972,J Immunol,Antibodies to keyhole limpet hemocyanin cross-react with an epitope on the polysaccharide capsule of Cryptococcus neoformans and other carbohydrates: implications for vaccine development.,external
+1008026,2003,12522050,Clin Diagn Lab Immunol,"Identification of B- and T-cell epitopes of BB, a carrier protein derived from the G protein of Streptococcus strain G148.",external
+1008063,2002,12404172,J Infect Dis,Cross-reactivity between immunodominant human T lymphotropic virus type I tax and neurons: implications for molecular mimicry.,external
+1008103,2000,11027594,Biochem Biophys Res Commun,Antigenicity of chimeric synthetic peptides based on HTLV-1 antigens and the impact of epitope orientation.,external
+1008112,1999,10075164,Vaccine,A peptide construct containing B-cell and T-cell epitopes from the foot-and-mouth disease viral VP1 protein induces efficient antiviral protection.,external
+1008115,1999,10501234,Vaccine,Delineation of a neutralizing subregion within the immunodominant epitope (GH loop) of foot-and-mouth disease virus VP1 which does not contain the RGD motif.,external
+1008116,1999,10506658,Vaccine,Deconstructing the antigenic profile of a protective epitope from measles virus fusion protein using overlapping peptides.,external
+1008162,1997,9121835,Parasite Immunol,Analysis of the immune response elicited by a multiple antigen peptide (MAP) composed of two distinct protective antigens derived from the parasite Schistosoma mansoni.,train
+1008164,1997,9171344,EMBO J,Adenovirus type 5 fiber knob binds to MHC class I alpha2 domain at the surface of human epithelial and B lymphoblastoid cells.,train
+1008178,1996,8972902,Gene,The major subunit ClpG of Escherichia coli CS31A fibrillae as an expression vector for different combinations of two TGEV coronavirus epitopes.,train
+1008220,1994,8063763,J Biol Chem,Localization of the affinity peptide-substrate inactivator site on recombinant vitamin K-dependent carboxylase.,train
+1008226,1993,8225617,Infect Immun,Comparative immunochemistry of two fragments from domains Ib and III of Pseudomonas aeruginosa exotoxin A.,train
+1008267,1991,1893633,Clin Exp Immunol,Analysis of the molecular mimicry between HLA-B27 and a bacterial OmpA protein using synthetic peptides.,external
+1008276,1991,1706321,Infect Immun,Identification of linear B-cell determinants of pertussis toxin associated with the receptor recognition site of the S3 subunit.,train
+1008290,1990,2139651,J Bacteriol,Surface topology of the Escherichia coli K-12 ferric enterobactin receptor.,external
+1008298,1990,1693663,J Gen Virol,Four major antigenic sites of the coronavirus transmissible gastroenteritis virus are located on the amino-terminal half of spike glycoprotein S.,train
+1008313,1988,2835507,J Virol,Analysis of neutralizing epitopes on foot-and-mouth disease virus.,external
+1008331,1987,2443612,J Gen Virol,Identification of a synthetic peptide as part of a major neutralization epitope of respiratory syncytial virus.,external
+1008334,1986,2418152,J Gen Virol,An epitope located at the C terminus of isolated VP1 of foot-and-mouth disease virus type O induces neutralizing activity but poor protection.,external
+1008393,2000,11395136,Mol Immunol,Molecular analysis of peptides from the GH loop of foot-and-mouth disease virus C-S30 using surface plasmon resonance: a role for kinetic rate constants.,external
+1008396,1999,10482555,J Virol,Naturally occurring mutations within 39 amino acids in the envelope glycoprotein of maedi-visna virus alter the neutralization phenotype.,train
+1008411,1994,8045592,Immunology,The potential of immunization with synthetic peptides to overcome the immunosuppressive effect of maternal anti-measles virus antibodies in young mice.,external
+1008412,1993,7507452,FEMS Microbiol Lett,Mapping of the mAb73 epitope on Ad2 E1A proteins with random peptide libraries and deletion mutants.,train
+1008413,1993,7690714,FEBS Lett,Use of substituted and tandem-repeated peptides to probe the relevance of the highly conserved RGD tripeptide in the immune response against foot-and-mouth disease virus.,train
+1008414,1993,7684873,Virology,A subviral particle binding domain on the rotavirus nonstructural glycoprotein NS28.,train
+1008484,1998,9473224,Blood,"Antipeptide monoclonal antibodies to defined fibrinogen Aalpha chain regions: anti-Aalpha 487-498, a structural probe for fibrinogenolysis.",external
+1008488,1997,9015762,J Cell Biochem,Binding site on human C-reactive protein (CRP) recognized by the leukocyte CRP-receptor.,train
+1008571,1995,8744984,Toxicon,"Immunogenicity of mastoparan B, a cationic tetradecapeptide isolated from the hornet (Vespa basalis) venom, and its structural requirements.",train
+1008590,1994,7887026,Vaccine,Effective induction of neutralizing antibodies with the amino terminus of VP2 of canine parvovirus as a synthetic peptide.,train
+1008595,1993,7504381,Vaccine,Immunogenicity of a synthetic oligopeptide corresponding to antigenically common T-helper and B-cell neutralizing epitopes of the major outer membrane protein of Chlamydia trachomatis.,train
+1008596,1992,1639510,Infect Immun,Characterization of the humoral response induced by a peptide corresponding to variable domain IV of the major outer membrane protein of Chlamydia trachomatis serovar E.,train
+1008600,1990,1692839,J Biol Chem,Epitopes and active sites of the RecA protein.,train
+1008604,1988,2457068,J Gen Virol,Location of a neutralizing epitope for the haemagglutinin-neuraminidase glycoprotein of Newcastle disease virus.,external
+1008732,2005,15919140,Vaccine,Characterisation of the antibody response to a totally synthetic immunocontraceptive peptide vaccine based on LHRH.,train
+1008745,1995,7722329,J Immunol,Molecular basis of the complement C7 M/N polymorphism. A neutral amino acid substitution outside the epitope of the allospecific monoclonal antibody WU 4-15.,external
+1008754,2002,12127784,Virology,Mapping of B-cell epitopes of hemagglutinin protein of rinderpest virus.,train
+1008766,1998,9551983,J Immunol,Peptides that mimic the group B streptococcal type III capsular polysaccharide antigen.,train
+1008775,1994,7513917,Virology,Identification of serotype-specific and nonserotype-specific B-cell epitopes of coxsackie B virus using synthetic peptides.,external
+1008927,1993,8393912,J Gen Virol,Identification of a fifth neutralizable site on type O foot-and-mouth disease virus following characterization of single and quintuple monoclonal antibody escape mutants.,train
+1008935,1991,1705241,Infect Immun,Antigenic determinants of the chlamydial major outer membrane protein resolved at a single amino acid level.,external
+1009091,1993,7685736,Immunol Lett,Peptide-mapping of three neutralizing epitopes into predicted biologically active sites of human interferon-alpha 2.,train
+1009102,2008,18342409,Vaccine,Chimeric foot-and-mouth disease viruses: evaluation of their efficacy as potential marker vaccines in cattle.,external
+1009110,1998,9569465,Vaccine,Induction of anti foot and mouth disease virus T and B cell responses in cattle immunized with a peptide representing ten amino acids of VP1.,external
+1009113,1997,9376364,Biochemistry,Thermodynamic analysis of the interaction between a bactericidal antibody and a PorA epitope of Neisseria meningitidis.,external
+1009119,1994,7523368,J Biol Chem,Conformational mimicry of a chlamydial neutralization epitope on filamentous phage.,train
+1009120,1994,7517392,J Bacteriol,Genetic insertion and exposure of a reporter epitope in the ferrichrome-iron receptor of Escherichia coli K-12.,train
+1009127,1993,8460497,Virology,Architecture of physalis mottle tymovirus as probed by monoclonal antibodies and cross-linking studies.,train
+1009129,1993,8423159,J Bacteriol,Use of synthetic peptides and site-specific antibodies to localize a diphtheria toxin sequence associated with ADP-ribosyltransferase activity.,train
+1009135,1990,1694217,J Exp Med,Identification and characterization of T helper cell epitopes of the major outer membrane protein of Chlamydia trachomatis.,train
+1009136,1990,2155177,Immunology,Neutralizing antibodies to all seven serotypes of foot-and-mouth disease virus elicited by synthetic peptides.,external
+1009144,1983,6191202,Mol Immunol,Immunochemical studies of tobacco mosaic virus--V. Localization of four epitopes in the protein subunit by inhibition tests with synthetic peptides and cleavage peptides from three strains.,external
+1009305,2001,11689048,Virology,Characterization of monoclonal antibodies raised against recombinant respiratory syncytial virus nucleocapsid (N) protein: identification of a region in the carboxy terminus of N involved in the interaction with P protein.,external
+1009311,1998,9787653,Arch Virol,Characterization of intertype specific epitopes on adenovirus hexons.,train
+1009313,1997,9325111,J Mol Biol,Assembly of physalis mottle virus capsid protein in Escherichia coli and the role of amino and carboxy termini in the formation of the icosahedral particles.,train
+1009331,1993,7678312,J Virol,An antibody- and synthetic peptide-defined rubella virus E1 glycoprotein neutralization domain.,train
+1009333,1991,2033389,J Gen Virol,Use of synthetic peptides to locate neutralizing antigenic domains on the fusion protein of respiratory syncytial virus.,external
+1009334,1991,1711742,Vaccine,Neutralizing epitopes of human parainfluenza virus type 3 are conformational and cannot be imitated by synthetic peptides.,train
+1009382,2008,18039684,J Biochem,"Anti-peptide antibodies for examining the conformation, molecular assembly and localization of an intracellular protein, ribosomal protein S6, in vivo.",train
+1009444,1992,1385315,Immunology,Antibody responses to non-immunogenic synthetic peptides induced by co-immunization with immunogenic peptides.,train
+1009551,1993,7684728,Infect Immun,Identification of B-cell epitopes on the S4 subunit of pertussis toxin.,train
+1009552,1992,1627806,Blood,Failure to detect evidence of human T-lymphotropic virus (HTLV) type I and type II in blood donors with isolated gag antibodies to HTLV-I/II.,external
+1009623,1997,9234211,J Reprod Immunol,Induction of native protein reactive antibodies by immunization with peptides containing linear B-cell epitopes defined by anti-porcine ZP3 beta monoclonal antibodies.,train
+1009717,2007,17584439,J Fish Dis,Identification of B-cell epitopes on the betanodavirus capsid protein.,train
+1009725,2002,11750040,Immunol Lett,"Molecular localization and crossreactivity of two epitopes of noxiustoxin from scorpion Centruroides noxius, identified by a panel of monoclonal antibodies and peptide mimotopes.",train
+1009732,1998,9420281,J Virol,A similar pattern of interaction for different antibodies with a major antigenic site of foot-and-mouth disease virus: implications for intratypic antigenic variation.,train
+1009742,1993,7506297,J Gen Virol,Binding of neutralizing monoclonal antibodies to regions of the fusion protein of respiratory syncytial virus expressed in Escherichia coli.,external
+1009753,1990,1691177,J Biol Chem,Determinants of OmpF porin antigenicity and structure.,train
+1009756,1984,6085200,Virus Res,"Location of neutralizing epitopes defined by monoclonal antibodies generated against the outer capsid polypeptide, VP1, of foot-and-mouth disease virus A12.",external
+1009950,1993,8500904,Infect Immun,Immunogenicity of overlapping synthetic peptides covering the entire sequence of Haemophilus influenzae type b outer membrane protein P2.,train
+1009951,1993,7508237,J Mol Recognit,Epitope analysis using kinetic measurements of antibody binding to synthetic peptides presenting single amino acid substitutions.,train
+1009952,1993,7683463,Biochem Biophys Res Commun,Analysis of the putative E1 envelope and NS4a epitope regions of HCV type 3.,train
+1009959,1989,2528586,J Immunol,Immunodominant sites of human T cell lymphotropic virus type 1 envelope protein for murine helper T cells.,train
+1010024,2000,10636844,J Biol Chem,"The second messenger binding site of inositol 1,4,5-trisphosphate 3-kinase is centered in the catalytic domain and related to the inositol trisphosphate receptor site.",train
+1010185,1999,10231093,Immunotechnology,An in vitro selected binding protein (affibody) shows conformation-dependent recognition of the respiratory syncytial virus (RSV) G protein.,external
+1010189,1998,9461548,Biochem J,Neutralizing epitope mapping of six beta1-bungarotoxin monoclonal antibodies and its application in beta1-bungarotoxin peptide vaccine design.,external
+1010194,1996,8914766,Clin Diagn Lab Immunol,"Characterization of monoclonal antibody B7, which neutralizes the cytotoxicity of Pseudomonas aeruginosa exotoxin A.",train
+1010199,1995,7561778,J Gen Virol,Immunogenicity of poliovirus B and T cell epitopes presented by hybrid porcine parvovirus particles.,train
+1010251,2007,17675186,Life Sci,"Identification, synthesis and properties of a consensus peptide recognized by a monoclonal antibody directed to various type I cytokine receptors.",train
+1010278,1998,9538003,Biochemistry,Deletion of amino acids Glu146-->Arg160 in human apolipoprotein A-I (ApoA-ISeattle) alters lecithin:cholesterol acyltransferase activity and recruitment of cell phospholipid.,external
+1010282,1997,9406921,Brain Res Mol Brain Res,A truncated Reelin protein is produced but not secreted in the 'Orleans' reeler mutation (Reln[rl-Orl]).,external
+1010306,1993,7679377,Infect Immun,Structure-function analyses of diphtheria toxin by use of monoclonal antibodies.,train
+1010398,1999,10516045,J Virol,Amino acid changes at positions 173 and 187 in the human T-cell leukemia virus type 1 surface glycoprotein induce specific neutralizing antibodies.,external
+1010413,1992,1281197,J Immunol,"T and B cell epitope mapping of SM23, an integral membrane protein of Schistosoma mansoni.",train
+1010418,1989,2471791,J Gen Virol,Antigenicity of the measles virus haemagglutinin studied by using synthetic peptides.,external
+1010423,1987,2434606,J Gen Virol,Antigenicity and immunogenicity of synthetic peptides of foot-and-mouth disease virus.,external
+1010470,2003,12946100,Cytokine,Change in the accessibility of an epitope of the human granulocyte-colony stimulating factor after binding to receptors.,external
+1010493,1999,10499426,Peptides,Expansion of helper T-cell recognition in mice immunized with a synthetic peptide corresponding to the C-terminal thyrotropin receptor-specific insert.,train
+1010520,1996,8638953,Arch Biochem Biophys,Antibody binding to a peptide but not the whole protein by recognition of the C-terminal carboxy group.,external
+1010549,1992,1372903,J Biol Chem,Epitope mapping of anti-recA protein IgGs by region specified polymerase chain reaction mutagenesis.,train
+1010624,1994,7514678,J Virol,Mapping and characterization of antigenic epitopes and the nucleic acid-binding domains of the VP6 protein of bluetongue viruses.,train
+1010657,1999,10076509,Arch Virol,Pathotyping isolates of Newcastle disease virus using antipeptide antibodies to pathotype-specific regions of their fusion and hemagglutinin-neuraminidase proteins.,train
+1010674,1993,7679743,J Virol,Identification of an immunodominant linear neutralization domain on the S2 portion of the murine coronavirus spike glycoprotein and evidence that it forms part of complex tridimensional structure.,train
+1010676,1992,1371169,J Virol,Analysis of T- and B-cell epitopes of capsid protein of rubella virus by using synthetic peptides.,train
+1010680,1990,1703215,J Gen Virol,Neutralizing antibodies to human rhinovirus produced in laboratory animals and humans that recognize a linear sequence from VP2.,train
+1010741,1998,9685389,J Biol Chem,Molecular identification of the cross-reacting epitope on alphaM beta2 integrin I domain recognized by anti-alphaIIb beta3 monoclonal antibody 7E3 and its involvement in leukocyte adherence.,external
+1010792,1990,1692160,Science,Peptide immunogen mimicry of a protein-specific structural epitope on human choriogonadotropin.,train
+1010795,1989,2590217,Biochem Biophys Res Commun,Monospecific antibodies against a synthetic peptide predicted from the alpha-3 nicotinic receptor cDNA inhibit binding of [3H]nicotine to rat brain nicotinic cholinergic receptor.,train
+1010867,2007,18037781,Microbiol Immunol,Peptide mimotopes of complex carbohydrates in Salmonella enterica serovar typhi which react with both carbohydrate-specific monoclonal antibody and polyclonal sera from typhoid patients.,train
+1010878,2003,12791850,J Clin Microbiol,Precise characterization of norovirus (Norwalk-like virus)-specific monoclonal antibodies with broad reactivity.,train
+1010890,1994,7535942,Res Virol,Ability of linear and cyclic peptides of neutralization antigenic site 1 of poliovirus type 1 to induce virus cross-reactive and neutralizing antibodies.,external
+1010893,1992,1374982,Virology,Epitopic mapping of linear and conformation-dependent antigenic determinants on GP5 of five U.S. bluetongue viruses.,train
+1010903,1987,2438378,J Gen Virol,Neutralization of foot-and-mouth disease virus can be mediated through any of at least three separate antigenic sites.,train
+1010913,1998,9521101,Protein Sci,Determination and analysis of antigenic epitopes of prostate specific antigen (PSA) and human glandular kallikrein 2 (hK2) using synthetic peptides and computer modeling.,external
+1010933,2003,12859984,Arch Biochem Biophys,Site-specific antibodies against hydrophilic domains of subunit III of bovine heart cytochrome c oxidase affect enzyme function.,train
+1011075,1992,1522798,Microb Pathog,Epitope analysis of an immunodominant domain on the P1 protein of Haemophilus influenzae type b using synthetic peptides and anti-idiotypic antibodies.,train
+1011080,1989,2471783,J Gen Virol,Epitope mapping of foot-and-mouth disease virus with neutralizing monoclonal antibodies.,external
+1011149,2000,10970733,J Mol Biol,Mass spectral analysis of a protein complex using single-chain antibodies selected on a peptide target: applications to functional genomics.,train
+1011156,1999,10374924,Life Sci,Identification of linear surface epitopes on the guinea pig sperm membrane protein PH-20.,train
+1011260,2006,16125281,Vaccine,Characterization of a peptide vaccine candidate mimicking an oligosaccharide epitope of Neisseria gonorrhoeae and resultant immune responses and function.,train
+1011265,2001,11390107,Vet Microbiol,Analysis of the functional domains of Arcanobacterium pyogenes pyolysin using monoclonal antibodies.,external
+1011285,1993,7681777,Eur J Biochem,Epitope mapping and accessibility of immunodominant regions of yeast plasma membrane H(+)-ATPase.,train
+1011288,1991,1716655,J Gen Virol,Influence of the C terminus of the small protein subunit of bean pod mottle virus on the antigenicity of the virus determined using monoclonal antibodies and anti-peptide antiserum.,external
+1011476,2006,16584854,Vet Microbiol,Selection of immunodominant mimics of IROMP-99 of rabbit Pasteurella multocida from a random 12-peptide library.,train
+1011483,1999,10475088,Virus Res,Characterization of the immunodominant cross-reacting epitope of visna maedi virus and caprine arthritis-encephalitis virus capsid antigen.,train
+1011489,1997,9094683,J Virol,Antigenic structure of the central conserved region of protein G of bovine respiratory syncytial virus.,train
+1011495,1996,8760280,Mol Immunol,Protection against alpha-bungarotoxin poisoning by immunization with synthetic toxin peptides.,train
+1011501,1993,8406867,Infect Immun,Inhibition of glucosyltransferase activities of Streptococcus mutans by a monoclonal antibody to a subsequence peptide.,train
+1011503,1993,7682630,J Virol,Protein P4 of double-stranded RNA bacteriophage phi 6 is accessible on the nucleocapsid surface: epitope mapping and orientation of the protein.,train
+1011505,1993,7692683,Vaccine,Induction of feline leukaemia virus-neutralizing antibodies by immunization with synthetic peptides derived from the FeLV env gene.,train
+1011509,1992,1381514,Res Virol,Detection of potyviruses with antisera to synthetic peptides.,train
+1011512,1990,1694613,Vaccine,Critical role of neighbouring sequences on the immunogenicity of the C3 poliovirus neutralization epitope expressed at the surface of recombinant bacteria.,external
+1011521,1983,6310403,Nature,Priming for and induction of anti-poliovirus neutralizing antibodies by synthetic peptides.,external
+1011580,1999,10537080,J Neurochem,Regional distribution and developmental changes of GluR1-flop protein revealed by monoclonal antibody in rat brain.,external
+1011683,1993,7693669,J Biol Chem,Unfolding/refolding studies on bovine beta-lactoglobulin with monoclonal antibodies as probes. Does a renatured protein completely refold?,train
+1011693,1998,9738444,FEBS Lett,Engineering of solvent-exposed loops in Escherichia coli beta-galactosidase.,train
+1011700,1993,7504366,Virology,Topology of the major capsid protein P3 of bacteriophage PRD1: analysis using monoclonal antibodies and C-terminally truncated proteins.,train
+1011706,1993,8093447,J Bacteriol,"Proteus mirabilis MR/P fimbriae: molecular cloning, expression, and nucleotide sequence of the major fimbrial subunit gene.",train
+1011779,1999,10553005,J Lipid Res,Epitope mapping for the anti-rabbit cholesteryl ester transfer protein monoclonal antibody that selectively inhibits triglyceride transfer.,train
+1011784,1998,9692859,J Immunol Methods,"An ELISA for a multiphosphorylated peptide, alpha(s1)-casein(59-79).",train
+1011817,1991,1706709,J Biol Chem,The E1 functional epitope of the human interferon gamma is a nuclear targeting signal-like element. Mapping of the E1 epitope.,train
+1011891,1999,10024569,Infect Immun,Linear peptide specificity of bovine antibody responses to p67 of Theileria parva and sequence diversity of sporozoite-neutralizing epitopes: implications for a vaccine.,train
+1011904,1993,7680389,J Virol,Novel monoclonal antibodies that differentiate between the binding of pp60c-src or protein phosphatase 2A by polyomavirus middle T antigen.,train
+1011905,1993,7679572,Arch Virol,Antigenic analysis of bean pod mottle virus using linear and cyclized synthetic peptides.,external
+1011975,1996,8760596,Int J Cancer,Characterization and epitope mapping of several new anti-P-glycoprotein monoclonal antibodies.,external
+1011997,1991,1704890,J Biol Chem,The epitopes of apolipoprotein A-I define distinct structural domains including a mobile middle region.,external
+1012049,2007,17653272,PLoS One,Rapid identification of malaria vaccine candidates based on alpha-helical coiled coil protein motif.,external
+1012089,2003,12887105,Cell Mol Biol (Noisy-le-grand),Peptide mimotopes as prototypic templates of broad-spectrum surrogates of carbohydrate antigens.,external
+1012100,1988,3048703,Cell,"Sequence requirements for nucleolar localization of human T cell leukemia virus type I pX protein, which regulates viral RNA processing.",external
+1012107,1993,8325711,Int J Cancer,A novel monoclonal antibody specifically reactive with human T-lymphotropic virus type-II (HTLV-II) envelope protein.,external
+1012113,1992,1506984,J Clin Lab Anal,"Sensitive enzyme immunoassay (immune complex transfer enzyme immunoassay) for (antihuman T-cell leukemia virus type I) immunoglobulin G in serum using a synthetic peptide, Ala-Cys-Env gp46(237-262), as antigen.",external
+1012116,1991,1900332,J Clin Lab Anal,"Immune complex transfer enzyme immunoassay for (anti-human T-cell leukemia virus type I) IgG in serum using a synthetic peptide, Env gp46(188-209), as antigen.",external
+1012118,1993,7690394,J Gen Microbiol,Mapping of a surface-exposed B-cell epitope to the variable sequent 3 of the major outer-membrane protein of Chlamydia trachomatis.,train
+1012119,1991,1711082,J Immunol,Identification of a neutralization epitope on the envelope gp46 antigen of human T cell leukemia virus type I and induction of neutralizing antibody by peptide immunization.,external
+1012168,1996,9226697,Parasite Immunol,Two different 8 kDa monomers are involved in the oligomeric organization of the native Echinococcus granulosus antigen B.,train
+1012219,2003,14529536,Curr Protein Pept Sci,GB virus C (GBV-C) / hepatitis G virus (HGV): towards the design of synthetic peptides-based biosensors for immunodiagnosis of GBV-C/HGV infection.,train
+1012231,1993,7681341,J Eukaryot Microbiol,Common epitopes in the circumsporozoite proteins of Plasmodium berghei and Plasmodium gallinaceum identified by monoclonal antibodies to the P. gallinaceum circumsporozoite protein.,train
+1012236,1991,1718309,J Protein Chem,Epitope mapping of snake venom phospholipases A2 with pseudexin monoclonal antibodies.,train
+1012243,1999,10480553,Microbiol Immunol,"Potentiation of immune response against the RESA peptides of Plasmodium falciparum by incorporating a universal T-cell epitope (CS.T3) and an immunomodulator (polytuftsin), and delivery through liposomes.",train
+1012253,1995,7567063,Oral Microbiol Immunol,Identification of linear antigenic sites on the Porphyromonas gingivalis 43-kDa fimbrillin subunit.,train
+1012259,2007,17627594,Protein Pept Lett,Chimeric T helper-B cell peptides induce protective response against Japanese encephalitis virus in mice.,train
+1012273,1997,9382733,Behring Inst Mitt,Epitope analysis of the CS3 fimbrial subunit of human enterotoxigenic Escherichia coli and the construction of novel CS3::ST and CS3::LT-B immunogens.,train
+1012292,2000,10725123,J Agric Food Chem,Characterization of a monoclonal antibody specific for HMW subunits of glutenin and its use to investigate glutenin polymers.,train
+1012294,2008,18607674,Arch Virol,Characterization of antibody responses against a neutralizing epitope on the glycoprotein E2 of classical swine fever virus.,train
+1012301,2008,18555564,Vaccine,Multi-epitope DNA vaccine linked to the A2/B subunit of cholera toxin protect mice against Toxoplasma gondii.,train
+1012312,2008,18533276,Immunol Lett,A chimeric multi-epitope DNA vaccine elicited specific antibody response against severe acute respiratory syndrome-associated coronavirus which attenuated the virulence of SARS-CoV in vitro.,train
+1012318,2008,18511159,Vaccine,Development of a universal influenza A vaccine based on the M2e peptide fused to the papaya mosaic virus (PapMV) vaccine platform.,train
+1012365,2008,18400009,FEMS Immunol Med Microbiol,Fine-epitope mapping of an antibody that binds the ectodomain of influenza matrix protein 2.,train
+1012370,2008,18380806,Microbiol Immunol,"Generation and characterization of human monoclonal antibodies to G5, a linear neutralization epitope on glycoprotein of rabies virus, by phage display technology.",train
+1012376,2008,18366069,J Med Virol,A part of the VP4 capsid protein exhibited by coxsackievirus B4 E2 is the target of antibodies contained in plasma from patients with type 1 diabetes.,train
+1012390,2008,18316223,Microbes Infect,T cell epitope-based peptide-DNA dual vaccine induces protective immunity against Schistosoma japonicum infection in C57BL/6J mice.,train
+1012392,2008,18307593,J Viral Hepat,Monoclonal antibody recognizing N-terminal epitope of hepatitis C virus nonstructural 5B inhibits viral RNA replication.,train
+1012402,2008,17931371,J Gastroenterol Hepatol,Demonstration of an association between detection of IgG antibody reactivity towards the C-terminal region of the preS1 protein of hepatitis B virus and the capacity to respond to interferon therapy in chronic hepatitis B.,train
+1012418,1995,8569533,Microbiol Immunol,Anti-hepatitis A virus antibody response elicited in mice by different forms of a synthetic VP1 peptide.,train
+1012426,2008,18435802,Clin Exp Immunol,Identification of immunoglobulin E (IgE)-binding epitopes and recombinant IgE reactivities of a latex cross-reacting Indian jujube Ziz m 1 allergen.,train
+1012437,2008,18489063,Cell Immunol,A novel H2A-E+ transgenic model susceptible to human but not mouse thyroglobulin-induced autoimmune thyroiditis: identification of mouse pathogenic epitopes.,train
+1012438,2008,18474629,J Exp Med,Breaking tolerance to the natural human liver autoantigen cytochrome P450 2D6 by virus infection.,train
+1012763,1992,1383117,Hepatology,Two distinct subtypes of hepatitis C virus defined by antibodies directed to the putative core protein.,train
+1012785,1992,1385347,Int J Pept Protein Res,Novel version of Multiple Antigenic Peptide allowing incorporation on a cysteine functionalized lysine tree.,train
+1012800,2000,11275260,Mol Immunol,"Isolation and structure-functional characterization of phage display library-derived mimotopes of noxiustoxin, a neurotoxin of the scorpion Centruroides noxius Hoffmann.",train
+1012806,1994,8014488,J Infect Dis,Localization and diagnostic application of immunodominant domains of the BFRF3-encoded Epstein-Barr virus capsid protein.,train
+1012810,1986,2422294,J Infect Dis,Scrapie and cellular prion proteins share polypeptide epitopes.,train
+1012846,2004,14512301,Blood,Antibodies against lepirudin are polyspecific and recognize epitopes on bivalirudin.,train
+1012852,1994,7513923,Virology,Identification of binding sites for neutralizing monoclonal antibodies on the 14-kDa fusion protein of orthopox viruses.,train
+1013244,1997,18945172,Phytopathology,Monoclonal antibodies detect a single amino Acid difference between the coat proteins of soilborne wheat mosaic virus isolates: implications for virus structure.,train
+1013324,2008,18816071,Anal Chem,Kinetics of antigen-antibody interactions employing a MALDI mass spectrometry immunoassay.,train
+1013383,1993,8514393,Infect Immun,Antigenicity and immunogenicity of a synthetic peptide derived from a glucan-binding domain of mutans streptococcal glucosyltransferase.,external
+1013400,1990,2185331,J Exp Med,"Antibody activity in ankylosing spondylitis sera to two sites on HLA B27.1 at the MHC groove region (within sequence 65-85), and to a Klebsiella pneumoniae nitrogenase reductase peptide (within sequence 181-199).",train
+1013413,1995,9634810,Biotechnology (N Y),Improved mimicry of a foot-and-mouth disease virus antigenic site by a viral peptide displayed on beta-galactosidase surface.,train
+1013419,1990,2140339,Infect Immun,Inhibition of Streptococcus mutans glucosyltransferase activity by antiserum to a subsequence peptide.,train
+1013459,1995,7494059,J Clin Microbiol,Immunological detection of penicillin-binding protein 2' of methicillin-resistant staphylococci by using monoclonal antibodies prepared from synthetic peptides.,train
+1013572,2008,18682819,Clin Dev Immunol,A possible link between infection with burkholderia bacteria and systemic lupus erythematosus based on epitope mimicry.,train
+1013646,1985,16453613,EMBO J,A major part of the polypeptide chain of tobacco mosaic virus protein is antigenic.,external
+1013657,1993,7681043,Infect Immun,Identification of antigenic epitopes in an alanine-rich repeating region of a surface protein antigen of Streptococcus mutants.,external
+1013660,2004,15213111,Infect Immun,"Epitope structure of the Bordetella pertussis protein P.69 pertactin, a major vaccine component and protective antigen.",external
+1013670,2009,19070391,J Hepatol,Identification of serologically silent occult hepatitis C virus infection by detecting immunoglobulin G antibody to a dominant HCV core peptide epitope.,external
+1013674,2009,19059648,Mol Immunol,"Fine mapping of antigenic epitopes on capsid proteins of porcine circovirus, and antigenic phenotype of porcine circovirus type 2.",external
+1013679,2009,19046591,Virology,Development of a live attenuated antigenic marker classical swine fever vaccine.,external
+1013685,2009,19015042,Microbes Infect,Recombinant peptide replicates immunogenicity of synthetic linear peptide chimera for use as pre-erythrocytic stage malaria vaccine.,external
+1013688,2009,19005024,Clin Vaccine Immunol,Peptide-based antibody detection for tuberculosis diagnosis.,external
+1013696,2008,18977037,J Neuroimmunol,PrP antibody binding-induced epitope modulation evokes immunocooperativity.,external
+1013736,2008,18771700,Vaccine,Immunological profile of a Plasmodium vivax AMA-1 N-terminus peptide-carbon nanotube conjugate in an infected Plasmodium berghei mouse model.,external
+1013761,2004,19003255,Cytotechnology,Generation of mouse-human hybridomas secreting antibodies against peanut allergen Ara h1.,external
+1013856,2008,18842794,Am J Clin Nutr,Fine specificity of monoclonal antibodies against celiac disease-inducing peptides in the gluteome.,external
+1013876,2008,18821669,Arthritis Rheum,Antibodies to citrullinated alpha-enolase peptide 1 are specific for rheumatoid arthritis and cross-react with bacterial enolase.,train
+1013957,1996,9022703,Eur J Biochem,"A conserved sequence region of scorpion toxins rendered immunogenic induces broadly cross-reactive, neutralizing antibodies.",external
+1013974,1997,9548517,J Immunol,IgE from latex-allergic patients binds to cloned and expressed B cell epitopes of prohevein.,external
+1013986,1997,9151961,Eur J Biochem,"Mapping and mutational analysis of the IgE-binding epitopes on Ara h 1, a legume vicilin protein and a major allergen in peanut hypersensitivity.",external
+1013992,2001,19003321,Cytotechnology,Epitope analysis of human monoclonal antibody specific for rice allergenic protein generated by in vitro immunization.,external
+1013994,1999,10378685,Mol Immunol,Murine B-cell and T-cell epitopes of the allergen Hev b 5 from natural rubber latex.,external
+1013995,2007,17705340,J Mol Recognit,Systematic epitope analysis of the p26 EIAV core protein.,external
+1013996,2008,18234310,J Allergy Clin Immunol,Peanut epitopes for IgE and IgG4 in peanut-sensitized children in relation to severity of peanut allergy.,external
+1014305,2003,12526055,J Med Virol,Enterovirus infection may induce humoral immune response reacting with islet cell autoantigens in humans.,train
+1014740,1999,10433087,Autoimmunity,Antibodies to a microbial peptide sharing sequence homology with betaA3-crystallin damage lens epithelial cells in vitro and in vivo.,train
+1015046,2009,19051205,J Mol Recognit,Investigations into the development of catalytic activity in anti-acetylcholinesterase idiotypic and anti-idiotypic antibodies.,train
+1015095,2005,15832289,Eur J Immunol,Humoral immune response to citrullinated collagen type II determinants in early rheumatoid arthritis.,train
+1016189,2006,17081732,J Autoimmun,"Patients with atherosclerotic syndrome, negative in anti-cardiolipin assays, make IgA autoantibodies that preferentially target domain 4 of beta2-GPI.",train
+1016244,1995,7543528,J Immunol,Epitope specificity of monoclonal anti-beta 2-glycoprotein I antibodies derived from patients with the antiphospholipid syndrome.,train
+1016819,1992,1301976,Lupus,Antigen-binding diversity of human hybridoma autoantibodies derived from splenocytes of patients with SLE.,train
+1016838,1992,1379432,Arthritis Rheum,Autoantigenic epitopes of the B polypeptide of Sm small nuclear RNP particles. Identification of regions accessible only within the U1 small nuclear RNP.,train
+1017029,2002,12607773,Am J Reprod Immunol,Part II: influence of dimerization of a modified GnRH-I peptide sequence on a male antifertility vaccine.,train
+1017049,1997,9022615,Fertil Steril,Autoimmunogenicity of the human sperm protein Sp17 in vasectomized men and identification of linear B cell epitopes.,train
+1017051,1995,7650399,J Immunol,A zona pellucida 3 peptide vaccine induces antibodies and reversible infertility without ovarian pathology.,train
+1017061,1999,10383943,Int Immunol,Antigenic and immunogenic properties of totally synthetic peptide-based anti-fertility vaccines.,train
+1017063,1998,9682361,Vaccine,New GnRH-like peptide construct to optimize efficient immunocastration of male pigs by immunoneutralization of GnRH.,train
+1017107,1995,7540171,J Biol Chem,Residues 484-508 contain a major determinant of the inhibitory epitope in the A2 domain of human factor VIII.,train
+1017119,2002,12565716,Thromb Res,Epitope specificity of anti-FVIII antibodies during immune tolerance therapy with factor VIII preparation containing von Willebrand factor.,external
+1017172,1994,8050169,Clin Exp Immunol,Analysis of the uveitogenic determinant in repeat structure of retinal interphotoreceptor retinoid-binding protein (IRBP).,train
+1017181,1990,1692780,Curr Eye Res,S-antigen: preparation and characterization of site-specific monoclonal antibodies.,external
+1017202,2002,11804659,J Hepatol,Antibodies against homologous microbial caseinolytic proteases P characterise primary biliary cirrhosis.,train
+1017207,1999,10190716,J Hepatol,Epitope mapping of cytochrome P4502D6 autoantigen in patients with chronic hepatitis C during alpha-interferon treatment.,external
+1017208,2005,16025495,Hepatology,Primary biliary cirrhosis is characterized by IgG3 antibodies cross-reactive with the major mitochondrial autoepitope and its Lactobacillus mimic.,train
+1017216,1996,8855289,Proc Natl Acad Sci U S A,Random phage mimotopes recognized by monoclonal antibodies against the pyruvate dehydrogenase complex-E2 (PDC-E2).,train
+1017218,2003,14708897,Liver Int,Epitope mapping on E1alpha subunit of pyruvate dehydrogenase complex with autoantibodies of patients with primary biliary cirrhosis.,external
+1017223,2003,12811847,Eur J Immunol,Characterization of the B cell response of patients with anti-liver cytosol autoantibodies in type 2 autoimmune hepatitis.,train
+1017226,1996,9115581,J Autoimmun,Inhibition of PDC-E2 human combinatorial autoantibodies by peptide mimotopes.,train
+1017247,2002,11751076,Eur J Endocrinol,Epitope mapping of cytochrome P450 cholesterol side-chain cleavage enzyme by sera from patients with autoimmune polyglandular syndrome type 1.,external
+1017251,1992,1282029,Int Immunol,"Differing epitope selection of experimentally-induced and natural antibodies to a disease-specific autoantigen, the E2 subunit of pyruvate dehydrogenase complex (PDC-E2).",train
+1017263,2005,16117787,J Invest Dermatol,Mapping the binding sites of anti-BP180 immunoglobulin E autoantibodies in bullous pemphigoid.,train
+1017265,1999,10417629,J Invest Dermatol,Autoantibodies in lichen planus pemphigoides react with a novel epitope within the C-terminal NC16A domain of BP180.,train
+1017273,1996,8816430,J Immunol,"Induction of blister-causing antibodies by a recombinant full-length, but not the extracellular, domain of the pemphigus vulgaris antigen (desmoglein 3).",train
+1017276,2006,16925820,J Transl Med,Proteomic definition of a desmoglein linear determinant common to Pemphigus vulgaris and Pemphigus foliaceous.,train
+1017294,2004,15497454,Autoimmunity,Proportion of antibodies to the A and B immunodominant regions of thyroid peroxidase in Graves and Hashimoto disease.,train
+1017318,2007,17327138,J Autoimmun,Modifying effects of iodine on the immunogenicity of thyroglobulin peptides.,train
+1017322,2001,11454506,Eur J Endocrinol,B-cell autoepitopes on the acetylcholinesterase-homologous region of human thyroglobulin: association with Graves' disease and thyroid eye disease.,external
+1017326,1995,8722576,Autoimmunity,Identification of thyroid blocking antibodies and receptor epitopes in autoimmune hypothyroidism by affinity purification using synthetic TSH receptor peptides.,external
+1017327,1994,7927539,Immunogenetics,Mapping of thyroglobulin epitopes: presentation of a 9mer pathogenic peptide by different mouse MHC class II isotypes.,external
+1017333,1997,9135553,Immunology,Contrasting immunopathogenic properties of highly homologous peptides from rat and human thyroglobulin.,train
+1017334,1993,7512341,J Autoimmun,Heterogeneity in cellular and antibody responses against thyrotropin receptor in patients with Graves' disease detected using synthetic peptides.,train
+1017345,1994,7980849,J Autoimmun,A region on the human thyrotropin receptor which can induce antibodies that inhibit thyrotropin-mediated activation of in vitro thyroid cell function also contains a highly immunogenic epitope.,train
+1017375,1998,9525906,J Biol Chem,A conformational B-cell epitope on the C-terminal end of the extracellular part of human thyroid peroxidase.,external
+1017378,1997,9002990,Endocrinology,"Characterization of soluble, disulfide bond-stabilized, prokaryotically expressed human thyrotropin receptor ectodomain.",train
+1017387,1995,7530646,Endocrinology,Folding of the recombinant human thyrotropin (TSH) receptor extracellular domain: identification of folded monomeric and tetrameric complexes that bind TSH receptor autoantibodies.,train
+1017390,1994,7524706,Autoimmunity,Identification of epitopes and affinity purification of thyroid stimulating auto-antibodies using synthetic human TSH receptor peptides.,train
+1017392,1993,7522798,Endocr J,Immune recognition of hormonogenic sites of human thyroglobulin: studies of Graves' sera and a murine monoclonal antibody with thyroid hormone antibody activity.,train
+1017399,1991,1655787,J Biol Chem,Site-directed mutagenesis of a portion of the extracellular domain of the rat thyrotropin receptor important in autoimmune thyroid disease and nonhomologous with gonadotropin receptors. Relationship of functional and immunogenic domains.,train
+1017407,2007,17608692,Immunology,Pathogenicity of a human thyroglobulin peptide (2340-2359) in mice with high or low genetic susceptibility to thyroiditis.,train
+1017411,1994,8225435,Immunogenetics,Distinct genetic pattern of mouse susceptibility to thyroiditis induced by a novel thyroglobulin peptide.,train
+1017493,2006,16087237,Mol Immunol,Validation of in silico prediction by in vitro immunoserological results of fine epitope mapping on citrate synthase specific autoantibodies.,external
+1017645,2009,19811085,Viral Immunol,Fine specificity of autoantibodies induced by mouse hepatitis virus A59.,train
+1017822,2009,19260991,Gerodontology,The role of anti-PAc (361-386) peptide SIgA antibody in professional oral hygiene of the elderly.,train
+1017837,1991,1707868,J Anim Sci,Antiserum to an inhibin alpha-chain peptide neutralizes inhibin bioactivity and increases ovulation rate in sheep.,train
+1017846,2010,19858297,Infect Immun,A monoclonal immunoglobulin G antibody directed against an immunodominant linear epitope on the ricin A chain confers systemic and mucosal immunity to ricin.,train
+1017976,2005,16363233,Thromb Haemost,Combinatorial peptides directed to inhibitory antibodies against human blood clotting factor VIII.,train
+1017988,1997,9292938,Thyroid,Binding of immunoglobulin G from patients with autoimmune thyroid disease to rat sodium-iodide symporter peptides: evidence for the iodide transporter as an autoantigen.,train
+1018022,2009,19330909,J Immunol Methods,Collagen antibody-induced arthritis in mice: development of a new arthritogenic 5-clone cocktail of monoclonal anti-type II collagen antibodies.,external
+1018286,2007,18025245,J Immunol,Identification of an antigenic and immunogenic motif expressed by two 7-mer rituximab-specific cyclic peptide mimotopes: implication for peptide-based active immunotherapy.,train
+1018347,2002,12526082,Exp Mol Med,Characterization and epitope mapping of two monoclonal antibodies against human CD99.,train
+1018358,2000,11130465,Cell Mol Life Sci,Conformational dynamics of the beta2-microglobulin C terminal in the cell-membrane-anchored major histocompatibility complex type I.,external
+1018386,1996,8820099,J Lipid Res,Structure-function relationships of human cholesteryl ester transfer protein: analysis using monoclonal antibodies.,external
+1018395,1995,7586722,Clin Immunol Immunopathol,Characterization of a novel human antibody xenoreactive with fibronectin.,train
+1018402,1994,7508476,J Immunol Methods,Assay and purification of Fv fragments in fermenter cultures: design and evaluation of generic binding reagents.,train
+1018491,1991,1716261,J Clin Endocrinol Metab,"Thyroperoxidase, but not the thyrotropin receptor, contains sequential epitopes recognized by autoantibodies in recombinant peptides expressed in the pUEX vector.",train
+1018496,1996,9156519,J Mol Endocrinol,Monoclonal antibodies to the human TSH receptor: epitope mapping and binding to the native receptor on the basolateral plasma membrane of thyroid follicular cells.,train
+1018742,1996,8760499,J Mol Biol,Peptide libraries define the fine specificity of anti-polysaccharide antibodies to Cryptococcus neoformans.,external
+1018878,1996,8845468,Blood Coagul Fibrinolysis,Monoclonal antibody directed to a fibrinogen A alpha #529-539 epitope inhibits alpha-chain crosslinking by transglutaminases.,train
+1018979,2010,19654123,Gut,Endocytotic segregation of gliadin peptide 31-49 in enterocytes.,train
+1018983,2010,19896717,Mol Immunol,"Dissecting cross-reactivity in hymenoptera venom allergy by circumvention of alpha-1,3-core fucosylation.",external
+1019028,2010,20217101,Acta Neuropathol,Accumulation of intraneuronal Abeta correlates with ApoE4 genotype.,train
+1019029,2010,19865176,Gene Ther,"DNA prime-protein boost increased the titer, avidity and persistence of anti-Abeta antibodies in wild-type mice.",train
+1019039,2010,20074669,Int Immunopharmacol,CEL-2000: A therapeutic vaccine for rheumatoid arthritis arrests disease development and alters serum cytokine/chemokine patterns in the bovine collagen type II induced arthritis in the DBA mouse model.,train
+1019043,2010,20005859,Vaccine,Screening and identification of dominant functional fragments of human epididymal protease inhibitor.,train
+1019046,2010,20093428,Int Immunol,Predominant occupation of the class I MHC molecule H-2Kwm7 with a single self-peptide suggests a mechanism for its diabetes-protective effect.,train
+1019065,2010,20180236,World J Gastroenterol,Catalytic domain of PDC-E2 contains epitopes recognized by antimitochondrial antibodies in primary biliary cirrhosis.,train
+1019066,2010,20208391,Drug Metab Pharmacokinet,"LKM-1 sera from autoimmune hepatitis patients that recognize ERp57, carboxylesterase 1 and CYP2D6.",train
+1019087,2005,16416595,J Exp Ther Oncol,Characterization of polyclonal antibodies raised against a linear peptide determinant of desmoglein-3.,train
+1019091,2010,19786006,Clin Biochem,Are anti-Helicobacter pylori urease antibodies involved in atherosclerotic diseases?,train
+1019109,2002,11994474,J Immunol,Antigenic topology of chlamydial PorB protein and identification of targets for immune neutralization of infectivity.,external
+1019123,2010,20005318,Vaccine,Amino acid residues 196-225 of LcrV represent a plague protective epitope.,train
+1019150,1996,8697636,Clin Exp Immunol,Differential humoral immune response against hepatitis C virus antigenic synthetic peptides in infected patients with and without mixed cryoglobulinaemia.,external
+1019171,2010,19818803,Toxicon,"A protective immune response against lethal, dermonecrotic and hemorrhagic effects of Loxosceles intermedia venom elicited by a 27-residue peptide.",train
+1019173,2010,20212098,J Immunol,Single-chain HLA-A2 MHC trimers that incorporate an immundominant peptide elicit protective T cell immunity against lethal West Nile virus infection.,train
+1019177,2010,20082709,Virol J,An M2e-based multiple antigenic peptide vaccine protects mice from lethal challenge with divergent H5N1 influenza viruses.,train
+1019180,1997,9364702,Vaccine,Free radical induced polymerization of synthetic peptides into polymeric immunogens.,external
+1019182,2010,20087939,J Med Virol,A new panel of NS1 antibodies for easy detection and titration of influenza A virus.,train
+1019185,1995,8578816,Vaccine,Protection of mice against influenza A virus challenge by vaccination with baculovirus-expressed M2 protein.,external
+1019187,2010,19911251,Arch Virol,Antibody reactivity of conformational peptide mimics of a conserved H5N1 neutralization site in different fusion proteins.,train
+1019201,2010,20025260,Bioconjug Chem,Strategies and limitations in dendrimeric immunogen synthesis. The influenza virus M2e epitope as a case study.,train
+1019221,2010,20152863,J Virol Methods,Characterization and epitope mapping of monoclonal antibodies recognizing N-terminus of Rep of porcine circovirus type 2.,train
+1019227,2005,16293996,J Vet Sci,Development of synthetic peptide ELISA based on nonstructural protein 2C of foot and mouth disease virus.,train
+1019228,2010,20080619,Proc Natl Acad Sci U S A,A bicomponent Plasmodium falciparum investigational vaccine composed of protein-peptide conjugates.,train
+1019234,2010,19850413,Vet Parasitol,In silico predicted conserved B-cell epitopes in the merozoite surface antigen-2 family of B. bovis are neutralization sensitive.,train
+1019237,2010,20168090,MAbs,"Neutralizing epitopes of the SARS-CoV S-protein cluster independent of repertoire, antigen structure or mAb technology.",train
+1019238,2010,20190145,J Immunol,Antigenic variation in Treponema pallidum: TprK sequence diversity accumulates in response to immune pressure during experimental syphilis.,train
+1019255,1993,8375614,FASEB J,Two-dimensional NMR investigations of the interactions of antibodies with peptide antigens.,external
+1019262,2010,19864503,J Gen Virol,Mouse vaccination with dendritic cells loaded with prion protein peptides overcomes tolerance and delays scrapie.,train
+1019267,2010,19925901,Vaccine,Design and delivery of a cryptic PrP(C) epitope for induction of PrP(Sc)-specific antibody responses.,external
+1019270,2010,20177903,Parasitol Res,Mapping of Taenia solium TSOL18 antigenic epitopes by phage display library.,train
+1019295,1986,3533219,Brain Res Bull,Development of specific antisera and a radioimmunoassay procedure for the gonadotropin-releasing hormone associated peptide (GAP) of the LHRH prohormone.,external
+1019360,2010,20130655,Gene Ther,Vaccination with a potent DNA vaccine targeting B-cell epitopes of hGRP induces prophylactic and therapeutic antitumor activity in vivo.,external
+1019532,1992,1396343,Endocrinology,"Comparative mapping of human thyrotropin, gonadotropins, and free subunits with antipeptide antibodies.",external
+1019569,2001,11251884,Scand J Immunol,Autoantibody to the leucine zipper region of 52 kDa Ro/SSA binds native 60 kDa Ro/SSA: identification of a tertiary epitope with components from 60 kDa Ro/SSA and 52 kDa Ro/SSA.,external
+1019590,2003,12682728,J Mol Med (Berl),Characterization of the human autoimmune response to the major C-terminal epitope of the ribosomal P proteins.,external
+1019629,2004,15193396,Vaccine,CEL-1000--a peptide with adjuvant activity for Th1 immune responses.,train
+1019739,2010,20306470,Eur J Immunol,Direct visualization of the dynamics of antigen presentation in human cells infected with cytomegalovirus revealed by antibodies mimicking TCR specificity.,train
+1019840,1970,5409944,J Exp Med,Studies on the immune response to a characterized antigenic determinant of the tobacco mosaic virus protein.,train
+1019863,2010,19958367,Clin Exp Allergy,Mimotope vaccination for therapy of allergic asthma: anti-inflammatory effects in a mouse model.,train
+1020168,2005,16221723,Int Immunol,Antigenic structures recognized by anti-beta2-glycoprotein I auto-antibodies.,external
+1020174,2002,12175727,Hum Immunol,Anti-peptide antibodies that recognize conformational differences of HLA class I intracytoplasmic domains.,external
+1020184,1999,10477598,J Immunol,The mode of ligand recognition by two peptide:MHC class I-specific monoclonal antibodies.,external
+1020190,1998,9839550,Mol Immunol,The monoclonal antibody HCA2 recognises a broadly shared epitope on selected classical as well as several non-classical HLA class I molecules.,external
+1020285,2004,15096539,J Exp Med,Minor histocompatibility antigen DBY elicits a coordinated B and T cell response after allogeneic stem cell transplantation.,external
+1020347,1997,9163603,Br J Haematol,"Molecular basis of the D variant phenotypes DNU and DII allows localization of critical amino acids required for expression of Rh D epitopes epD3, 4 and 9 to the sixth external domain of the Rh D protein.",external
+1020360,2003,12775575,Arterioscler Thromb Vasc Biol,von Willebrand factor but not alpha-thrombin binding to platelet glycoprotein Ibalpha is influenced by the HPA-2 polymorphism.,external
+1020387,2001,11591757,J Immunol,Epitope mapping of the indirect T cell response to allogeneic class I MHC: sequences shared by donor and recipient MHC may prime T cells that provide help for alloantibody production.,external
+1020494,2000,10849386,Transfus Med,A murine monoclonal antibody against Kx protein which reacts also with beta-spectrin.,external
+1020499,1997,9057663,Blood,Molecular analysis of Rh transcripts and polypeptides from individuals expressing the DVI variant phenotype: an RHD gene deletion event does not generate All DVIccEe phenotypes.,external
+1020501,1995,7536710,Immunogenetics,Structural analysis of the RH-like blood group gene products in nonhuman primates.,external
+1020513,1991,1718498,Blood,"Synthetic peptides homologous to human glycophorins of the Miltenberger complex of variants of MNSs blood group system specify the epitopes for Hil, SJL, Hop, and Mur antisera.",external
+1020711,1990,1698366,Biochem Int,Antipeptide antibodies against conserved regions of human interferon-alpha: evidence for conformational variations between IFN-alpha subtypes.,train
+1020810,2010,20655337,Mol Biochem Parasitol,Elucidation of IgE-binding epitopes of Ani s 1: the major Anisakis simplex allergen.,train
+1020813,2010,20610644,J Immunol,Antibodies to HLA-E in nonalloimmunized males: pattern of HLA-Ia reactivity of anti-HLA-E-positive sera.,external
+1020835,2010,20638434,Virus Res,Immunogenicity of novel Dengue virus epitopes identified by bioinformatic analysis.,train
+1020856,2010,20677942,J Infect Dis,Characterization of antibodies induced by vaccination with hepatitis C virus envelope glycoproteins.,train
+1020857,2010,20576306,J Hepatol,Breaking self-tolerance toward cytochrome P4502E1 (CYP2E1) in chronic hepatitis C: possible role for molecular mimicry.,train
+1020873,2010,20538095,Vaccine,Identification of B-cell epitopes in urease B subunit of Helicobacter pylori bound by neutralizing antibodies.,train
+1020875,2010,20696862,J Immunol,A synthetic peptide vaccine directed against the 2ß2-2ß3 loop of domain 2 of protective antigen protects rabbits from inhalation anthrax.,train
+1020879,2010,20558217,Virus Res,Identification of antigen-specific residues on E2 glycoprotein of classical swine fever virus.,train
+1020880,2010,20331473,Immunology,Chimeric vaccine composed of viral peptide and mammalian heat-shock protein 60 peptide protects against West Nile virus challenge.,train
+1020885,2010,20624292,Virol J,An H5N1 M2e-based multiple antigenic peptide vaccine confers heterosubtypic protection from lethal infection with pandemic 2009 H1N1 virus.,train
+1020891,2010,20675684,J Biochem,Characterization of human single-chain antibodies against highly pathogenic avian influenza H5N1 viruses: mimotope and neutralizing activity.,train
+1020903,2010,20637107,Virol J,The epitope of the VP1 protein of porcine parvovirus.,train
+1020912,2010,20580741,Vaccine,3D structure determination of STARP peptides implicated in P. falciparum invasion of hepatic cells.,train
+1020918,2010,20712485,Viral Immunol,A variable region in GP4 of European-type porcine reproductive and respiratory syndrome virus induces neutralizing antibodies against homologous but not heterologous virus strains.,train
+1020921,2010,20546830,Vaccine,Protective efficacy of group A streptococcal vaccines containing type-specific and conserved M protein epitopes.,train
+1020927,2010,20488622,Vet Parasitol,"Recombinant peptides as new immunogens for the control of the bovine tick, Rhipicephalus (Boophilus) microplus.",train
+1020928,2010,20653106,Vaccine,Identification and characterization of nematode specific protective epitopes of Brugia malayi TRX towards development of synthetic vaccine construct for lymphatic filariasis.,train
+1020929,2010,20558243,Vaccine,Effectiveness of intranasal vaccination against Angiostrongylus costaricensis using a serine/threonine phosphatase 2 A synthetic peptide and recombinant antigens.,train
+1020930,2010,20599662,Arch Biochem Biophys,Characterization of discontinuous epitope of prion protein recognized by the monoclonal antibody T2.,train
+1020946,2010,20685980,J Neurosci,Generation and therapeutic efficacy of highly oligomer-specific beta-amyloid antibodies.,train
+1020949,2010,20686129,J Immunol,Mice producing less reactive oxygen species are relatively resistant to collagen glycopeptide vaccination against arthritis.,train
+1020956,2010,20448290,Ann Rheum Dis,Epitope spreading of the anti-citrullinated protein antibody response occurs before disease onset and is associated with the disease course of early arthritis.,train
+1020960,2010,20709044,Clin Biochem,Enzyme-linked immunosorbent serum assays (ELISAs) for rat and human N-terminal pro-peptide of collagen type I (PINP)--assessment of corresponding epitopes.,train
+1020966,2010,20715848,Bioconjug Chem,"Thiopalmitoylated peptides from the peripheral nervous system myelin p0 protein: synthesis, characterization, and neuritogenic properties.",train
+1020970,2010,20546938,J Neuroimmunol,Antigen-specific therapy of EAE via intranasal delivery of filamentous phage displaying a myelin immunodominant epitope.,train
+1020974,2010,20196680,Artif Cells Blood Substit Immobil Biotechnol,Antigen-specific immunoadsorption of anti-acetylcholine receptor antibodies from sera of patients with myastenia gravis.,train
+1020975,2010,20731676,Clin Exp Immunol,New epitopes and function of anti-M3 muscarinic acetylcholine receptor antibodies in patients with Sjögren's syndrome.,train
+1020976,2010,20638898,J Clin Virol,No evidence for intrathecal IgG synthesis to Epstein Barr virus nuclear antigen-1 in multiple sclerosis.,train
+1020988,2010,20641064,Ann Neurol,B-cell activation influences T-cell polarization and outcome of anti-CD20 B-cell depletion in central nervous system autoimmunity.,train
+1021005,2010,20039406,Arthritis Rheum,Rheumatoid arthritis-specific autoantibodies to peptidyl arginine deiminase type 4 inhibit citrullination of fibrinogen.,train
+1021029,1996,8752922,J Immunol,Molecular mimicry between an immunodominant amino acid motif on the 47-kDa lipoprotein of Treponema pallidum (Tpp47) and multiple repeats of analogous sequences in fibronectin.,train
+1021048,1998,9550326,Tissue Antigens,Human monoclonal antibody with T-cell-like specificity recognizes MHC class I self-peptide presented by HLA-DR1 on activated cells.,external
+1021406,2009,19667965,Transplantation,Identification of epitopes and immunodominant regions on the MICA protein defined by alloantibodies from kidney transplant patients.,external
+1021429,1989,2512043,Clin Exp Rheumatol,A monoclonal anti-HLA-B27 antibody which is reactive with a linear sequence of the HLA-B27 protein is useful for the study of molecular mimicry.,external
+1021456,1990,1698903,J Lab Clin Med,Octapeptide segments from the amino terminus of glycophorin A contain the antigenic determinants of the M and N blood groups systems.,external
+1021483,2011,21401861,Am J Transplant,Coexpression of donor peptide/recipient MHC complex and intact donor MHC: evidence for a link between the direct and indirect pathways.,external
+1021486,2011,21116049,J Alzheimers Dis,High-affinity rabbit monoclonal antibodies specific for amyloid peptides amyloid-β40 and amyloid-β42.,external
+1021492,2011,21295379,Eur J Med Chem,Antibodies against β-fibrin synthetic peptides: a study of their association with the immunogenetic background and disease course of rheumatoid arthritis patients.,external
+1021506,2011,21314187,Biochemistry,"Adduction of cholesterol 5,6-secosterol aldehyde to membrane-bound myelin basic protein exposes an immunodominant epitope.",external
+1021516,2011,21211944,Schizophr Res,"Dietary antigens, epitope recognition, and immune complex formation in recent onset psychosis and long-term schizophrenia.",external
+1021524,2011,21362751,Lupus,Epitope mapping of the U1 small nuclear ribonucleoprotein particle in patients with systemic lupus erythematosus and mixed connective tissue disease.,external
+1021541,2011,21149386,Protein Eng Des Sel,Neutralizing human monoclonal antibodies binding multiple serotypes of botulinum neurotoxin.,external
+1021562,2011,21159876,J Virol,Targeting hepatitis B virus-infected cells with a T-cell receptor-like antibody.,external
+1021574,2011,21199702,Vaccine,Hsp70 vaccination-induced antibodies recognize B cell epitopes in the cell wall of Mycobacterium avium subspecies paratuberculosis.,external
+1021618,2011,21106739,J Virol,Recombinant infectious bursal disease virus carrying hepatitis C virus epitopes.,external
+1021628,2011,21199707,Vaccine,Adenovirus particles that display the Plasmodium falciparum circumsporozoite protein NANP repeat induce sporozoite-neutralizing antibodies in mice.,external
+1021629,2011,21131051,Mol Immunol,"Protection against malaria is conferred by passive transferring rabbit F(ab)(2)' antibody fragments, induced by Plasmodium falciparum MSP-1 site-directed designed pseudopeptide-BSA conjugates assessed in a rodent model.",external
+1021630,2011,21189324,Infect Immun,Strain-transcending Fc-dependent killing of Plasmodium falciparum by merozoite surface protein 2 allele-specific human antibodies.,external
+1021631,2011,21215342,Vaccine,B cell epitope mapping and characterization of naturally acquired antibodies to the Plasmodium vivax merozoite surface protein-3α (PvMSP-3α) in malaria exposed individuals from Brazilian Amazon.,external
+1021636,2011,21216312,Vaccine,Screening and identification of T helper 1 and linear immunodominant antibody-binding epitopes in the spike 2 domain and the nucleocapsid protein of feline infectious peritonitis virus.,external
+1021642,2011,21169359,J Biol Chem,"Anti-group A streptococcal vaccine epitope: structure, stability, and its ability to interact with HLA class II molecules.",external
+1021647,2011,21176851,Mol Immunol,Epitope mapping of a PrP(Sc)-specific monoclonal antibody: identification of a novel C-terminally truncated prion fragment.,external
+1021652,2011,21241471,BMC Cancer,Retinoblastoma-independent antiproliferative activity of novel intracellular antibodies against the E7 oncoprotein in HPV 16-positive cells.,external
+1021962,2011,21423609,PLoS One,Identification of CD4+ T cell epitopes in C. burnetii antigens targeted by antibody responses.,external
+1022567,2011,21792832,Arthritis Rheum,Development of the anti-citrullinated protein antibody repertoire prior to the onset of rheumatoid arthritis.,external
+1024950,2012,22677805,Toxicon,"Identification of linear B-cell epitopes on myotoxin II, a Lys49 phospholipase A₂ homologue from Bothrops asper snake venom.",train
+1025752,2013,23595760,J Neurosci,"MER5101, a novel Aβ1-15:DT conjugate vaccine, generates a robust anti-Aβ antibody response and attenuates Aβ pathology and cognitive deficits in APPswe/PS1ΔE9 transgenic mice.",train
+1026617,2013,23874652,PLoS One,Systemic lupus erythematosus patients contain significantly less igm against mono-methylated lysine than healthy subjects.,train
+1026781,2013,23856596,Int J Parasitol,Microarray analysis of the human antibody response to synthetic Cryptosporidium glycopeptides.,external
+1026978,2013,24130186,Invest Ophthalmol Vis Sci,Identification of epitopes within integrin β4 for binding of auto-antibodies in ocular cicatricial and mucous membrane pemphigoid: preliminary report.,external
+1027217,2013,24454475,Clin Dev Immunol,B epitope multiplicity and B/T epitope orientation influence immunogenicity of foot-and-mouth disease peptide vaccines.,external
+1027218,2014,24478095,Infect Immun,"Antibodies to a single, conserved epitope in Anopheles APN1 inhibit universal transmission of Plasmodium falciparum and Plasmodium vivax malaria.",train
+1027222,2013,23734261,PLoS One,Rapid identification of novel immunodominant proteins and characterization of a specific linear epitope of Campylobacter jejuni.,external
+1027224,2014,24334152,Toxicon,IgE and IgG epitope mapping by microarray peptide-immunoassay reveals the importance and diversity of the immune response to the IgG3 equine immunoglobulin.,train
+1027229,2013,23734205,PLoS One,Characterization of influenza vaccine immunogenicity using influenza antigen microarrays.,external
+1027233,2014,24335316,J Virol,Structural basis for HIV-1 neutralization by 2F5-like antibodies m66 and m66.6.,train
+1027244,2014,24352457,J Virol,Mechanism of neutralization of herpes simplex virus by antibodies directed at the fusion domain of glycoprotein B.,train
+1027246,2014,24503088,Virology,Generation and characterization of mouse monoclonal antibodies against NS4B protein of dengue virus.,external
+1027247,2014,24266517,Lett Appl Microbiol,Human monoclonal single-chain antibodies specific to dengue virus envelope protein.,train
+1027252,2014,24513568,Viruses,The use of chimeric virus-like particles harbouring a segment of hantavirus Gc glycoprotein to generate a broadly-reactive hantavirus-specific monoclonal antibody.,external
+1027254,2014,24284328,J Virol,Identification and characterization of antibody-binding epitopes on the norovirus GII.3 capsid.,train
+1027256,2014,24493590,J Cell Biol,"Live imaging of prions reveals nascent PrPSc in cell-surface, raft-associated amyloid strings and webs.",train
+1027266,2014,24498044,PLoS One,Exploratory study on Th1 epitope-induced protective immunity against Coxiella burnetii infection.,train
+1027270,2000,10768941,Infect Immun,Identification of murine B-cell and T-cell epitopes of Escherichia coli outer membrane protein F with synthetic polypeptides.,train
+1027281,2014,23505239,Ann Rheum Dis,"Smoking, the HLA-DRB1 shared epitope and ACPA fine-specificity in Koreans with rheumatoid arthritis: evidence for more than one pathogenic pathway linking smoking to disease.",train
+1027282,2013,23876060,Immunology,Novel pathogenic epitopes of myelin oligodendrocyte glycoprotein induce experimental autoimmune encephalomyelitis in C57BL/6 mice.,train
+1027283,2014,24550292,Proc Natl Acad Sci U S A,Monoclonal antibody blocking the recognition of an insulin peptide-MHC complex modulates type 1 diabetes.,train
+1027284,2014,24014048,Tumour Biol,Epitope analysis and detection of human chorionic gonadotropin (hCG) variants by monoclonal antibodies and mass spectrometry.,train
+1027292,2014,24558425,PLoS One,A high-affinity CDR-grafted antibody against influenza A H5N1 viruses recognizes a conserved epitope of H5 hemagglutinin.,train
+1027298,2014,24403522,Clin Vaccine Immunol,B-cell-specific peptides of leptospira interrogans LigA for diagnosis of patients with acute leptospirosis.,train
+1027306,2014,24534192,J Exp Med,Epitope-specific antibody response is controlled by immunoglobulin V(H) polymorphisms.,train
+1027313,2014,24182774,J Allergy Clin Immunol,Dissection of the IgE and T-cell recognition of the major group 5 grass pollen allergen Phl p 5.,train
+1027318,2014,24618582,PLoS One,A generic method for design of oligomer-specific antibodies.,train
+1027319,2013,24152306,J Thromb Haemost,Epitope mapping of inhibitory antibodies targeting the C2 domain of coagulation factor VIII by hydrogen-deuterium exchange mass spectrometry.,train
+1027320,2014,24586298,PLoS One,Generation of recombinant antibodies to rat GABAA receptor subunits by affinity selection on synthetic peptides.,train
+1027329,2014,23815825,Vet Immunol Immunopathol,Antigenicity in sheep of synthetic peptides derived from stress-regulated Mycobacterium avium subsp. paratuberculosis proteins and comparison with recombinant protein and complex native antigens.,train
+1027332,2014,24269767,Immunol Lett,Localization of non-linear neutralizing B cell epitopes on ricin toxin's enzymatic subunit (RTA).,train
+1027334,2014,24462973,J Virol Methods,Development and characterization of monoclonal antibody against non-structural protein-2 of Chikungunya virus and its application.,train
+1027337,2014,24599257,PLoS One,Fine-mapping of immunodominant linear B-cell epitopes of the Staphylococcus aureus SEB antigen using short overlapping peptides.,train
+1027339,2014,24608105,PLoS One,Prion protein-specific antibodies that detect multiple TSE agents with high sensitivity.,train
+1027413,2014,24603892,PLoS Negl Trop Dis,"Relationships between IgE/IgG4 epitopes, structure and function in Anisakis simplex Ani s 5, a member of the SXP/RAL-2 protein family.",train
+1027419,2014,24598740,Acta Crystallogr D Biol Crystallogr,Role of κ→λ light-chain constant-domain switch in the structure and functionality of A17 reactibody.,train
+1027431,2014,24411589,Cytotherapy,Human amniotic epithelial cells suppress relapse of corticosteroid-remitted experimental autoimmune disease.,train
+1027437,2014,24518297,Virus Res,Construction and characterization of a recombinant human adenovirus type 3 vector containing two foreign neutralizing epitopes in hexon.,train
+1027442,2014,24485599,Diagn Microbiol Infect Dis,Utility of B-cell epitopes based peptides of RD1 and RD2 antigens for immunodiagnosis of pulmonary tuberculosis.,train
+1027451,2014,24669278,Theranostics,Protection against lethal enterovirus 71 challenge in mice by a recombinant vaccine candidate containing a broadly cross-neutralizing epitope within the VP2 EF loop.,train
+1027453,2014,24530149,Vaccine,Screening and identification of T helper 1 and linear immunodominant antibody-binding epitopes in spike 1 domain and membrane protein of feline infectious peritonitis virus.,train
+1027464,2014,24617642,J Agric Food Chem,Evaluation of reduced allergenicity of deamidated gliadin in a mouse model of wheat-gliadin allergy using an antibody prepared by a peptide containing three epitopes.,train
+1027475,2014,24370888,Appl Microbiol Biotechnol,Immunological features and efficacy of a multi-epitope vaccine CTB-UE against H. pylori in BALB/c mice model.,train
+1027477,2014,24136709,J Med Virol,Identification of a highly conserved and surface exposed B-cell epitope on the nucleoprotein of influenza A virus.,train
+1027480,2014,24337223,Appl Microbiol Biotechnol,In silico prediction and in vitro identification of bluetongue virus 4 VP5 protein B-cell epitopes.,train
+1027487,2014,24599792,Angew Chem Int Ed Engl,Filaggrin peptides with β-hairpin structure bind rheumatoid arthritis antibodies.,train
+1027489,2014,24443235,Eur J Immunol,Vasostatin-1 antigenic epitope mapping for induction of cellular and humoral immune responses to chromogranin A autoantigen in NOD mice.,train
+1027521,2014,24751715,PLoS One,Development of VHH antibodies against dengue virus type 2 NS1 and comparison with monoclonal antibodies for use in immunological diagnosis.,train
+1027524,2014,24642384,J Neuroimmunol,Epstein-Barr virus and Mycobacterium avium subsp. paratuberculosis peptides are cross recognized by anti-myelin basic protein antibodies in multiple sclerosis patients.,train
+1027536,2013,23811230,J Virol Methods,Three unique Sendai virus antigenic peptides screened from nucleocapsid protein by overlapping peptide array.,train
+1027539,2014,24751665,Sci Rep,A high-performance thioredoxin-based scaffold for peptide immunogen construction: proof-of-concept testing with a human papillomavirus epitope.,train
+1027598,2014,24415460,J Med Virol,Generation and epitope mapping of a sub-group cross-reactive anti-respiratory syncytial virus G glycoprotein monoclonal antibody which is protective in vivo.,train
+1028299,2014,25922409,Mol Cell Proteomics,High-throughput discovery of Chagas Disease antigens and their linear B-cell epitopes using high-density peptide arrays,train
+1029269,2015,25964493,J Immunol,Immune tolerance induction with multiepitope peptide derived from citrullinated autoantigens attenuates arthritis manifestations in adjuvant arthritis rats.,external
+1030115,2016,26831522,Mol Cell Proteomics,High-Density Peptide Microarray Analysis of IgG Autoantibody Reactivities in Serum and Cerebrospinal Fluid of Multiple Sclerosis Patients.,train
+1030171,1994,7534086,Biol Chem Hoppe Seyler,Immunoreactivity of apolipoprotein B-100 in oxidatively modified low density lipoprotein.,external
+1031078,2016,28002483,PLoS One,Physical Characteristics of a Citrullinated Pro-Filaggrin Epitope Recognized by Anti-Citrullinated Protein Antibodies in Rheumatoid Arthritis Sera.,external
+1032215,2017,28604802,PLoS One,Serological profiling of the EBV immune response in Chronic Fatigue Syndrome using a peptide microarray.,train
+1032260,2017,28888985,Biochem Biophys Res Commun,A point mutation in the heavy chain complementarity-determining region 3 (HCDR3) significantly enhances the specificity of an anti-ROS1 antibody.,external
+1032309,2017,29034290,Data Brief,Data on the specificity of an antibody to  vesicular acetylcholine transporter.,train
+1032336,2017,28791742,Protein Sci,A multispecific monoclonal antibody G2 recognizes at least three completely different epitope sequences with high affinity.,external
+1032650,2017,29228761,Oncotarget,Targeting tumor-associated carbohydrate antigens: a phase I study of a carbohydrate mimetic-peptide vaccine in stage IV breast cancer subjects.,external
+1032676,2018,29070529,Ann Rheum Dis,Anticitrullinated protein/peptide antibody multiplexing defines an extended group of ACPA-positive rheumatoid arthritis patients with distinct genetic and environmental determinants.,external
+1033033,2018,29289663,Brain Behav Immun,Identification of the antigenic epitopes of maternal autoantibodies in autism spectrum disorders.,external
+1033152,2018,29706949,Front Immunol,A Shared Epitope of Collagen Type XI and Type II Is Recognized by Pathogenic Antibodies in Mice and Humans with Arthritis.,external
+1033262,2018,29855358,Acta Neuropathol Commun,A common antigenic motif recognized by naturally occurring human V<sub>H</sub>5-51/V<sub>L</sub>4-1 anti-tau antibodies with distinct functionalities.,external
+1033301,2018,29630823,ACS Chem Biol,Stabilized Cyclic Peptides as Scavengers of Autoantibodies: Neutralization of Anticitrullinated Protein/Peptide Antibodies in Rheumatoid Arthritis.,external
+1033306,2018,29589172,Arch Virol,Utilization of phage display to identify antigenic regions in the PCV2 capsid protein for the evaluation of serological responses in mice and pigs.,train
+1033313,2018,29791513,PLoS Pathog,Vaccine-induced antibodies to herpes simplex virus glycoprotein D epitopes involved in virus entry and cell-to-cell spread correlate with protection against genital disease in guinea pigs.,external
+1033326,2016,26799790,Biopolymers,Platform technology to generate broadly cross-reactive antibodies to α-helical epitopes in hemagglutinin proteins from influenza A viruses.,external
+1033331,2018,29868512,Front Cell Infect Microbiol,The  Antigenicity of  Rhoptry Neck Protein 2 (RON2) B- and T-Epitopes Selected by HLA-DRB1 Binding Profile.,external
+1033332,2018,29876322,Front Cell Infect Microbiol,Chitosan Microsphere Used as an Effective System to Deliver a Linked Antigenic Peptides Vaccine Protect Mice Against Acute and Chronic .,train
+1033333,2018,29896197,Front Immunol,Vaccination With Recombinant Filamentous  Phages Against Parasite Infection Requires TLR9 Expression.,train
+1033334,2018,29889829,PLoS Negl Trop Dis,Humoral and cellular immune responses to Yersinia pestis Pla antigen in humans immunized with live plague vaccine.,external
+1033337,2018,29867235,Nat Med,Epitope-based vaccine design yields fusion peptide-directed antibodies that neutralize diverse strains of HIV-1.,external
+1033355,2018,29554084,Nat Med,A public antibody lineage that potently inhibits malaria infection through dual binding to the circumsporozoite protein.,external
+1033362,2018,29315611,Allergy,Isolation of a high-affinity Bet v 1-specific IgG-derived ScFv from a subject vaccinated with hypoallergenic Bet v 1 fragments.,train
+1033367,2016,27976706,Sci Rep,Novel platform technology for modular mucosal vaccine that protects against streptococcus.,train
+1033373,2018,29944406,Avian Dis,Identification of Novel Linear Epitopes Located in the Infectious Bronchitis Virus Spike S2 Region.,train
+1033376,2018,29914677,Vet Immunol Immunopathol,"Epitope mapping of Salmonella flagellar hook-associated protein, FlgK, with mass spectrometry-based immuno-capture proteomics using chicken (Gallus gallus domesticus) sera.",train
+1033392,2018,29880723,Science,Antihomotypic affinity maturation improves human B cell responses against a repetitive epitope.,train
+1033399,2018,29712861,Proc Natl Acad Sci U S A,HCMV glycoprotein B subunit vaccine efficacy mediated by nonneutralizing antibody effector functions.,train
+1033417,2018,29914846,Vaccine,Epitope selection and their placement for increased virus neutralization in a novel vaccination strategy for porcine epidemic diarrhea virus utilizing the Hepatitis B virus core antigen.,train
+1033421,2018,29736037,Nat Microbiol,Broadly neutralizing antibodies from human survivors target a conserved site in the Ebola virus glycoprotein HR2-MPER region.,train
+1033422,2018,29870772,Antiviral Res,Novel neutralizing monoclonal antibodies against Junin virus.,train
+1033447,2018,29924367,J Biochem,Intramolecular H-bonds govern the recognition of a flexible peptide by an antibody.,train
+1033541,2018,30082627,Molecules,A Three Component Synthetic Vaccine Containing a β-Mannan T-Cell Peptide Epitope and a β-Glucan Dendritic Cell Ligand.,train
+1033620,2017,28167275,J Immunol Methods,Single amino acid fingerprinting of the human antibody repertoire with high density peptide arrays.,train
+1033774,2018,29989658,Eur J Immunol,Autoantibodies reactive to PEP08 are clinically related with morbidity and severity of interstitial lung disease in connective tissue diseases.,train
+1033807,2018,30250045,Sci Rep,Identification of mesothelioma-specific sialylated epitope recognized with monoclonal antibody SKM9-2 in a mucin-like membrane protein HEG1.,external
+1033838,2018,30305319,mSphere,Identification of a Shared Cytochrome p4502E1 Epitope Found in Anesthetic Drug-Induced and Viral Hepatitis.,train
+1033846,2018,30297733,Sci Rep,Computational B-cell epitope identification and production of neutralizing murine antibodies against Atroxlysin-I.,train
+1034028,2018,30188578,Parasite Immunol,Linear epitopes in Onchocerca volvulus vaccine candidate proteins and excretory-secretory proteins.,train
+1034033,2018,30323343,Nat Immunol,Fibrin-targeting immunotherapy protects against neuroinflammation and neurodegeneration.,train
+1034037,2018,30266637,Acta Biomater,Polyglutamic acid-trimethyl chitosan-based intranasal peptide nano-vaccine induces potent immune responses against group A streptococcus.,train
+1034038,2018,30333963,Front Cell Infect Microbiol,"Epitopes of Immunoreactive Proteins of : Enolase, Inosine 5'-Monophosphate Dehydrogenase and Molecular Chaperone GroEL.",train
+1034042,2018,30324958,Nanoscale,Engineering and evaluation of amyloid assemblies as a nanovaccine against the Chikungunya virus.,train
+1034043,2019,30282753,Nature,GABA<sub>A</sub> receptor signalling mechanisms revealed by structural pharmacology.,train
+1034047,2018,30355918,Cell Physiol Biochem,Development and Characterization of Neutralizing Antibodies Against Zaire Ebolavirus Glycoprotein and Protein 40.,train
+1034067,2018,30318466,Structure,Structural Basis for Recognition of a Unique Epitope by a Human Anti-tau Antibody.,train
+1034078,2018,30417023,Mol Ther Methods Clin Dev,"P-FN12, an H4R-Based Epitope Vaccine Screened by Phage Display, Regulates the Th1/Th2 Balance in Rat Allergic Rhinitis.",train
+1034082,2018,29992549,Immunology,Regulatory T cells control epitope spreading in autoimmune arthritis independent of cytotoxic T-lymphocyte antigen-4.,train
+1034083,2018,30429844,Front Immunol,Gene Expression Profiling of Lacrimal Glands Identifies the Ectopic Expression of MHC II on Glandular Cells as a Presymptomatic Feature in a Mouse Model of Primary Sjögren's Syndrome.,train
+1034084,2018,30266625,Arch Biochem Biophys,Antibodies to post-translationally modified mitochondrial peptide PDC-E2(167-184) in type 1 diabetes.,train
+1034090,2018,30309651,Biochem Biophys Res Commun,Identification of peptide based B-cell epitopes in Zika virus NS1.,train
+1034098,2018,30217516,Microb Pathog,Identification of novel immunoreactive proteins and delineation of a specific epitope of Anaplasma phagocytophilum.,train
+1034121,2018,30367034,Nat Commun,Common helical V1V2 conformations of HIV-1 Envelope expose the α4β7 binding site on intact virions.,train
+1034140,1993,8360685,J Neurochem,Antibodies raised against synthetic peptides react with choline acetyltransferase in various immunoassays and in immunohistochemistry.,train
+1034141,1987,2443834,Mol Immunol,Analysis of the interaction between rat immunoglobulin E and rat mast cells using anti-peptide antibodies.,train
+1034142,1991,1710568,Eur J Immunol,"Antibodies raised against peptide fragments of bovine alpha s1-casein cross-react with the native protein, but recognize sites distinct from the determinants on the protein.",train
+1034145,2004,15003638,Vaccine,Immunogenecity of synthetic peptides representing linear B-cell epitopes of VapA of Rhodococcus equi.,train
+1034148,2018,29927104,Arthritis Rheumatol,Affinity Maturation Drives Epitope Spreading and Generation of Proinflammatory Anti-Citrullinated Protein Antibodies in Rheumatoid Arthritis.,train
+1034149,2018,30373852,J Immunol,Seropositivity and Antibody Profiling of Patients Are Dramatically Impacted by the Features of Peptides Used as Immunosorbents: A Lesson from Anti-Citrullinated Protein/Peptide Antibody.,train
+1034150,2018,30424681,Autoimmunity,Immunization with plasmids encoding M2 acetylcholine muscarinic receptor epitopes impairs cardiac function in mice and induces autophagy in the myocardium.,train
+1034151,2018,30381479,J Immunol,"Calcium-Sensing Receptor Autoantibodies in Patients with Autoimmune Polyendocrine Syndrome Type 1: Epitopes, Specificity, Functional Affinity, IgG Subclass, and Effects on Receptor Activity.",train
+1034157,2018,30338355,Appl Microbiol Biotechnol,Virus-like particles of recombinant PCV2b carrying FMDV-VP1 epitopes induce both anti-PCV and anti-FMDV antibody responses.,train
+1034159,2018,30137549,J Infect Dis,Vaccine-Mediated Induction of an Ebolavirus Cross-Species Antibody Binding to Conserved Epitopes on the Glycoprotein Heptad Repeat 2/Membrane-Proximal External Junction.,train
+1034184,2018,30447990,Biophys J,Dissociation of the Dimer of the Intrinsically Disordered Domain of RNase Y upon Antibody Binding.,train
+1034196,2018,30544526,J Clin Med,Anti-Mycobacterial Antibodies in Paired Cerebrospinal Fluid and Serum Samples from Japanese Patients with Multiple Sclerosis or Neuromyelitis Optica Spectrum Disorder.,train
+1034248,2018,30399490,Mol Immunol,"Identification of a linear B-cell epitope in the catalytic domain of bothropasin, a metalloproteinase from Bothrops jararaca snake venom.",train
+1035580,2019,30892636,Rheumatology (Oxford),The autoantibody response to cyclic citrullinated collagen type II peptides in rheumatoid arthritis.,external
+1035600,2019,31253999,Appl Microbiol Biotechnol,Identification of three linear B cell epitopes using monoclonal antibodies against bovine enterovirus VP2 protein.,external
+1035606,2019,31416644,Vaccine,"Respiratory syncytial virus prefusogenic fusion (F) protein nanoparticle vaccine: Structure, antigenic profile, immunogenicity, and protection.",external
+1035636,2019,31308251,Mol Cell Proteomics,Identification of Serum Biomarkers for Systemic Lupus Erythematosus Using a Library of Phage Displayed Random Peptides and Deep Sequencing.,external
+1035646,2019,31469568,J Agric Food Chem,"Cloning, Expression, and Epitope Identification of Myosin Light Chain 1: An Allergen in Mud Crab.",external
+1035650,2019,31544843,Antibodies (Basel),Specificity of Anti-Citrullinated Protein Antibodies in Rheumatoid Arthritis.,external
+1035659,2017,31548529,Antibodies (Basel),Epitope Sequences in Dengue Virus NS1 Protein Identified by Monoclonal Antibodies.,external
+1035661,2019,31540436,Vaccines (Basel),An Inactivated Influenza Virus Vaccine Approach to Targeting the Conserved Hemagglutinin Stalk and M2e Domains.,external
+1035669,2019,31182246,Diagn Microbiol Infect Dis,Insight of diagnostic performance using B-cell epitope antigens derived from triple P44-related proteins of Anaplasma phagocytophilum.,external
+1035672,2019,31544844,Antibodies (Basel),Super Potent Bispecific Llama VHH Antibodies Neutralize HIV via a Combination of gp41 and gp120 Epitopes.,external
+1035693,1991,1715031,Mol Immunol,Antigenic cross-reactivity potential of synthetic peptides immobilized on polyethylene rods.,external
+1035709,2019,31565241,RMD Open,Antibodies against citrullinated peptides are associated with clinical and radiological outcomes in patients with early rheumatoid arthritis: a prospective longitudinal inception cohort study.,external
+1035750,2019,31421820,Biochem Biophys Res Commun,An epitope on the stem region of hemagglutinin of H1N1 influenza A virus recognized by neutralizing monoclonal antibody.,external
+1035758,2019,31562305,Nat Commun,The ALFA-tag is a highly versatile tool for nanobody-based bioscience applications.,external
+1035759,2019,31300131,Comp Immunol Microbiol Infect Dis,Immunological properties of the SLLTEVET epitope of Influenza A virus in multiple display on filamentous M13 phage.,external
+1035761,2019,31059707,Acta Trop,C57BL/6 mice immunized with synthetic peptides from Toxoplasma gondii surface and microneme immunodominant antigens are able to decrease parasite burden in the brain tissues.,external
+1035796,2017,28125577,PLoS Negl Trop Dis,Identification of three immunodominant motifs with atypical isotype profile scattered over the Onchocerca volvulus proteome.,external
+1036293,2020,31449733,Arthritis Rheumatol,Comprehensive Profiling of the Rheumatoid Arthritis Antibody Repertoire.,train
+1036768,2020,32351503,Front Immunol,Low-Complexity Repetitive Epitopes of  Are Decoys for Humoural Immune Responses.,external
+1036806,2020,32429338,Cancers (Basel),T Cells Expressing a TCR-Like Antibody Selected Against the Heteroclitic Variant of a Shared MAGE-A Epitope Do Not Recognise the Cognate Epitope.,train
+1038119,2021,34143766,PLoS Biol,The landscape of antibody binding in SARS-CoV-2 infection.,train
+1038213,2020,32501655,Arthritis Rheumatol,Different Hierarchies of Anti-Modified Protein Autoantibody Reactivities in Rheumatoid Arthritis.,external
+1038401,2021,33649101,Sci Immunol,Bispecific antibodies targeting mutant  neoantigens.,external
+1039107,2021,34217778,Virus Res,Identification of a novel B cell epitope on the nucleocapsid protein of porcine deltacoronavirus.,external
+1039208,2021,33737177,Int J Biol Macromol,"Development and characterization of monoclonal antibodies against the N-terminal domain of African swine fever virus structural protein, p54.",external
+1039210,2021,33831654,Immunobiology,T-B cell epitope peptides induce protective immunity against Mycoplasma pneumoniae respiratory tract infection in BALB/c mice.,external
+1039214,2021,34185083,Pathog Dis,Antibody responses to collagen peptides and streptococcal collagen-like 1 proteins in acute rheumatic fever patients.,external
+1039227,2021,34280501,Microb Pathog,Bursal peptide BP-IV as a novel immunoadjuvant enhances the protective efficacy of an epitope peptide vaccine containing T and B cell epitopes of the H9N2 avian influenza virus.,external
+1039261,2021,33580175,Commun Biol,Immunoreactive peptide maps of SARS-CoV-2.,train
+1039277,2021,33833755,Front Immunol,SARS-CoV-2 Proteome-Wide Analysis Revealed Significant Epitope Signatures in COVID-19 Patients.,train
+1039295,2021,34338271,Food Funct,"IgE epitope analysis of sarcoplasmic-calcium-binding protein, a heat-resistant allergen in .",external
+1039296,2021,34360796,Int J Mol Sci,The Course of AαVal541 as a Proteinase 3 Specific Neo-Epitope after Alpha-1-Antitrypsin Augmentation in Severe Deficient Patients.,external
+1039306,2021,34358019,Pathogens,Antibodies Targeting Two Epitopes in SARS-CoV-2 Neutralize Pseudoviruses with the Spike Proteins from Different Variants.,external
+1039309,2021,34333004,Int J Biol Macromol,Development of a monoclonal antibody against PRRSV glycoprotein 3 using an immuodominant peptide as immunogen.,external
+1039310,2021,34386005,Front Immunol,Development of PDA Nanoparticles for H9N2 Avian Influenza BPP-V/BP-IV Epitope Peptide Vaccines: Immunogenicity and Delivery Efficiency Improvement.,external
+1039314,2021,34343723,Mol Immunol,Epitope mapping from Mycobacterium leprae proteins: Convergent data from in silico and in vitro approaches for serodiagnosis of leprosy.,external
+1039328,2021,34344823,Science,Broad betacoronavirus neutralization by a stem helix-specific human antibody.,external
+1039339,2021,34308633,Anal Chem,Epitope Mapping of Polyclonal Antibodies by Hydrogen-Deuterium Exchange Mass Spectrometry (HDX-MS).,external
+1039369,2021,34449533,Antibodies (Basel),Specificity of Anti-Citrullinated Protein Antibodies to Citrullinated α-Enolase Peptides as a Function of Epitope Structure and Composition.,external
+1039375,2021,34424761,Monoclon Antib Immunodiagn Immunother,Development of a Novel Epitope Mapping System: RIEDL Insertion for Epitope Mapping Method.,external
+1039382,2021,34443302,Molecules,Immunogenicity of Foot-and-Mouth Disease Virus Dendrimer Peptides: Need for a T-Cell Epitope and Ability to Elicit Heterotypic Responses.,external
+1039384,2022,34453317,Allergy,Neutralization of SARS-CoV-2 requires antibodies against conformational receptor-binding domain epitopes.,external
+1039385,2021,34451954,Vaccines (Basel),Rabbit Monoclonal Antibody Specifically Recognizing a Linear Epitope in the RBD of SARS-CoV-2 Spike Protein.,external
+1039393,2021,34452049,Vaccines (Basel),Identification of a Neutralizing Epitope on TOSV Gn Glycoprotein.,external
+1039395,2021,34451980,Vaccines (Basel),"Guiding the Immune Response to a Conserved Epitope in MSP2, an Intrinsically Disordered Malaria Vaccine Candidate.",external
+1039795,2021,34290707,Front Immunol,"Dynamics of the Magnitude, Breadth and Depth of the Antibody Response at Epitope Level Following Dengue Infection.",train
+1040086,2022,35069874,Oncol Lett,WT1 epitope-specific IgG and IgM antibodies for immune-monitoring in patients with advanced sarcoma treated with a WT1 peptide cancer vaccine.,external
+1040207,2021,33109704,Mol Cell Proteomics,Antibody Binding Epitope Mapping (AbMap) of Hundred Antibodies in a Single Run.,external
+1040588,2022,35514991,Front Immunol,"Antibodies to a Citrullinated  Epitope Are Increased in Early Rheumatoid Arthritis, and Can Be Produced by Gingival Tissue B Cells: Implications for a Bacterial Origin in RA Etiology.",external
+1040835,2022,35755946,Mol Ther Methods Clin Dev,Thermostable H1 hemagglutinin stem with M2e epitopes provides broad cross-protection against group1 and 2 influenza A viruses.,external
+1040841,2022,35743246,Int J Mol Sci,Production and Characterization of Peptide Antibodies to the C-Terminal of Frameshifted Calreticulin Associated with Myeloproliferative Diseases.,external
+1040919,2022,35816547,PLoS Negl Trop Dis,"Identification of a linear B-cell epitope on the Schistosoma japonicum saposin protein, SjSAP4: Potential as a component of a multi-epitope diagnostic assay.",external
+1040928,2022,35858348,Proc Natl Acad Sci U S A,Structure of PLA2R reveals presentation of the dominant membranous nephropathy epitope and an immunogenic patch.,external
+1040938,2022,35889977,Pathogens,Immunodominant B-Cell Linear Epitope on the VP1 P Domain of a Feline Norovirus Cat Model.,external
+1040944,2022,35857439,Science,Broadly neutralizing antibodies target the coronavirus fusion peptide.,external
+1040952,2022,35862766,MBio,Extracellular Loops of the Treponema pallidum FadL Orthologs TP0856 and TP0858 Elicit IgG Antibodies and IgG<sup>+</sup>-Specific B-Cells in the Rabbit Model of Experimental Syphilis.,external
+1040953,2022,35876530,mSphere,Serological Analysis Identifies Consequential B Cell Epitopes on the Flexible Linker and C-Terminus of Decorin Binding Protein A (DbpA) from Borrelia burgdorferi.,external
+1041010,2022,35916768,Emerg Microbes Infect,Identification of three conserved linear B cell epitopes on the SARS-CoV-2 spike protein.,external
+1041017,2022,35841885,Structure,Vaccine-elicited murine antibody WS6 neutralizes diverse beta-coronaviruses by recognizing a helical stem supersite of vulnerability.,external
+1041023,2022,35869579,J Mol Recognit,Trypanosoma evansi RoTat 1.2 variant surface antigen mimotopes selected by panning of the random peptide phage-display library against monoclonal antibodies.,external
+1041024,2022,35853863,Nat Commun,Increased neutralization and IgG epitope identification after MVA-MERS-S booster vaccination against Middle East respiratory syndrome.,external
+1041026,2022,35935018,Front Allergy,"Differences in Linear Epitopes of Ara h 9 Recognition in Peanut Allergic and Tolerant, Peach Allergic Patients.",external
+1041029,2022,35935966,Front Immunol,Efficient cellular and humoral immune response and production of virus-neutralizing antibodies by the Hepatitis B Virus S/preS1<sup>16-42</sup> antigen.,external
+1041032,2022,35927325,Sci Rep,Isolation and characterization of phage display-derived scFv antibodies against human parechovirus 1 VP0 protein.,external
+1041057,2022,35839743,Biochem Biophys Res Commun,Structural basis of the 24B3 antibody against the toxic conformer of amyloid β with a turn at positions 22 and 23.,external
+1041089,2022,35881569,PLoS One,Fine mapping of the antigenic epitopes of the Gc protein of Guertu virus.,external
+1041108,2022,36016460,Viruses,Chikungunya Virus E2 Structural Protein B-Cell Epitopes Analysis.,external
+1041159,2022,35891352,Viruses,Antigenicity Alternations of Variant PEDV S Protein Disclosed by Linear B Cell Epitope Mapping.,external
+1041385,2022,35981087,Cancer Immunol Res,"Preclinical Characterization of Relatlimab, a Human LAG-3-Blocking Antibody, Alone or in Combination with Nivolumab.",external
+1041556,2022,36288052,Trop Med Infect Dis,Leucine-Rich Repeat Proteins and Derived Peptides in an Indirect ELISA Development for the Diagnosis of Canine Leptospiral Infections.,external
+1041575,2022,36389825,Front Immunol,HLA-DR3 restricted environmental epitopes from the bacterium  have T cell cross-reactivity to the SLE-related autoantigen SmD.,external
+1041588,2022,36379129,Mol Immunol,Identification of virus-specific B-cell epitopes by convalescent plasma from COVID-19 patients.,external
+1041597,2022,36346278,Monoclon Antib Immunodiagn Immunother,Epitope Mapping of an Anti-Mouse CCR2 Monoclonal Antibody (C<sub>2</sub>Mab-6) Using Enzyme-Linked Immunosorbent Assay.,external
+1041601,2022,36411612,Biomed Pharmacother,Nanobody-based CAR T cells targeting intracellular tumor antigens.,external
+1041626,2022,35928300,Research (Wash D C),SARS-CoV-2 Epitopes following Infection and Vaccination Overlap Known Neutralizing Antibody Sites.,train
+1041655,2022,36419093,Arthritis Res Ther,Rheumatoid arthritis sera antibodies to citrullinated collagen type II bind to joint cartilage.,external
+1041661,2022,36457099,Virol J,Identification of a neutralizing linear epitope within the VP1 protein of coxsackievirus A10.,external
+1041663,2023,36423687,J Biol Chem,Nanobody derived using a peptide epitope from the spike protein receptor-binding motif inhibits entry of SARS-CoV-2 variants.,external
+1041666,2022,36423139,Viruses,Characterization of Neutralizing Monoclonal Antibodies and Identification of a Novel Conserved C-Terminal Linear Epitope on the Hemagglutinin Protein of the H9N2 Avian Influenza Virus.,external
+1041722,2022,36506011,Front Cell Infect Microbiol,Epitope profiling of monoclonal antibodies to the immunodominant antigen BmGPI12 of the human pathogen .,external
+1041724,2023,36508877,EBioMedicine,Identification of an immunogenic epitope and protective antibody against the furin cleavage site of SARS-CoV-2.,external
+1041731,2023,36507602,EMBO Mol Med,A human monoclonal antibody bivalently binding two different epitopes in streptococcal M protein mediates immune function.,external
+1041756,2023,36527758,Mol Immunol,IgE binding epitope mapping with TL1A tagged peptides.,external
+1041764,2023,35771980,Diabetes,Characterization and Clinical Association of Autoantibodies Against Perilipin 1 in Patients With Acquired Generalized Lipodystrophy.,external
+1041772,2022,36560405,Vaccines (Basel),A Quantum Vaccinomics Approach for the Design and Production of MSP4 Chimeric Antigen for the Control of  Infections.,external
+1041775,2022,36544298,Turk J Pharm Sci,Peptide Sequence of Pili Subunit Protein 49.8 kDa  as Antigenic Epitope for Shigellosis Vaccine Development.,external
+1041780,2023,36563583,Vet Microbiol,A novel monoclonal antibody efficiently blocks the infection of duck adenovirus 3 by targeting Fiber-2.,external
+1041782,2023,36592554,Virology,Characterization and epitope mapping of monoclonal antibodies against PEDV N protein.,external
+1041783,2022,36558878,Pathogens,Antigenic Determinant of  FlaA for Developing Serological Diagnostic Methods in Children.,external
+1041786,2022,36560743,Viruses,Identification of Unique and Conserved Neutralizing Epitopes of Vestigial Esterase Domain in HA Protein of the H9N2 Subtype of Avian Influenza Virus.,external
+1041822,2022,36560438,Vaccines (Basel),Unbiased Identification of Dengue Virus Non-Structural Protein 1 Peptides for Use in Vaccine Design.,external
+1041834,2023,36647835,J Clin Invest,Immunotherapy-induced neutralizing antibodies disrupt allergen binding and sustain allergen tolerance in peanut allergy.,external
+1041841,2022,36613974,Int J Mol Sci,"B-Cell Epitope Mapping of the  Toxins A, B, and P and an ELISA Assay.",external
+1041844,2023,36602561,Appl Microbiol Biotechnol,Identification of a novel linear B-cell epitope in porcine deltacoronavirus nucleocapsid protein.,external
+1041870,2023,36621061,Mol Immunol,Cross-reactive monoclonal antibodies against fish parvalbumins as a tool for studying antigenic similarity of different parvalbumins and analysis of fish extracts.,external
+1041876,2022,35364611,Mol Cancer Ther,Novel Anti-LY6G6D/CD3 T-Cell-Dependent Bispecific Antibody for the Treatment of Colorectal Cancer.,external
+1041887,2023,36646780,Sci Rep,Linear epitope mapping of the humoral response against SARS-CoV-2 in two independent African cohorts.,external
+1043292,2023,38020063,Mol Ther Oncolytics,An epitope encoded by uORF of  elicits a therapeutic anti-tumor immune response.,external
+1043486,2024,38267222,J Immunother Cancer,Development of therapeutic monoclonal antibodies against DKK1 peptide-HLA-A2 complex to treat human cancers.,external
+1043496,2024,38271227,J Virol,A novel strategy for an anti-idiotype vaccine: nanobody mimicking neutralization epitope of porcine circovirus type 2.,external
+1043565,2021,34162751,Sci Transl Med,Functional human IgA targets a conserved site on malaria sporozoites.,external
+1043567,2024,38346116,Clin Exp Immunol,Defining the cross-reactivity between peanut allergens Ara h 2 and Ara h 6 using monoclonal antibodies.,external
+1043579,2017,28790847,Onco Targets Ther,Combined detection of dickkopf-1 subtype classification autoantibodies as biomarkers for the diagnosis and prognosis of non-small cell lung cancer.,external
+1043596,2024,38381773,PLoS Pathog,Antibody profiling and predictive modeling discriminate between Kaposi sarcoma and asymptomatic KSHV infection.,external
+1043605,2023,37938771,Nature,Targeting of intracellular oncoproteins with peptide-centric CARs.,external
+1043614,2021,34267374,Nat Immunol,Protective Zika vaccines engineered to eliminate enhancement of dengue infection via immunodominance switch.,external
+1043618,2022,35073561,Nature,Clonally expanded B cells in multiple sclerosis bind EBV EBNA1 and GlialCAM.,external
+1043628,2024,38235845,J Med Virol,Epitope delimitation: A new method for defining epitopes of human IgG-reactive antigenic peptides based on rabbit-recognized epitope motifs.,external
+1043633,2024,38439921,Front Nutr,A novel IgE epitope-specific antibodies-based sandwich ELISA for sensitive measurement of immunoreactivity changes of peanut allergen Ara h 2 in processed foods.,external
+1043656,2024,38461047,Vaccine,Intranasal delivery of a self-adjuvanted nanovaccine composed of the curli filaments and the highly conserved M2e epitope confers protection against influenza a virus in mice.,external
+1043665,2024,38352876,Front Immunol,"Selection of vaccine-candidate peptides from  subsp.  by  prediction,  T-cell line proliferation, and  immunogenicity.",external
+1043672,2024,38442093,PLoS One,Absence of specific autoantibodies in patients with narcolepsy type 1 as indicated by an unbiased random peptide-displayed phage screening.,external
+1045085,2013,23624097,Vaccine,Liposomes containing monophosphoryl lipid A: a potent adjuvant system for inducing antibodies to heroin hapten analogs.,train
+1045307,2013,23698748,J Immunol,Peptide vaccines and peptidomimetics of EGFR (HER-1) ligand binding domain inhibit cancer cell growth in vitro and in vivo.,train
+1045348,2013,22739387,Gene Ther,Effector memory and central memory NY-ESO-1-specific re-directed T cells for treatment of multiple myeloma.,train
+1045431,2013,24122982,Anticancer Res,Antigen-specific in vitro expansion of functional redirected NY-ESO-1-specific human CD8+ T-cells in a cell-free system.,train
+1045887,2012,22562156,Med Oncol,Prediction and identification of B cell epitopes derived from EWS/FLI-l fusion protein of Ewing's sarcoma.,train
+1045900,2012,22264992,J Neuroimmunol,Identification of continuous epitopes of HuD antibodies related to paraneoplastic diseases/small cell lung cancer.,train
+1045905,2012,22349330,Anal Bioanal Chem,Clonality characterization of natural epitope-specific antibodies against the tumor-related antigen topoisomerase IIa by peptide chip and proteome analysis: a pilot study with colorectal carcinoma patient samples.,train
+1046888,2025,40325996,Mol Cancer Ther,Novel Chimeric CTLA-4 B-cell Epitope Peptide Vaccines Demonstrate Effective Antitumor Immunity with/without PD1/PDL1 Blockade in Multiple Syngeneic Murine Models of Breast and Colorectal Cancers.,train
+1046950,2025,40358499,Mol Cancer Ther,"Characterization of mAb104, a mAb Targeting a Conformationally Exposed, Tumor-Specific Epitope of HER2.",train
+1046957,2025,40480232,Cancer Cell,Mutant KRAS peptide targeted CAR-T cells engineered for cancer therapy.,train
+1046995,2025,40573963,Vaccines (Basel),Evaluation of Peptide-Based Vaccines Against  in -Infected Mice.,train
+1046999,2025,40544359,ACS Infect Dis,A High-Affinity and Potently Neutralized Nanobody against Zika Virus.,train
+1047007,2025,40551157,J Nanobiotechnology,Advancing liver cancer treatment with dual-targeting CAR-T therapy.,train
+1047013,2025,40557469,Aging Cell,CD38-Targeting Peptide Vaccine Ameliorates Aging-Associated Phenotypes in Mice.,train
+1047016,2025,40573917,Vaccines (Basel),A DNA Vaccine Against Proadrenomedullin N-Terminal 20 Peptide (PAMP) Reduces Angiogenesis and Increases Lymphocyte and Macrophage Infiltration but Has No Effect on Tumor Burden in a Mouse Model of Lung Metastasis.,train
+1047018,2025,40573414,Viruses,Identification of a Conserved Linear Epitope on the p54 Protein of African Swine Fever Virus.,train
+1047020,2025,40532477,Vaccine,Development of an efficacious oral peptide vaccine against infection with the carcinogenic liver fluke Opisthorchis viverrini.,train
+1047025,2025,40557704,Immunohorizons,ICAM-1 autoantibodies detected in healthy individuals and cross-react with functional epitopes.,train
+1047042,2020,32770595,Cancer Sci,Development of a T-cell receptor mimic antibody targeting a novel Wilms tumor 1-derived peptide and analysis of its specificity.,train
+1047046,2025,40596331,Sci Rep,Engineering M13 bacteriophage to display HER2 mimotopes on pVIII for vaccine development.,train
+1047070,2025,40662756,J Virol,Rationally designed self-assembled peptide nanofibers provoke robust humoral immunity against nervous necrosis virus.,train
+1047073,2025,40609645,J Microbiol Methods,Development of double-antibody sandwich ELISA for detecting PEDV N protein.,train
+1047090,2025,39798874,J Biol Chem,Specific recognition mechanism of an antibody to sulfated tyrosine and its potential use in biological research.,train
+1047105,2025,40641402,J Mater Chem B,Electrochemical immunosensor for antibody recognition against SARS-CoV-2 B-cell epitope: impact of RBD mutations on antigen-antibody binding.,train
+1047107,2025,40600607,J Agric Food Chem,"Identification, Characterization, and Processing-Induced Structural Changes of Linear Epitopes in Sarcoplasmic Calcium Binding Proteins from .",train
+1047121,2025,40663836,Vet Microbiol,Identification of conformational epitopes on VP1 of Senecavirus A by monoclonal antibodies and phage display.,train
+1048829,2026,42374764,Acta Derm Venereol,"Distinctive Reactivity to the C-terminal Epitope of BP180 Characterizes Immune Checkpoint Inhibitor-associated Bullous Pemphigoid, and an ELISA Based on the BP180 Ectodomain Enables Prompt Diagnosis in a Subset of Patients.",external
+1048997,2026,42599152,Blood Cancer Discov,CAR T Cells Targeting an Intracellular Leukemia Antigen Promiscuously Presented by Diverse HLA-II Alleles.,external
+1049078,2026,42662559,ACS Omega,Immunization with the Tc85-Derived Peptide Displayed on Virus-like Particles Confers Protection against  Infection.,external
+1049092,2026,42617741,J Biol Chem,Identification of a conserved neutralizing epitope on the ASFV H240R protein by a nanobody that inhibits viral attachment.,external
+1049095,2026,42405907,Emerg Microbes Infect,Immunodominant B-cell epitopes for precision surveillance of  malaria.,external
+1049097,2026,42742111,Emerg Microbes Infect,ESAT-6-derived lipopeptide-based mucosal vaccine elicits distinct humoral immune responses concomitant with a reduction in  infection.,external
+1049098,2026,42742725,Arch Microbiol,Screening and identification of B-cell epitopes on the gH protein of varicella-zoster virus.,external
+1049099,2026,42716158,Int J Biol Macromol,Experimental assessment of first-generation HsbA-derived peptide antibodies and independent computational prioritization of candidate epitopes with predicted discriminatory potential for Lichtheimia corymbifera.,external
+1049108,2026,42758531,Elife,Linear antibody epitope prediction using AlphaFold2.,external
+1049112,2026,42720246,J Med Virol,Development and Epitope Characterization of Monoclonal Antibodies Targeting the Rabies Virus P Protein.,external
+1049113,2026,42725987,ACS Infect Dis,NIE Antigen Mapping for Serological Diagnostic of Strongyloidiasis.,external
+1049124,2026,42653321,Int J Mol Sci,Skewed MHC Class I Peptide Presentation in Psoriatic Arthritis.,external
+1049127,2026,42730309,ACS Nano Med,Immunization with Virus-Like Particles Displaying Ara h 2‑Derived Peptides to Mitigate Peanut Allergy.,external
+1049157,2026,42795469,Microorganisms,A Colloidal Gold Immunochromatographic Strip Based on a Conserved Epitope Peptide for Rapid Detection of Antibodies Against Avian Infectious Bronchitis Virus.,external
+1049161,2026,42350987,BMC Infect Dis,"Expression levels of SARS-CoV-2 IgM, IgG, and neutralizing antibodies in a Chinese cohort and detection of peptide-specific antibodies in COVID-19 patients.",external

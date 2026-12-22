@@ -1,0 +1,14 @@
+{
+  "cutoff": 2015,
+  "train": {
+    "rows": 12139,
+    "studies": 602,
+    "pos_rate": 0.20009885493038965
+  },
+  "external": {
+    "rows": 4240,
+    "studies": 137,
+    "pos_rate": 0.5613207547169812
+  },
+  "year_definition": "max publication year over all references of a component"
+}

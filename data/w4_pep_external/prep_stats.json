@@ -1,0 +1,25 @@
+{
+  "n_rows_raw": 60000,
+  "n_rows_len_out": 10567,
+  "assay_class_all": {
+    "binding": 48577,
+    "other": 426,
+    "neutralization": 319,
+    "in_vivo": 77
+  },
+  "n_rows_in_class": 48577,
+  "n_peptides_unique": 22564,
+  "n_peptides_tie": 1545,
+  "n_peptides_kept": 21019,
+  "n_studies": 387,
+  "label_pos_rate": 0.23664303725201008,
+  "overlap_exact": 472,
+  "overlap_near": 624,
+  "overlap_any": 624,
+  "study_seen": 14716,
+  "family_seen": 14125,
+  "clean_study_n": 6202,
+  "clean_study_pos_rate": 0.5232183166720413,
+  "clean_study_n_studies": 328,
+  "clean_study_family_n": 4590
+}

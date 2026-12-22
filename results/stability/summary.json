@@ -1,0 +1,66 @@
+{
+  "n_studies": 45,
+  "min_n": 20,
+  "ms": [
+    0,
+    5
+  ],
+  "tau": 1.45,
+  "seed": 917,
+  "n_draw_small": 2000,
+  "n_draw_large": 20000,
+  "quantile_method": "inverted_cdf",
+  "coverage_method": "mc",
+  "rng_note": "nested stream: first 2,000 of the 20,000 draws",
+  "summary": {
+    "0": {
+      "n_studies": 45,
+      "lo_changed_rate": 0.2,
+      "hi_changed_rate": 0.24444444444444444,
+      "endpoint_changed_rate": 0.4,
+      "coverage_flip_rate": 0.022222222222222223,
+      "max_endpoint_change": 7.0,
+      "max_width_diff": 0.09999999999999998,
+      "mean_width_2k": 0.812864016462891,
+      "mean_width_20k": 0.8137553722053946,
+      "coverage_2k": 0.7111111111111111,
+      "coverage_20k": 0.6888888888888889
+    },
+    "5": {
+      "n_studies": 45,
+      "lo_changed_rate": 0.17777777777777778,
+      "hi_changed_rate": 0.24444444444444444,
+      "endpoint_changed_rate": 0.3333333333333333,
+      "coverage_flip_rate": 0.022222222222222223,
+      "max_endpoint_change": 3.0,
+      "max_width_diff": 0.06666666666666665,
+      "mean_width_2k": 0.567531288773013,
+      "mean_width_20k": 0.5693983717520462,
+      "coverage_2k": 0.8666666666666667,
+      "coverage_20k": 0.8888888888888888
+    }
+  },
+  "multi_split_summary": {
+    "0": {
+      "n_splits": 20,
+      "mean_coverage_2k": 0.7277777777777776,
+      "mean_coverage_20k": 0.7211111111111109,
+      "mean_abs_difference": 0.006666666666666659,
+      "max_abs_difference": 0.0444444444444444
+    },
+    "5": {
+      "n_splits": 20,
+      "mean_coverage_2k": 0.8811111111111112,
+      "mean_coverage_20k": 0.8722222222222223,
+      "mean_abs_difference": 0.00888888888888889,
+      "max_abs_difference": 0.0444444444444444
+    }
+  },
+  "predictions": "methods_results\\w4_hacnet_cohort_external\\predictions.csv",
+  "predictions_sha256": "23221d440861f0fc11dbf47c39b8179645d5481d3f8eddedbef47f0418481082",
+  "created_utc": "2026-12-21T14:36:18Z",
+  "script": "w4_calib_mc_stability.py",
+  "script_sha256": "5aeae181ba54b202891634599e4da0fd9f21cfe6112badd4b35b606537ab4481",
+  "git_commit": "uncommitted",
+  "n_draw": 20000
+}

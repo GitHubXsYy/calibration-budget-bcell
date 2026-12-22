@@ -1,0 +1,30 @@
+{
+  "n_studies": 45,
+  "n_rows": 5217,
+  "splits": 50,
+  "stability_splits": 10,
+  "ms": [
+    0,
+    1,
+    5,
+    10
+  ],
+  "models": [
+    "full",
+    "esm_hbm"
+  ],
+  "seed": 917,
+  "n_draw": 2000,
+  "stability_draws": [
+    1000,
+    2000,
+    5000
+  ],
+  "stability_seeds": [
+    917,
+    1234
+  ],
+  "note": "coverage is study-level predictive-interval coverage; width = (hi-lo)/n_peptides, averaged over studies and splits",
+  "coverage_method": "mc",
+  "quantile_method": "inverted_cdf"
+}

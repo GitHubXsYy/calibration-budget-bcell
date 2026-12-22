@@ -1,0 +1,116 @@
+{
+  "n_rows_raw": 60844,
+  "assay_class_filter": "binding",
+  "n_rows_label_na": 0,
+  "n_rows_bad_seq_char": 18,
+  "n_rows_len_out": 7478,
+  "n_rows_clean": 53348,
+  "len_hist": {
+    "8": 1100,
+    "9": 917,
+    "10": 2237,
+    "11": 339,
+    "12": 22774,
+    "13": 727,
+    "14": 775,
+    "15": 14220,
+    "16": 6378,
+    "17": 216,
+    "18": 348,
+    "19": 218,
+    "20": 1588,
+    "21": 190,
+    "22": 129,
+    "23": 231,
+    "24": 126,
+    "25": 316,
+    "26": 87,
+    "27": 90,
+    "28": 97,
+    "29": 52,
+    "30": 193
+  },
+  "assay_class_all": {
+    "binding": 52283,
+    "other": 481,
+    "neutralization": 397,
+    "in_vivo": 187
+  },
+  "n_rows_class_out": 1065,
+  "n_rows_in_class": 52283,
+  "assay_class": {
+    "binding": 52283
+  },
+  "assay_method_top": {
+    "microarray": 31877,
+    "elisa": 9659,
+    "high throughput multiplexed assay": 7000,
+    "western blot": 1448,
+    "phage display": 1092,
+    "inhibition by antigen": 374,
+    "immuno staining": 237,
+    "flow cytometry": 129,
+    "radio immuno assay (ria)": 114,
+    "immunoprecipitation": 68,
+    "any method": 58,
+    "binding assay": 43,
+    "biological activity": 37,
+    "quenching": 35,
+    "cross blocking": 32
+  },
+  "family_kind": {
+    "uniprot": 50196,
+    "name": 346,
+    "unknown": 0
+  },
+  "n_families": 3230,
+  "n_studies": 681,
+  "n_peptides_unique": 24280,
+  "n_peptides_tie": 1944,
+  "n_peptides_kept": 22336,
+  "label_pos_rate": 0.22609240687679083,
+  "conflict_rate": 0.09267550143266476,
+  "n_near_dup_pairs": 3203,
+  "P1": {
+    "n_components": 1716,
+    "comp_size_p50": 1.0,
+    "comp_size_p95": 46.25,
+    "comp_size_max": 3562,
+    "largest_comp_share": 0.15947349570200572,
+    "fold_sizes": [
+      5695,
+      4686,
+      2833,
+      6465,
+      2657
+    ],
+    "fold_pos": [
+      1010,
+      1010,
+      1010,
+      1010,
+      1010
+    ]
+  },
+  "P2": {
+    "n_components": 354,
+    "comp_size_p50": 3.0,
+    "comp_size_p95": 85.34999999999997,
+    "comp_size_max": 7107,
+    "largest_comp_share": 0.318185888252149,
+    "fold_sizes": [
+      9716,
+      7811,
+      1011,
+      2212,
+      1586
+    ],
+    "fold_pos": [
+      1010,
+      1010,
+      1010,
+      1010,
+      1010
+    ]
+  }
+}

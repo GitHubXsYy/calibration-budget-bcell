@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the cleaned data, please cite the manuscript and this repository."
+title: "Calibration budget: model-agnostic hierarchical calibration of B-cell peptide assay predictions under study shift"
+type: software
+repository-code: "https://github.com/GitHubXsYy/calibration-budget-bcell"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+authors:
+  - family-names: Xiong
+    given-names: Siyu
+    affiliation: "Guangxi University, Nanning, China"
+keywords:
+  - B-cell epitope prediction
+  - peptide assay positivity
+  - probability calibration
+  - hierarchical model
+  - study heterogeneity
+  - calibration budget
+abstract: >-
+  Analysis code, cleaned peptide-level datasets, final result summaries and
+  figure-generation scripts for the calibration-budget / model-agnostic
+  hierarchical calibration study. The IEDB endpoint is peptide-level
+  binding-assay positivity; the Bcipep endpoint is a curated immunogenicity
+  label and is analysed as a different endpoint.
