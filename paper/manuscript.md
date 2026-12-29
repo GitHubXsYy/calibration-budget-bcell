@@ -258,7 +258,7 @@ This research did not receive any specific grant from funding agencies in the pu
 
 ## Data availability
 
-The cleaned peptide-level datasets, study-level splits, final summary result tables, figure-generation scripts and analysis code generated in this study are available at https://github.com/GitHubXsYy/calibration-budget-bcell (release v1.0.0). The repository includes an MIT license and a CITATION.cff file. IEDB data are publicly available from the Immune Epitope Database (https://www.iedb.org); Bcipep is available from Zenodo (https://doi.org/10.5281/zenodo.20117401). Large ESM-2 embeddings and intermediate prediction files are not redistributed; the repository provides scripts and instructions to regenerate them.
+The cleaned peptide-level datasets, study-level splits, final summary result tables, figure-generation scripts and analysis code generated in this study are available at https://github.com/GitHubXsYy/calibration-budget-bcell (release v1.1.0). The repository includes an MIT license and a CITATION.cff file. IEDB data are publicly available from the Immune Epitope Database (https://www.iedb.org); Bcipep is available from Zenodo (https://doi.org/10.5281/zenodo.20117401). Large ESM-2 embeddings and intermediate prediction files are not redistributed; the repository provides scripts and instructions to regenerate them.
 
 ## Ethics approval and consent to participate
 

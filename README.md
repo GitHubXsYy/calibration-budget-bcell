@@ -1,14 +1,13 @@
 # Calibration budget: model-agnostic hierarchical calibration of B-cell peptide assay predictions under study shift
 
-Repository: <https://github.com/GitHubXsYy/calibration-budget-bcell> (release `v1.0.0` for the code/data snapshot; current `paper/` and `figures/` are the CBAC version)
+Repository: <https://github.com/GitHubXsYy/calibration-budget-bcell> (release `v1.1.0`, CBAC version)
 
 Code, cleaned peptide-level datasets, final result summaries and figure-generation
 scripts for the study of a **calibration budget** and **model-agnostic
 hierarchical calibration** under study shift.
 
 The current `paper/` sources and `figures/` are the Computational Biology and
-Chemistry (CBAC) version. The `v1.0.0` tag preserves the earlier JBI submission
-snapshot; the cleaned data, analysis code and result summaries are unchanged.
+Chemistry (CBAC) version (release `v1.1.0`).
 
 The IEDB endpoint is peptide-level **binding-assay positivity**, not in vivo
 immunogenicity. The Bcipep endpoint is a curated **immunogenicity** label
@@ -24,7 +23,7 @@ endpoint, as a cross-database stress test.
 ├── CITATION.cff
 ├── requirements-analysis.txt
 ├── requirements-docs.txt
-├── VERSION                       # release version (1.0.0)
+├── VERSION                       # release version (1.1.0)
 ├── tools/                        # analysis, calibration and evaluation scripts
 ├── src/                          # data preparation and ESM-2 feature extraction
 ├── report/                       # figure-generation and document-build scripts

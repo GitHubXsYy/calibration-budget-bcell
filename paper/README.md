@@ -8,7 +8,7 @@ This folder contains the manuscript and supplement **Markdown sources** only
 - `highlights.md`
 
 The current sources are the **Computational Biology and Chemistry (CBAC)**
-version. The earlier JBI version is preserved in the `v1.0.0` tag.
+version (release `v1.1.0`).
 
 The corresponding-author email field in `manuscript.md` is a placeholder in this
 source copy; the version of record should contain the final contact details.

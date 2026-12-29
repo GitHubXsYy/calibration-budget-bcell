@@ -1,6 +1,6 @@
 # Final revision results (2026-12-21)
 
-Scope: the final 2026-12-21 submission-revision pass for the JBI
+Scope: the final 2026-12-21 submission-revision pass for the
 calibration-budget manuscript. The main model, the evidence base and the
 attention branch were not changed. This note records the code/definition changes
 and the key result changes; full tables are in `paper/supplement.md`.
@@ -85,7 +85,7 @@ by roughly 4–7 percentage points.
 - Supplementary Methods S-M1–S-M6 added (endpoints, cleaning, near-duplicates,
   coverage, MLE diagnostics, reproducibility); Supplementary Figures S1–S4 are
   provided in the separate supplementary-figures file.
-- Code snapshot: this repository (release v1.0.0; see `VERSION`).
+- Code snapshot: this repository (release v1.1.0; see `VERSION`).
 
 ## Remaining author-only items
 
