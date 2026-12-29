@@ -178,6 +178,7 @@ Coverage differences use the Monte Carlo definition.
 | m | ΔBrier | ΔNLL | ΔECE | Δcoverage |
 |---:|---:|---:|---:|---:|
 | 1 | −0.005 [−0.137,+0.079] | −1.346 [−2.991,−0.464] | −0.131 [−0.246,+0.049] | −0.228 [−0.356,−0.111] |
+| 2 | +0.019 [−0.048,+0.068] | −0.571 [−1.401,−0.100] | −0.078 [−0.162,+0.054] | −0.187 [−0.289,−0.089] |
 | 5 | +0.018 [−0.008,+0.039] | −0.110 [−0.411,+0.039] | −0.035 [−0.087,+0.053] | −0.110 [−0.222,−0.022] |
 | 10 | +0.010 [−0.002,+0.020] | −0.022 [−0.142,+0.040] | −0.025 [−0.061,+0.039] | −0.061 [−0.156,0.000] |
 
@@ -319,7 +320,7 @@ Train ≤2015 / evaluate >2015; 3-seed ESM-mean HBM. Future studies are unseen a
 
 ### Table S13. Temporal calibration-budget baselines (future n≥20; ESM-mean HBM)
 
-Hierarchical = Gaussian prior; MLE = unpenalized plug-in study intercept; Global = one global Platt calibrator fitted on all calibration peptides. Point estimates (split means); CIs are in the result files. Coverage is study-level predictive-interval coverage (Monte Carlo, 2000 draws).
+Hierarchical = Gaussian prior; MLE = unpenalized plug-in study intercept; Global = one global Platt calibrator fitted on all calibration peptides. Point estimates (split means); CIs are in the result files. Coverage is study-level predictive-interval coverage (Monte Carlo, 2000 draws). The hierarchical column is from the baseline run; Table S12 uses the dedicated CI run. Independent RNG streams can differ by ≤0.002.
 
 | m | Hier Brier | MLE Brier | Global Brier | Hier NLL | MLE NLL | Global NLL | Hier cov | MLE cov | Global cov |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -369,7 +370,7 @@ Within the 9 citations with n≥10 and both labels, the direction was consistent
 
 ### Table S17. Bcipep calibration-budget baselines (n≥10; ESM-mean HBM)
 
-Hierarchical = Gaussian prior; MLE = unpenalized plug-in study intercept; Global = one global Platt calibrator. Point estimates (split means). Coverage is study-level predictive-interval coverage (Monte Carlo).
+Hierarchical = Gaussian prior; MLE = unpenalized plug-in study intercept; Global = one global Platt calibrator. Point estimates (split means). Coverage is study-level predictive-interval coverage (Monte Carlo). The hierarchical column is from the baseline run; Table S16 uses the dedicated CI run. Independent RNG streams can differ by ≤0.002.
 
 | m | Hier Brier | MLE Brier | Global Brier | Hier NLL | MLE NLL | Global NLL | Hier cov | MLE cov | Global cov |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -465,20 +466,14 @@ python tools\w4_calib_budget_ci.py --predictions methods_results\w4_bcipep_exter
 python tools\w4_calib_budget_ci.py --predictions methods_results\w4_bcipep_external\predictions_both_n10.csv --out methods_results\w4_calib_budget_ci_bcipep_both_n10_mc --models esm_hbm --tau-esm 1.450 --min-n 10 --ms 0,1,2,5 --splits 200 --boot 1000 --coverage mc
 python tools\w4_calib_budget_baselines.py --predictions methods_results\w4_bcipep_external\predictions_n10.csv --out methods_results\w4_calib_budget_baselines_bcipep_n10_mc --models esm_hbm --tau-esm 1.450 --min-n 10 --ms 0,1,2,5 --splits 200 --boot 1000 --coverage mc
 python tools\w4_calib_coverage_validation.py --splits 50 --stability-splits 10
-python report\make_figure1_pipeline.py
-python report\make_calib_budget_ci_figure.py
-python report\make_calib_budget_baselines_figure.py
-python report\make_calib_budget_simulation_figure.py
-python report\make_calib_budget_tau_figure.py
-python report\make_temporal_external_figure.py
-python report\make_bcipep_external_figure.py
-python report\make_study_heterogeneity_figure.py
-python report\make_hacnet_ablation_figure_en.py
+python report\make_cbac_figure1_pipeline.py
+python report\make_cbac_figures_arial.py
+python report\make_cbac_figure3_baselines.py
 python report\make_cbac_graphical_abstract_flow.py
 python report\cbac_qa_counts.py
 ```
 
-Tables S18 and S19 are derived from the `metrics.json` files of the temporal and Bcipep baseline runs; Table S20 reports the descriptive audit used in the Introduction. NLL paired differences in Table S18 are from the hierarchical baseline run. The internal project prefix (`w4_`) in file names is retained for reproducibility and is not a study-arm label.
+Tables S18 and S19 are derived from the `metrics.json` files of the temporal and Bcipep baseline runs; Table S20 reports the descriptive audit used in the Introduction. NLL paired differences in Table S18 are from the hierarchical baseline run. Paired differences in Tables S4d, S18 and S19 are computed from unrounded split means; subtracting the rounded point estimates in the corresponding tables can differ by 0.001. The internal project prefix (`w4_`) in file names is retained for reproducibility and is not a study-arm label.
 
 All final commands use `--coverage mc` and the default `--n-draw 2000`; each `metrics.json` records `coverage_method`, `quantile_method='inverted_cdf'`, `n_draw`, the number of splits and bootstrap replicates, the seed, the model/τ settings and script hashes. `tools/w4_quant_calib_budget.py` contains the legacy exploratory experiment and is not part of the final results; it is marked as legacy and writes to a separate `*_legacy` directory. `tools/w4_hacnet_calib_budget_external.py` is an early normal-approximation experiment and is also marked legacy. `tools/w4_quant_hbm.py` is an exploratory quantitative-resource script and is not used for the submitted tables.
 
