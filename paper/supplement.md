@@ -46,7 +46,7 @@ The final analysis code is released at https://github.com/GitHubXsYy/calibration
 
 Write F_{s}(X) = σ(η(X) + b_{s}) under the observation model (1), with b_{s} ~ N(0, τ^{2}).
 
-**Proposition 1 (unseen-study identifiability).** Let D_{train} be the training data and U the set of unlabeled features from the new study s_{new}. Because the distribution of X in model (1) does not depend on b_{new}, the likelihood of (D_{train}, U) factorizes as p(D_{train}) ∏_{i∈U} p(X_{i}). The posterior of b_{new} therefore equals its prior, N(0, τ^{2}), and the posterior-predictive probability of a new label is ∫ σ(η(X)+b) N(0, τ^{2}) db = p_{pop}(X). For a predictor f that uses only X, the squared-error risk under s_{new} is
+**Proposition 1 (unseen-study identifiability).** Let D_{train} be the training data and U the set of unlabeled features from the new study s_{new}. By the independence assumption in Section 2.1, p(X | b_{s}) = p(X); in particular, the distribution of X in model (1) does not depend on b_{new}. The likelihood of (D_{train}, U) factorizes as p(D_{train}) ∏_{i∈U} p(X_{i}). The posterior of b_{new} therefore equals its prior, N(0, τ^{2}), and the posterior-predictive probability of a new label is ∫ σ(η(X)+b) N(0, τ^{2}) db = p_{pop}(X). For a predictor f that uses only X, the squared-error risk under s_{new} is
 
 $$ R_{new}(f) = E[(f(X) − F_{new}(X))^{2}] + E[F_{new}(X)(1 − F_{new}(X))]. $$
 
@@ -56,9 +56,9 @@ The second term is irreducible. The Bayes rule is F_{new}(X); among predictors t
 
 $$ ∑_{j∈C}(y_{j} − σ(η_{j}+b_{s})) − b_{s}/τ^{2} = 0. $$
 
-The negative Hessian is ∑_{j∈C} p_{j}(1−p_{j}) + τ^{−2} = I_{s}(m) + τ^{−2}, which is the Laplace posterior precision. As m → 0, I_{s}(m) → 0 and b̂_{s} → 0; as m → ∞, I_{s}(m) grows and b̂_{s} tends to the unpenalized study MLE. The prior contributes a fixed precision τ^{−2}, equivalent to approximately τ^{−2} divided by the average Fisher information per label. ∎
+The negative Hessian is J_{s}(m) + τ^{−2}, where J_{s}(m) = ∑_{j∈C} p_{j}(1−p_{j}), which is the Laplace posterior precision. As m → 0, J_{s}(m) → 0 and b̂_{s} → 0; as m → ∞, J_{s}(m) grows and b̂_{s} tends to the unpenalized study MLE. The Gaussian prior contributes a fixed precision of τ^{−2}. With average per-label Fisher information J_{s}(m)/m, this corresponds approximately to m_{prior} ≈ τ^{−2}m/J_{s}(m) equivalent calibration labels. ∎
 
-**Proposition 3 (global calibration).** A global calibrator that is a function of the study-invariant information estimates a study-average of F_{s}, namely p_{pop}(X) = E_{s}[F_{s}(X) | X]. For a study with b_{s} ≠ 0, replacing F_{s}(X) by this average increases the squared-error risk by E[(F_{s}(X) − p_{pop}(X))^{2}] > 0 by the decomposition in proof of Proposition 1. A global map can remove a population-level intercept or slope error, but it cannot remove this study-specific term. ∎
+**Proposition 3 (global calibration).** The best predictor that uses only study-invariant information is the ideal population-level calibration function p_{pop}(X) = E_{s}[F_{s}(X) | X]. For a study with b_{s} ≠ 0, replacing F_{s}(X) by p_{pop}(X) increases the squared-error risk by E[(F_{s}(X) − p_{pop}(X))^{2}] > 0 by the decomposition in the proof of Proposition 1. No function of study-invariant information can remove this study-specific term. The fitted global Platt scaling baseline is a parametric approximation to such a function, not p_{pop} itself; it can remove a population-level intercept or slope error but cannot remove the study-specific term. ∎
 
 ## Supplementary Tables
 
