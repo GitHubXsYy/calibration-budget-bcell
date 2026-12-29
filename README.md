@@ -1,10 +1,14 @@
 # Calibration budget: model-agnostic hierarchical calibration of B-cell peptide assay predictions under study shift
 
-Repository: <https://github.com/GitHubXsYy/calibration-budget-bcell> (release `v1.0.0`)
+Repository: <https://github.com/GitHubXsYy/calibration-budget-bcell> (release `v1.0.0` for the code/data snapshot; current `paper/` and `figures/` are the CBAC version)
 
 Code, cleaned peptide-level datasets, final result summaries and figure-generation
 scripts for the study of a **calibration budget** and **model-agnostic
 hierarchical calibration** under study shift.
+
+The current `paper/` sources and `figures/` are the Computational Biology and
+Chemistry (CBAC) version. The `v1.0.0` tag preserves the earlier JBI submission
+snapshot; the cleaned data, analysis code and result summaries are unchanged.
 
 The IEDB endpoint is peptide-level **binding-assay positivity**, not in vivo
 immunogenicity. The Bcipep endpoint is a curated **immunogenicity** label
@@ -142,20 +146,20 @@ analyses is in `paper/supplement.md` (Reproducibility section). Every final
 `quantile_method='inverted_cdf'`, `n_draw`, the number of splits/bootstrap
 replicates, seed, model/τ settings and script hashes.
 
-Figures:
+Figures (CBAC Arial/1000 dpi PNGs):
 
 ```powershell
-python report\make_esm_hbm_framework_v4_en_figure.py
-python report\make_calib_budget_ci_figure.py
-python report\make_calib_budget_baselines_figure.py
-python report\make_calib_budget_simulation_figure.py
-python report\make_calib_budget_tau_figure.py
-python report\make_temporal_external_figure.py
-python report\make_bcipep_external_figure.py
-python report\make_study_heterogeneity_figure.py
-python report\make_hacnet_ablation_figure_en.py
-python report\make_jbi_graphical_abstract.py
+python report\make_cbac_figure1_pipeline.py
+python report\make_cbac_figure3_baselines.py
+python report\make_cbac_figures_arial.py
+python report\make_cbac_graphical_abstract_flow.py
 ```
+
+`make_cbac_figures_arial.py` calls the per-figure scripts for Figures 2, 4, 5
+and S1–S4 and writes the CBAC Arial/1000 dpi versions. Figure 1, Figure 3 and
+the graphical abstract have dedicated CBAC scripts. These scripts are the local
+pipeline scripts and expect the full `methods_results/` layout; the compact final
+summaries are in `results/`.
 
 ## Results and figures
 

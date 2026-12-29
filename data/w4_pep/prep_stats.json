@@ -64,7 +64,9 @@
     "unknown": 0
   },
   "n_families": 3230,
-  "n_studies": 681,
+  "n_studies": 679,
+  "n_studies_pre_tie": 681,
+  "n_studies_kept": 679,
   "n_peptides_unique": 24280,
   "n_peptides_tie": 1944,
   "n_peptides_kept": 22336,

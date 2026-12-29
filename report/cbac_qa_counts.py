@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""Word / character counts for the JBI manuscript and highlights."""
+"""Word / character counts for the CBAC manuscript and highlights."""
 from __future__ import annotations
 
 import re
@@ -24,21 +24,13 @@ def main():
     kidx = next(i for i, l in enumerate(lines) if l.startswith("**Keywords:**"))
     abstract = "\n".join(lines[ai + 1:kidx]).strip()
     abstract = re.sub(r"\*\*[^*]+\*\*", "", abstract)
-    print("abstract_words", words(abstract))
+    print("abstract_words_whitespace", len(abstract.split()))
+    print("abstract_words_regex", words(abstract))
 
-    # SoS: table rows under the Statement of Significance heading.
-    si = next(i for i, l in enumerate(lines) if l.startswith("**Table: Statement of Significance."))
-    ei = next(i for i in range(si + 1, len(lines)) if lines[i].startswith("## 2."))
-    sos_lines = [l for l in lines[si + 1:ei] if l.startswith("|") and "---" not in l]
-    sos_all = "\n".join(sos_lines)
-    sos_content = "\n".join(l.split("|", 2)[2] for l in sos_lines if l.count("|") >= 3)
-    print("sos_words_including_labels", words(sos_all))
-    print("sos_words_content", words(sos_content))
-
-    # Body: sections 1-6, including headings, excluding tables, table captions,
-    # figure legends, SoS and the References/Declarations/Figure legends.
+    # Body: sections 1-5, including headings, excluding tables, table captions,
+    # table notes, figure legends and the declarations/references.
     body_start = next(i for i, l in enumerate(lines) if l.startswith("## 1."))
-    body_end = next(i for i, l in enumerate(lines) if l.startswith("## Declarations"))
+    body_end = next(i for i, l in enumerate(lines) if l.startswith("## CRediT"))
     body = []
     for i in range(body_start, body_end):
         l = lines[i]
@@ -46,17 +38,15 @@ def main():
             continue
         if l.startswith("**Table"):
             continue
+        if l.startswith("*Notes.*"):
+            continue
         if l.startswith("**Figure"):
             continue
-        if si <= i < ei:
-            continue
         body.append(l)
-    print("body_words_excluding_tables_captions_legends_SoS", words("\n".join(body)))
-    # Same plus SoS including row labels (the JBI "including SoS" number).
-    print("body_words_including_SoS", words("\n".join(body)) + words(sos_all))
+    print("body_words_excluding_tables_captions_notes_legends", words("\n".join(body)))
 
     # Display items and references.
-    print("main_figure_legends", len([l for l in lines if l.startswith("**Figure ")]))
+    print("main_figure_legends", len([l for l in lines if l.startswith("**Fig. ")]))
     print("main_table_captions", len([l for l in lines if l.startswith("**Table ")]))
     print("references", len([l for l in lines if re.match(r"^\d+\. ", l)]))
 

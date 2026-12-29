@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Exploratory quantitative benchmark: study-disjoint binomial HBM (k/n).
 
-Status: exploratory/future-work resource.  It is NOT part of the final JBI
+Status: exploratory/future-work resource.  It is NOT part of the final CBAC
 submission results (the submitted calibration-budget analysis uses the binary
 peptide-level benchmark).  Kept for reproducibility of the quantitative
 k/n resource.

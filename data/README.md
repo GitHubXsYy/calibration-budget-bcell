@@ -9,7 +9,7 @@ analyses. Large embeddings, model weights and raw archives are not included.
 |---|---|
 | `w4_pep/peptides_dedup.csv` | Internal IEDB-derived peptide table: one row per unique peptide, label, study/reference, antigen family and assay context (22,336 peptides / 679 studies) |
 | `w4_pep/splits.json` | P1 (antigen-family + near-duplicate components) and P2 (+ study components) 5-fold splits |
-| `w4_pep/prep_stats.json` | Cleaning and split counts |
+| `w4_pep/prep_stats.json` | Cleaning and split counts (`n_studies_kept` = 679; `n_studies_pre_tie` = 681) |
 | `w4_pep_external/peptides_clean.csv` | Same-period external IEDB cohort (6,202 peptides / 328 unseen studies) |
 | `w4_pep_external/prep_stats.json` | External cleaning/overlap counts |
 | `w4_bcipep/peptides_bcipep_clean.csv` | Cleaned Bcipep benchmark (815 peptides / 289 citations) |
@@ -17,6 +17,8 @@ analyses. Large embeddings, model weights and raw archives are not included.
 | `w4_pep_temporal/` | Temporal training/evaluation tables (cutoff 2015) and stats |
 | `w4_pep_temporal_2018/` | Temporal sensitivity tables (cutoff 2018) and stats |
 | `w4_reference_meta.csv` | IEDB reference-year metadata used for the temporal split |
+
+`prep_stats.json` records `n_studies_kept = 679` and `n_studies_pre_tie = 681`; two studies had all their peptides tied between positive and negative and were removed at label aggregation.
 
 ## Endpoints and labels
 

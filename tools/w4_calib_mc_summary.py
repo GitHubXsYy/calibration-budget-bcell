@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""Summarise the MC calibration-budget reruns for the JBI manuscript.
+"""Summarise the MC calibration-budget reruns for the CBAC manuscript.
 
 Writes report/W4_CALIB_MC_RESULTS_2026-12-20.md.
 """

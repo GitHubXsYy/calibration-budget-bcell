@@ -1,15 +1,22 @@
 # -*- coding: utf-8 -*-
-"""Convert a JBI Markdown draft to a submission-style DOCX with python-docx.
+"""Convert a CBAC Markdown draft to a submission-style DOCX with python-docx.
 
 Usage:
-    python make_jbi_docx.py INPUT.md OUTPUT.docx \
+    python make_cbac_docx.py INPUT.md OUTPUT.docx \
         [--line-numbers] [--double-spacing] [--no-page-numbers]
 
-The converter is intentionally lightweight but handles the constructs used by
-the JBI drafts: headings, paragraphs, pipe tables (including escaped pipes),
-bullet/numbered lists, fenced code, block quotes, basic inline bold/italic/code,
-subscripts/superscripts written as ``_{...}`` / ``^{...}``, and the comment marker
-``<!-- pagebreak -->``.
+CBAC/Elsevier layout defaults:
+  * 3 cm margins on all sides;
+  * single-column Word layout;
+  * double spacing is passed explicitly for the manuscript;
+  * page numbers in the footer;
+  * tables use horizontal rules only (no vertical rules or shading);
+  * displayed equations remain editable text and variables are italic.
+
+The converter handles headings, paragraphs, pipe tables (including escaped
+pipes), bullet/numbered lists, fenced code, block quotes, basic inline
+bold/italic/code, subscripts/superscripts written as ``_{...}`` / ``^{...}``,
+display equations written as ``$$ ... $$``, and ``<!-- pagebreak -->``.
 """
 from __future__ import annotations
 
@@ -22,7 +29,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Inches, Pt, RGBColor
+from docx.shared import Cm, Inches, Pt, RGBColor
 
 
 SUBSCRIPT_RE = re.compile(r"(_\{[^{}]*\}|\^\{[^{}]*\})")
@@ -77,6 +84,83 @@ def add_inline(paragraph, text: str):
             add_runs(paragraph, part)
 
 
+# ---------------------------------------------------------------------------
+# Displayed-equation handling
+# ---------------------------------------------------------------------------
+MATH_LETTER_RE = re.compile(r"[A-Za-z\u0370-\u03FF][A-Za-z\u0370-\u03FF\u0300-\u036f]*")
+# Function/operator/metric names that stay upright.  Single-letter variables
+# (F, X, S, b, m, p, ...) are italic.  Multi-letter base tokens are treated as
+# names (logit, argmax, Brier, NLL, ECE, Cov, mean, ...), so they stay upright.
+MATH_ROMAN = {
+    "logit", "argmax", "log", "exp", "mean", "max", "min",
+    "Brier", "NLL", "ECE", "Cov", "E", "N",
+}
+
+
+def _math_base_letter_count(token: str) -> int:
+    return sum(1 for ch in token if not ("\u0300" <= ch <= "\u036f"))
+
+
+def _add_math_run(paragraph, text: str, italic: bool, script: str | None = None):
+    if not text:
+        return
+    run = paragraph.add_run(text)
+    run.font.name = "Times New Roman"
+    run.font.size = Pt(11)
+    if italic:
+        run.italic = True
+    if script == "_":
+        run.font.subscript = True
+    elif script == "^":
+        run.font.superscript = True
+
+
+def _add_math_segment(paragraph, text: str, script: str | None = None):
+    i = 0
+    while i < len(text):
+        if text[i] in "_^" and i + 1 < len(text) and text[i + 1] == "{":
+            end = text.find("}", i + 2)
+            if end == -1:
+                _add_math_run(paragraph, text[i:], False, script)
+                return
+            _add_math_segment(paragraph, text[i + 2:end], text[i])
+            i = end + 1
+            continue
+
+        match = MATH_LETTER_RE.match(text, i)
+        if match:
+            token = match.group(0)
+            base_count = _math_base_letter_count(token)
+            if script is not None:
+                italic = base_count == 1
+            elif token == "E":
+                italic = False
+            elif token == "N":
+                rest = text[match.end():].lstrip()
+                italic = not rest.startswith("(")
+            else:
+                italic = base_count == 1 and token not in MATH_ROMAN
+            _add_math_run(paragraph, token, italic, script)
+            i = match.end()
+            continue
+
+        # Digits, operators, punctuation and spaces stay upright.
+        j = i + 1
+        while j < len(text):
+            if text[j] in "_^" and j + 1 < len(text) and text[j + 1] == "{":
+                break
+            if MATH_LETTER_RE.match(text, j):
+                break
+            j += 1
+        _add_math_run(paragraph, text[i:j], False, script)
+        i = j
+
+
+def add_equation(paragraph, text: str):
+    paragraph.paragraph_format.line_spacing = 2.0
+    _add_math_segment(paragraph, text)
+
+
 def split_row(row: str):
     """Split a pipe-table row, respecting escaped pipes (\\|)."""
     row = row.strip().strip("|")
@@ -121,6 +205,25 @@ def _mark_header_row(row):
     tr_pr.append(header)
 
 
+def _set_table_horizontal_rules(table):
+    """CBAC table style: horizontal rules only, no vertical rules or shading."""
+    tbl_pr = table._tbl.tblPr
+    for old in tbl_pr.findall(qn("w:tblBorders")):
+        tbl_pr.remove(old)
+    borders = OxmlElement("w:tblBorders")
+    for edge in ("top", "left", "bottom", "right", "insideH", "insideV"):
+        element = OxmlElement(f"w:{edge}")
+        if edge in ("top", "bottom", "insideH"):
+            element.set(qn("w:val"), "single")
+            element.set(qn("w:sz"), "6")
+            element.set(qn("w:space"), "0")
+            element.set(qn("w:color"), "000000")
+        else:
+            element.set(qn("w:val"), "nil")
+        borders.append(element)
+    tbl_pr.append(borders)
+
+
 def _add_page_number_footer(doc):
     section = doc.sections[0]
     footer = section.footer
@@ -161,12 +264,12 @@ def _add_line_numbers(doc):
     sect_pr.append(ln)
 
 
-def _set_styles(doc, double_spacing: bool):
+def _set_styles(doc, double_spacing: bool, space_after_pt: float = 6.0):
     normal = doc.styles["Normal"]
     normal.font.name = "Times New Roman"
     normal.font.size = Pt(11)
     normal.paragraph_format.line_spacing = 2.0 if double_spacing else 1.15
-    normal.paragraph_format.space_after = Pt(6)
+    normal.paragraph_format.space_after = Pt(space_after_pt)
 
     for name, size in (("Title", 17), ("Heading 1", 14), ("Heading 2", 12),
                        ("Heading 3", 11.5), ("Heading 4", 11)):
@@ -191,18 +294,31 @@ def _set_styles(doc, double_spacing: bool):
         style.font.name = "Times New Roman"
         style.font.size = Pt(11)
 
+    # The default Word Title style carries a blue bottom border. A CBAC title
+    # page should be plain, so remove that border.
+    try:
+        title_style = doc.styles["Title"]
+        p_pr = title_style.element.pPr
+        if p_pr is not None:
+            p_bdr = p_pr.find(qn("w:pBdr"))
+            if p_bdr is not None:
+                p_pr.remove(p_bdr)
+    except KeyError:
+        pass
+
 
 def convert(src: str, dst: str, line_numbers: bool = False,
-            double_spacing: bool = False, page_numbers: bool = True):
+            double_spacing: bool = False, page_numbers: bool = True,
+            margin_cm: float = 3.0, space_after_pt: float = 6.0):
     lines = open(src, encoding="utf-8").read().splitlines()
     doc = Document()
-    _set_styles(doc, double_spacing)
+    _set_styles(doc, double_spacing, space_after_pt)
 
     section = doc.sections[0]
-    section.top_margin = Inches(1)
-    section.bottom_margin = Inches(1)
-    section.left_margin = Inches(1)
-    section.right_margin = Inches(1)
+    section.top_margin = Cm(margin_cm)
+    section.bottom_margin = Cm(margin_cm)
+    section.left_margin = Cm(margin_cm)
+    section.right_margin = Cm(margin_cm)
 
     i = 0
     while i < len(lines):
@@ -210,6 +326,20 @@ def convert(src: str, dst: str, line_numbers: bool = False,
 
         if line.strip() == PAGEBREAK:
             doc.add_page_break()
+            i += 1
+            continue
+
+        # A display equation is written as $$ ... $$ on one line. It is kept as
+        # editable text (not an image) and centred, with the source Markdown
+        # still readable in the repository.
+        stripped = line.strip()
+        if len(stripped) > 4 and stripped.startswith("$$") and stripped.endswith("$$"):
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_before = Pt(2)
+            p.paragraph_format.space_after = Pt(2)
+            p.paragraph_format.keep_together = True
+            add_equation(p, stripped[2:-2].strip())
             i += 1
             continue
 
@@ -238,12 +368,15 @@ def convert(src: str, dst: str, line_numbers: bool = False,
                 rows.append(lines[i].strip())
                 i += 1
             if len(rows) >= 2:
+                if doc.paragraphs:
+                    doc.paragraphs[-1].paragraph_format.keep_with_next = True
                 header = split_row(rows[0])
                 data = [split_row(r) for r in rows[2:]]
                 n_cols = len(header)
                 font_size = _table_font_size(n_cols)
                 table = doc.add_table(rows=1, cols=n_cols)
-                table.style = "Table Grid"
+                table.style = "Normal Table"
+                _set_table_horizontal_rules(table)
                 table.alignment = WD_TABLE_ALIGNMENT.CENTER
                 table.autofit = True
                 if all(not h.strip() for h in header):
@@ -342,7 +475,13 @@ if __name__ == "__main__":
     parser.add_argument("--line-numbers", action="store_true")
     parser.add_argument("--double-spacing", action="store_true")
     parser.add_argument("--no-page-numbers", action="store_true")
+    parser.add_argument("--margin-cm", type=float, default=3.0,
+                        help="Page margin in cm (default 3.0 for CBAC).")
+    parser.add_argument("--space-after", type=float, default=6.0,
+                        help="Paragraph space after in points (default 6.0).")
     args = parser.parse_args()
     convert(args.input, args.output, line_numbers=args.line_numbers,
             double_spacing=args.double_spacing,
-            page_numbers=not args.no_page_numbers)
+            page_numbers=not args.no_page_numbers,
+            margin_cm=args.margin_cm,
+            space_after_pt=args.space_after)
