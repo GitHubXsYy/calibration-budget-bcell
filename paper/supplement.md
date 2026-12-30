@@ -169,8 +169,6 @@ MLE = unpenalized plug-in study intercept; integrated-MLE sensitivity is in Tabl
 
 The hierarchical column is from the baselines run; Table S3 uses the dedicated calibration-budget CI run. Both use the same Monte Carlo definition; independent RNG streams can differ by ≤0.001.
 
-<!-- pagebreak -->
-
 ### Table S4d. Paired differences (hierarchical − plug-in MLE), ESM-mean HBM
 
 Coverage differences use the Monte Carlo definition.
@@ -204,8 +202,6 @@ The main MLE results in Tables S4a–S4d use the plug-in study intercept. This s
 | 2 | 9000 | 76.8% | 76.8% | 76.8% |
 | 5 | 9000 | 53.3% | 53.3% | 53.3% |
 | 10 | 9000 | 42.2% | 42.2% | 42.2% |
-
-<!-- pagebreak -->
 
 ### Table S4g. Interval widths for calibration-budget baselines (external n≥20; ESM-mean HBM)
 
